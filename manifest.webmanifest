@@ -1,0 +1,20 @@
+{
+  "name": "مِداد — تعلّم البرمجة",
+  "short_name": "مِداد",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05070A",
+  "theme_color": "#05070A",
+  "description": "مسار عربي لتعلّم البرمجة: HTML و CSS، ثم JavaScript، ثم Python.",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

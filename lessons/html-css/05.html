@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقدمة CSS: المحدّدات والقواعد — أساسيات الويب: HTML و CSS | مِداد</title>
+<meta name="description" content="كيف تصل CSS إلى العناصر، ولماذا تفوز بعض القواعد على غيرها، وكيف تختار الألوان والوحدات والخطوط بذوق واحتراف.">
+<meta name="theme-color" content="#F6F5F1">
+<meta property="og:title" content="مقدمة CSS: المحدّدات والقواعد — أساسيات الويب: HTML و CSS | مِداد">
+<meta property="og:description" content="كيف تصل CSS إلى العناصر، ولماذا تفوز بعض القواعد على غيرها، وكيف تختار الألوان والوحدات والخطوط بذوق واحتراف.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مِداد">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script>
+(function(){try{var s=JSON.parse(localStorage.getItem('midad.progress.v1')||'{}');
+var t=s&&s.theme?s.theme:'dark';
+document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+</head>
+<body class="lesson-page"><div id="boot"  aria-hidden="true"><div class="log">
+<span class="dim">midad@platform:~$</span> <span>init --track=web</span>
+<span class="dim">[ok]</span> <span>loading curriculum .......... 24 lessons</span>
+<span class="dim">[ok]</span> <span>local progress store ........ ready</span>
+<span class="dim">[ok]</span> <span>runtime: browser sandbox .... ready</span>
+<span class="ok">&gt; welcome. ابدأ من حيث شئت.</span>
+</div><button class="skip" type="button" onclick="document.getElementById('boot').classList.add('hide')">skip</button></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-4-4-7 7-1 4 4 1z"/><path d="M18 13l-4-4 1.5-1.5a2.1 2.1 0 0 1 3 0l1 1a2.1 2.1 0 0 1 0 3L18 13z"/></svg></span>
+      <span>مِداد<small>تعلّم البرمجة بالعربي</small></span>
+    </a>
+    <nav class="nav"><a href="../../dashboard.html">لوحة التقدّم</a><a href="../../map.html">المسار</a><a href="../../index.html#courses">الدورات</a><a href="../../challenges.html">تمارين</a><a href="../../projects.html">مشاريع</a><a href="../../bugs.html">اكتشف الخطأ</a>
+      <a class="nav-cta btn btn-primary btn-sm" href="../../lessons/html-css/01.html">ابدأ التعلّم</a>
+      <button class="icon-btn palette-btn" id="paletteBtn" type="button" aria-label="بحث سريع (Ctrl+K)" title="Ctrl+K">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="layout" data-course="html-css" data-total="8">
+      <aside class="side">
+  <div class="side-card collapsible">
+    <button class="side-toggle" type="button" aria-expanded="false">
+      <span>دروس الدورة</span>
+      <span class="tr"><span class="chip">8 درس</span><svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+    <div class="side-progress" style="margin-bottom:14px">
+      <div class="progress-note"><span>تقدّمك</span><span data-count>0 من 8</span></div>
+      <div class="bar" data-progress="html-css"><i></i></div>
+    </div>
+    <h4>دروس الدورة <b>05/08</b></h4>
+    <ul class="lesson-list"><li><a href="../../lessons/html-css/01.html" data-lesson="html-css-01"><span class="n">01</span><span>كيف يعمل الويب فعلًا</span></a></li><li><a href="../../lessons/html-css/02.html" data-lesson="html-css-02"><span class="n">02</span><span>بنية صفحة HTML</span></a></li><li><a href="../../lessons/html-css/03.html" data-lesson="html-css-03"><span class="n">03</span><span>النصوص والروابط والصور</span></a></li><li><a href="../../lessons/html-css/04.html" data-lesson="html-css-04"><span class="n">04</span><span>القوائم والجداول والنماذج</span></a></li><li><a href="../../lessons/html-css/05.html" data-lesson="html-css-05" class="is-current"><span class="n">05</span><span>مقدمة CSS: المحدّدات والقواعد</span></a></li><li><a href="../../lessons/html-css/06.html" data-lesson="html-css-06"><span class="n">06</span><span>صندوق العنصر والتخطيط</span></a></li><li><a href="../../lessons/html-css/07.html" data-lesson="html-css-07"><span class="n">07</span><span>Flexbox و Grid: تخطيط الصفحة</span></a></li><li><a href="../../lessons/html-css/08.html" data-lesson="html-css-08"><span class="n">08</span><span>التصميم المتجاوب ومشروع كامل</span></a></li></ul>
+    <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--line-2)">
+      <a href="../../courses/html-css.html" style="font-size:13px;color:var(--ink-3)">← صفحة الدورة</a>
+    </div>
+  </div>
+</aside>
+      <article class="article" data-current-lesson="html-css-05">
+        <div class="crumbs">
+          <a href="../../index.html">الرئيسية</a><span class="sep">/</span>
+          <a href="../../courses/html-css.html">أساسيات الويب: HTML و CSS</a><span class="sep">/</span>
+          <span>الدرس 05</span>
+        </div>
+        <h1>مقدمة CSS: المحدّدات والقواعد</h1>
+        <div class="lesson-tools">
+          <button class="btn btn-ghost btn-sm" type="button" data-bookmark="html-css-05">☆ حفظ في المفضلة</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-note-open="html-css-05">+ ملاحظة على الدرس</button>
+        </div>
+        <div class="note-box" id="noteBox" hidden>
+          <textarea id="noteText" placeholder="اكتب ملاحظة لنفسك…"></textarea>
+          <div class="note-actions"><button class="btn btn-primary btn-sm" type="button" id="noteSave">حفظ الملاحظة</button><button class="btn btn-ghost btn-sm" type="button" id="noteClose">إغلاق</button></div>
+          <div id="noteList"></div>
+        </div>
+        <div class="lesson-meta">
+          <span class="chip soft">الدرس 05 من 08</span>
+          <span class="chip">18 دقيقة</span>
+          <span>أساسيات الويب: HTML و CSS</span>
+        </div>
+        <div class="prose">
+<p>HTML يبني، CSS ينسّق. لغة CSS بسيطة في شكلها: <em>محدّد</em>، ثم قوسان، ثم خصائص وقيم. التعقيد كله في سؤال واحد: <strong>أي قاعدة تفوز</strong> عندما تتعارض قاعدتان؟</p>
+
+<h2 id="s1">الربط: ملف خارجي دائمًا</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">link</span> <span class="tok-attr">rel</span>=<span class="tok-str">"stylesheet"</span> <span class="tok-attr">href</span>=<span class="tok-str">"style.css"</span>&gt;</code></pre></div>
+<p>هذا السطر في <code>head</code> يربط ملف التنسيق. يمكنك أيضًا كتابة CSS داخل <code>&lt;style&gt;</code> أو في سمة <code>style=""</code>، لكن لا تفعل إلا للتجربة السريعة: الملف الخارجي يُخزّن في المتصفح مرة واحدة ويُستخدم لكل الصفحات.</p>
+
+<h2 id="s2">شكل القاعدة</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">/* محدد { خاصية: قيمة; } */</span>
+<span class="tok-sel">body</span> <span class="tok-punc">{</span>
+  <span class="tok-prop">font-family</span><span class="tok-punc">:</span> <span class="tok-str">"Segoe UI"</span><span class="tok-punc">,</span> <span class="tok-builtin">sans-serif</span><span class="tok-punc">;</span>
+  <span class="tok-prop">color</span><span class="tok-punc">:</span> <span class="tok-num">#1b1f24</span><span class="tok-punc">;</span>
+  <span class="tok-prop">background</span><span class="tok-punc">:</span> <span class="tok-num">#fbfaf7</span><span class="tok-punc">;</span>
+<span class="tok-punc">}</span>
+
+<span class="tok-sel">h1</span> <span class="tok-punc">{</span>
+  <span class="tok-prop">font-size</span><span class="tok-punc">:</span> <span class="tok-num">2.2rem</span><span class="tok-punc">;</span>
+  <span class="tok-prop">line-height</span><span class="tok-punc">:</span> <span class="tok-num">1.2</span><span class="tok-punc">;</span>
+<span class="tok-punc">}</span></code></pre></div>
+<p>ملاحظة صغيرة تُنقذ وقتك: تعليقات CSS تُكتب <code>/* هكذا */</code>، وليست <code>//</code>. استخدام <code>//</code> يكسر كل ما بعده بصمت.</p>
+
+<h2 id="s3">المحدّدات التي تكفيك</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">/* عنصر: كل الفقرات */</span>
+<span class="tok-sel">p</span> <span class="tok-punc">{</span> <span class="tok-prop">margin-bottom</span><span class="tok-punc">:</span> <span class="tok-num">1rem</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>
+
+<span class="tok-com">/* صنف: يُستخدم أكثر من غيره */</span>
+<span class="tok-sel">.card</span> <span class="tok-punc">{</span> <span class="tok-prop">border-radius</span><span class="tok-punc">:</span> <span class="tok-num">12px</span><span class="tok-punc">;</span> <span class="tok-prop">padding</span><span class="tok-punc">:</span> <span class="tok-num">20px</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>
+
+<span class="tok-com">/* معرّف: لعنصر واحد في الصفحة */</span>
+<span class="tok-sel">#site-header</span> <span class="tok-punc">{</span> <span class="tok-prop">position</span><span class="tok-punc">:</span> <span class="tok-builtin">sticky</span><span class="tok-punc">;</span> <span class="tok-prop">top</span><span class="tok-punc">:</span> <span class="tok-num">0</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>
+
+<span class="tok-com">/* عنصر داخل عنصر */</span>
+<span class="tok-sel">.card</span> <span class="tok-sel">a</span> <span class="tok-punc">{</span> <span class="tok-prop">color</span><span class="tok-punc">:</span> <span class="tok-num">#1f4fd8</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>
+
+<span class="tok-com">/* حالات */</span>
+<span class="tok-sel">a</span><span class="tok-punc">:</span><span class="tok-sel">hover</span> <span class="tok-punc">{</span> <span class="tok-prop">text-decoration</span><span class="tok-punc">:</span> <span class="tok-builtin">underline</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>
+<span class="tok-sel">input</span><span class="tok-punc">:</span><span class="tok-sel">focus</span> <span class="tok-punc">{</span> <span class="tok-prop">outline</span><span class="tok-punc">:</span> <span class="tok-num">2px</span> <span class="tok-builtin">solid</span> <span class="tok-num">#1f4fd8</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>
+<span class="tok-sel">li</span><span class="tok-punc">:</span><span class="tok-sel">first-child</span> <span class="tok-punc">{</span> <span class="tok-prop">font-weight</span><span class="tok-punc">:</span> <span class="tok-num">600</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>
+
+<span class="tok-com">/* سمة */</span>
+<span class="tok-sel">input</span>[<span class="tok-sel">type</span>=<span class="tok-str">"email"</span>] <span class="tok-punc">{</span> <span class="tok-prop">direction</span><span class="tok-punc">:</span> <span class="tok-builtin">ltr</span><span class="tok-punc">;</span> <span class="tok-punc">}</span></code></pre></div>
+<p>ابدأ بالأصناف (classes). المعرّف (id) للارتباط الداخلي وللجافاسكربت، لا للتنسيق. وكلما كان المحدّد أقصر، كان أسهل في التعديل بعد شهر.</p>
+
+<h2 id="s4">من يفوز؟ (التتالي والأولوية)</h2>
+<p>عندما تتعارض قاعدتان، يفوز الأكثر تحديدًا. الترتيب العملي من الأضعف إلى الأقوى:</p>
+<ol>
+  <li>قاعدة عنصر: <code>p</code></li>
+  <li>قاعدة صنف: <code>.note</code></li>
+  <li>قاعدة معرّف: <code>#main</code></li>
+  <li>نمط مضمّن: <code>style=""</code></li>
+  <li><code>!important</code> — وهو علامة على أن هناك خطأً في التنظيم، لا حل.</li>
+</ol>
+<p>وعند التعادل التام، يفوز <strong>الأخير في الترتيب</strong>. ولهذا يرتّب المحترفون ملف CSS: متغيّرات، ثم إعادة تعيين، ثم تخطيط، ثم مكوّنات.</p>
+<div class="callout tip"><span class="ic">i</span><div><b>افحص بدلًا من التخمين</b><p>في أدوات المطوّر، اختر أي عنصر وافتح تبويب Styles: سترى كل قاعدة تنطبق عليه، والمشطوبة منها هي التي خسرت المنافسة. هذه أسرع طريقة لتتعلم CSS.</p></div></div>
+
+<h2 id="s5">الألوان والوحدات</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">:</span><span class="tok-sel">root</span> <span class="tok-punc">{</span>
+  -<span class="tok-prop">-ink</span><span class="tok-punc">:</span> <span class="tok-num">#12161b</span><span class="tok-punc">;</span>         <span class="tok-com">/* أسود مائل للأزرق */</span>
+  -<span class="tok-prop">-brand</span><span class="tok-punc">:</span> <span class="tok-builtin">hsl</span><span class="tok-punc">(</span><span class="tok-num">226</span> <span class="tok-num">76%</span> <span class="tok-num">49%</span><span class="tok-punc">)</span><span class="tok-punc">;</span> <span class="tok-com">/* نفس اللون بصيغة hsl */</span>
+  -<span class="tok-prop">-paper</span><span class="tok-punc">:</span> <span class="tok-builtin">rgb</span><span class="tok-punc">(</span><span class="tok-num">251</span> <span class="tok-num">250</span> <span class="tok-num">247</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
+<span class="tok-punc">}</span>
+
+<span class="tok-sel">.box</span> <span class="tok-punc">{</span>
+  <span class="tok-prop">color</span><span class="tok-punc">:</span> <span class="tok-builtin">var</span><span class="tok-punc">(</span>-<span class="tok-builtin">-ink</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
+  <span class="tok-prop">background</span><span class="tok-punc">:</span> <span class="tok-builtin">var</span><span class="tok-punc">(</span>-<span class="tok-builtin">-paper</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
+  <span class="tok-prop">border</span><span class="tok-punc">:</span> <span class="tok-num">1px</span> <span class="tok-builtin">solid</span> <span class="tok-builtin">rgb</span><span class="tok-punc">(</span><span class="tok-num">0</span> <span class="tok-num">0</span> <span class="tok-num">0</span> / <span class="tok-num">8%</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
+  <span class="tok-prop">padding</span><span class="tok-punc">:</span> <span class="tok-num">1.5rem</span><span class="tok-punc">;</span>   <span class="tok-com">/* rem = حجم خط الجذر */</span>
+  <span class="tok-prop">max-width</span><span class="tok-punc">:</span> <span class="tok-num">60ch</span><span class="tok-punc">;</span>   <span class="tok-com">/* ch = عرض الحرف، ممتاز لطول السطر */</span>
+<span class="tok-punc">}</span></code></pre></div>
+<ul>
+  <li><code>px</code> للحدود والظلال الدقيقة، و<code>rem</code> للخطوط والمسافات: تحترم إعدادات المستخدم.</li>
+  <li><code>%</code> للعروض النسبية، و<code>vh/vw</code> لارتفاع الشاشة وعرضها.</li>
+  <li>متغيّرات <code>--name</code> في <code>:root</code> تجعل تغيير اللون مركزيًا، وتفتح الباب للوضع الليلي لاحقًا.</li>
+</ul>
+
+<h2 id="s6">الخطوط والقراءة</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">body</span> <span class="tok-punc">{</span>
+  <span class="tok-prop">font-family</span><span class="tok-punc">:</span> <span class="tok-str">"IBM Plex Sans Arabic"</span><span class="tok-punc">,</span> <span class="tok-str">"Segoe UI"</span><span class="tok-punc">,</span> <span class="tok-sel">system-ui</span><span class="tok-punc">,</span> <span class="tok-builtin">sans-serif</span><span class="tok-punc">;</span>
+  <span class="tok-prop">font-size</span><span class="tok-punc">:</span> <span class="tok-num">1rem</span><span class="tok-punc">;</span>
+  <span class="tok-prop">line-height</span><span class="tok-punc">:</span> <span class="tok-num">1.8</span><span class="tok-punc">;</span>
+<span class="tok-punc">}</span>
+
+<span class="tok-sel">h2</span> <span class="tok-punc">{</span>
+  <span class="tok-prop">font-size</span><span class="tok-punc">:</span> <span class="tok-num">1.5rem</span><span class="tok-punc">;</span>
+  <span class="tok-prop">letter-spacing</span><span class="tok-punc">:</span> <span class="tok-num">-0.01em</span><span class="tok-punc">;</span>
+  <span class="tok-prop">margin-bottom</span><span class="tok-punc">:</span> <span class="tok-num">0.5rem</span><span class="tok-punc">;</span>
+<span class="tok-punc">}</span></code></pre></div>
+<p>ثلاثة أرقام تصنع الفرق بين نص مقروء ونص متعب: حجم خط لا يقل عن 16px، و<code>line-height</code> بين 1.6 و1.8، وطول سطر لا يزيد عن 70 حرفًا. أما العربية فتستفيد من <code>line-height</code> أكبر قليلًا لأن حروفها أطول.</p>
+</div>
+        <div class="editor" data-lang="css" data-run="1">
+  <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">style.css</span><button class="run" type="button">▶ تشغيل</button></div>
+  <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">/* محدد { خاصية: قيمة; } */
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: #1b1f24;
+  background: #fbfaf7;
+}
+
+h1 {
+  font-size: 2.2rem;
+  line-height: 1.2;
+}</textarea></div><div class="out" role="status" aria-live="polite"></div></div>
+  <div class="ed-foot"><span class="note">يعمل داخل صندوق معزول في متصفحك — لا يصل إلى أي خادم.</span></div>
+</div>
+        <div class="exercise">
+          <div class="ex-head"><span class="tag">تمارين</span><h3>طبّق ما تعلّمته</h3></div>
+          <ol><li><b>اربط ملفًا:</b> أنشئ <code>style.css</code> واربطه بصفحتك، وغيّر لون الخلفية ولون النص فقط. تأكد أن الصفحة تتغير عند الحفظ وإعادة التحميل.</li><li><b>جرّب الأولوية:</b> اكتب <code>p { color: red }</code> و<code>.note { color: green }</code> وفقرة تحمل الصنف note. أي لون يظهر؟ ثم أضف <code>#x</code> وشاهد.</li><li><b>نظام ألوان:</b> أنشئ ثلاثة متغيّرات في <code>:root</code> (نص، خلفية، لون أساسي) واستخدمها في الصفحة كلها. غيّر واحدًا فقط ولاحظ أثره.</li></ol>
+        </div>
+        <div class="quiz" data-lesson-id="html-css-05">
+  <div class="qz-head"><span class="tag">اختبار قصير</span><h3>هل فهمت الدرس؟</h3></div>
+  <p class="qz-sub">3 أسئلة. اختر إجابة واحدة لكل سؤال — ستظهر لك النتيجة والشرح فورًا.</p>
+  <div class="q" data-correct="1" data-explain="المعرّف أكثر تحديدًا من الصنف، فيفوز عند تعارض نفس الخاصية.">
+  <p>1. أي محدد يفوز عند تعارض قاعدة صنف مع قاعدة معرّف؟</p>
+  <label><input type="radio" name="q5-1" value="0"><span>الصنف</span></label>
+  <label><input type="radio" name="q5-1" value="1"><span>المعرّف</span></label>
+  <label><input type="radio" name="q5-1" value="2"><span>الأول في الملف</span></label>
+  <label><input type="radio" name="q5-1" value="3"><span>الأقصر</span></label>
+  <div class="fb"></div>
+</div>
+  <div class="q" data-correct="1" data-explain="rem نسبية لحجم خط الجذر، فتكبر مع إعدادات المستخدم أو إعدادات الوصول.">
+  <p>2. لماذا نفضّل <bdi dir="ltr">rem</bdi> على <bdi dir="ltr">px</bdi> لحجم الخط؟</p>
+  <label><input type="radio" name="q5-2" value="0"><span>لأن <bdi dir="ltr">px</bdi> لا يعمل في الجوال</span></label>
+  <label><input type="radio" name="q5-2" value="1"><span>لأن <bdi dir="ltr">rem</bdi> تحترم حجم الخط الذي يضبطه المستخدم</span></label>
+  <label><input type="radio" name="q5-2" value="2"><span>لأن <bdi dir="ltr">rem</bdi> أسرع</span></label>
+  <label><input type="radio" name="q5-2" value="3"><span>لأن <bdi dir="ltr">px</bdi> لا يعمل في العربية</span></label>
+  <div class="fb"></div>
+</div>
+  <div class="q" data-correct="2" data-explain="CSS تستخدم /* */ فقط. استخدام // يكسر بقية الملف بصمت.">
+  <p>3. كيف تُكتب تعليقات CSS؟</p>
+  <label><input type="radio" name="q5-3" value="0"><span><code class="iq" dir="ltr">// تعليق</code></span></label>
+  <label><input type="radio" name="q5-3" value="1"><span><code class="iq" dir="ltr">&lt;!-- تعليق --&gt;</code></span></label>
+  <label><input type="radio" name="q5-3" value="2"><span><code class="iq" dir="ltr">/* تعليق */</code></span></label>
+  <label><input type="radio" name="q5-3" value="3"><span><code class="iq" dir="ltr"># تعليق</code></span></label>
+  <div class="fb"></div>
+</div>
+  <div class="qz-foot">
+    <span class="qz-score" data-score></span>
+    <button class="btn btn-ghost btn-sm" type="button" data-retry style="display:none">أعد المحاولة</button>
+  </div>
+</div>
+        <div class="lesson-foot">
+          <button class="btn btn-primary btn-sm" type="button" id="markDone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> إكمال الدرس</button>
+          <span class="done-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> تم إكمال الدرس</span>
+          <a class="btn btn-ghost btn-sm next" id="nextLink" href="06.html">الدرس التالي: صندوق العنصر والتخطيط</a>
+        </div>
+        <div class="pager"><a href="04.html"><span>الدرس السابق</span><b>القوائم والجداول والنماذج</b></a><a class="next-item" href="06.html"><span>الدرس التالي</span><b>صندوق العنصر والتخطيط</b></a></div>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="../../index.html">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-4-4-7 7-1 4 4 1z"/></svg></span>
+          <span>مِداد<small>تعلّم البرمجة بالعربي</small></span>
+        </a>
+        <p style="color:var(--ink-3);font-size:13px;margin-top:12px;max-width:30ch;line-height:1.8">مسار عربي كامل لتعلّم البرمجة من الصفر: HTML و CSS، ثم JavaScript، ثم Python.</p>
+      </div>
+      <div><h5>المسار</h5><ul>
+        <li><a href="../../map.html">خريطة التعلّم</a></li>
+        <li><a href="../../courses/html-css.html">HTML و CSS</a></li>
+        <li><a href="../../courses/javascript.html">JavaScript</a></li>
+        <li><a href="../../courses/python.html">Python</a></li>
+      </ul></div>
+      <div><h5>تطبيق</h5><ul>
+        <li><a href="../../challenges.html">تمارين ومسائل</a></li>
+        <li><a href="../../projects.html">مشاريع كاملة</a></li>
+        <li><a href="../../bugs.html">اكتشف الخطأ</a></li>
+        <li><a href="../../dashboard.html">لوحة التقدّم</a></li>
+      </ul></div>
+      <div><h5>عن المنصة</h5><ul>
+        <li><a href="../../index.html#how">كيف تعمل</a></li>
+        <li><a href="../../index.html#courses">الدورات</a></li>
+        <li><a href="../../README.md">دليل التشغيل</a></li>
+      </ul></div>
+    </div>
+    <div class="fbot">
+      <span>مِداد — تعلّم البرمجة بالعربي. تقدّمك محفوظ في متصفحك، بلا حسابات.</span>
+      <span>24 درسًا · 3 دورات · 0 خادم</span>
+    </div>
+  </div>
+</footer>
+<div id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-modal="true" aria-label="بحث سريع">
+    <input id="paletteInput" placeholder="ابحث عن درس، صفحة، أو اكتب أمرًا…" autocomplete="off">
+    <div id="paletteList"></div>
+    <div class="palette-foot"><span>↑↓ تنقل</span><span>Enter فتح</span><span>Esc إغلاق</span></div>
+  </div>
+</div>
+<div id="installHint" hidden><span>ثبّت مِداد على شاشتك الرئيسية للوصول السريع والعمل دون إنترنت.</span><button type="button" id="installBtn">تثبيت</button><button type="button" id="installNo" aria-label="إغلاق">×</button></div>
+<script>window.__LESSONS__ = {"html-css-01": {"title": "كيف يعمل الويب فعلًا", "href": "lessons/html-css/01.html"}, "html-css-02": {"title": "بنية صفحة HTML", "href": "lessons/html-css/02.html"}, "html-css-03": {"title": "النصوص والروابط والصور", "href": "lessons/html-css/03.html"}, "html-css-04": {"title": "القوائم والجداول والنماذج", "href": "lessons/html-css/04.html"}, "html-css-05": {"title": "مقدمة CSS: المحدّدات والقواعد", "href": "lessons/html-css/05.html"}, "html-css-06": {"title": "صندوق العنصر والتخطيط", "href": "lessons/html-css/06.html"}, "html-css-07": {"title": "Flexbox و Grid: تخطيط الصفحة", "href": "lessons/html-css/07.html"}, "html-css-08": {"title": "التصميم المتجاوب ومشروع كامل", "href": "lessons/html-css/08.html"}, "javascript-01": {"title": "ما هي JavaScript وكيف تشغّلها", "href": "lessons/javascript/01.html"}, "javascript-02": {"title": "المتغيرات والأنواع", "href": "lessons/javascript/02.html"}, "javascript-03": {"title": "الشروط والعمليات المنطقية", "href": "lessons/javascript/03.html"}, "javascript-04": {"title": "المصفوفات والحلقات", "href": "lessons/javascript/04.html"}, "javascript-05": {"title": "الدوال والنطاق", "href": "lessons/javascript/05.html"}, "javascript-06": {"title": "الكائنات و JSON", "href": "lessons/javascript/06.html"}, "javascript-07": {"title": "التعامل مع DOM", "href": "lessons/javascript/07.html"}, "javascript-08": {"title": "الأحداث وتطبيق مهام كامل", "href": "lessons/javascript/08.html"}, "python-01": {"title": "ما هي Python وكيف تشغّلها", "href": "lessons/python/01.html"}, "python-02": {"title": "المتغيرات والأنواع والنصوص", "href": "lessons/python/02.html"}, "python-03": {"title": "الشروط والحلقات", "href": "lessons/python/03.html"}, "python-04": {"title": "القوائم والقواميس", "href": "lessons/python/04.html"}, "python-05": {"title": "الدوال والوحدات", "href": "lessons/python/05.html"}, "python-06": {"title": "الملفات والأخطاء", "href": "lessons/python/06.html"}, "python-07": {"title": "الكائنات والكلاسات", "href": "lessons/python/07.html"}, "python-08": {"title": "مشروع: أداة مهام في الطرفية", "href": "lessons/python/08.html"}}; window.__COURSES__ = [{"id": "html-css", "title": "أساسيات الويب: HTML و CSS", "lessons": ["html-css-01", "html-css-02", "html-css-03", "html-css-04", "html-css-05", "html-css-06", "html-css-07", "html-css-08"]}, {"id": "javascript", "title": "JavaScript: لغة تفاعل الويب", "lessons": ["javascript-01", "javascript-02", "javascript-03", "javascript-04", "javascript-05", "javascript-06", "javascript-07", "javascript-08"]}, {"id": "python", "title": "Python: البرمجة العامة", "lessons": ["python-01", "python-02", "python-03", "python-04", "python-05", "python-06", "python-07", "python-08"]}];</script><script src="../../assets/js/app.js"></script>
+<script src="../../assets/js/platform.js"></script>
+<script src="../../assets/js/editor.js"></script>
+<script src="../../assets/js/features.js"></script>
+<script src="../../assets/js/extras.js"></script>
+<script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
+</body>
+</html>

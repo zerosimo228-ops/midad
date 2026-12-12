@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مِداد — تعلّم البرمجة بالعربي</title>
+<meta name="description" content="مسار عربي متكامل لتعلّم البرمجة من الصفر: HTML و CSS، ثم JavaScript، ثم Python. دروس مكتوبة، أمثلة كود، تمارين، وتقدّم محفوظ في متصفحك.">
+<meta name="theme-color" content="#F6F5F1">
+<meta property="og:title" content="مِداد — تعلّم البرمجة بالعربي">
+<meta property="og:description" content="مسار عربي متكامل لتعلّم البرمجة من الصفر: HTML و CSS، ثم JavaScript، ثم Python. دروس مكتوبة، أمثلة كود، تمارين، وتقدّم محفوظ في متصفحك.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مِداد">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+(function(){try{var s=JSON.parse(localStorage.getItem('midad.progress.v1')||'{}');
+var t=s&&s.theme?s.theme:'dark';
+document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+</head>
+<body class="home"><div id="boot"  aria-hidden="true"><div class="log">
+<span class="dim">midad@platform:~$</span> <span>init --track=web</span>
+<span class="dim">[ok]</span> <span>loading curriculum .......... 24 lessons</span>
+<span class="dim">[ok]</span> <span>local progress store ........ ready</span>
+<span class="dim">[ok]</span> <span>runtime: browser sandbox .... ready</span>
+<span class="ok">&gt; welcome. ابدأ من حيث شئت.</span>
+</div><button class="skip" type="button" onclick="document.getElementById('boot').classList.add('hide')">skip</button></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-4-4-7 7-1 4 4 1z"/><path d="M18 13l-4-4 1.5-1.5a2.1 2.1 0 0 1 3 0l1 1a2.1 2.1 0 0 1 0 3L18 13z"/></svg></span>
+      <span>مِداد<small>تعلّم البرمجة بالعربي</small></span>
+    </a>
+    <nav class="nav"><a href="dashboard.html">لوحة التقدّم</a><a href="map.html">المسار</a><a href="index.html#courses">الدورات</a><a href="challenges.html">تمارين</a><a href="projects.html">مشاريع</a><a href="bugs.html">اكتشف الخطأ</a>
+      <a class="nav-cta btn btn-primary btn-sm" href="lessons/html-css/01.html">ابدأ التعلّم</a>
+      <button class="icon-btn palette-btn" id="paletteBtn" type="button" aria-label="بحث سريع (Ctrl+K)" title="Ctrl+K">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> 24 درسًا · 3 دورات · من الصفر</span>
+        <h1 class="display">تعلّم البرمجة <em>بالطريقة التي يعمل بها المطوّرون</em></h1>
+        <p class="lead">مسار عربي متكامل: HTML و CSS، ثم JavaScript، ثم Python. شرح مكتوب بعناية، كود حقيقي تنسخه وتجرّبه، تمارين، واختبار قصير في نهاية كل درس. تقدّمك محفوظ في متصفحك — بلا حساب ولا تسجيل.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="lessons/html-css/01.html">ابدأ من الدرس الأول <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></a>
+          <a class="btn btn-ghost" href="#path">شاهد المسار كاملًا</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>24</b><span>درسًا مكتوبًا</span></div>
+          <div><b>3</b><span>دورات متتابعة</span></div>
+          <div><b>7</b><span>ساعات تعلّم</span></div>
+          <div><b>0</b><span>حسابات أو تسجيل</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="codewin">
+          <div class="codewin-bar"><i></i><i></i><i></i><span>lesson-01.js</span></div>
+          <pre><span class="tok-com">// مسارك يبدأ من هنا</span>
+<span class="tok-kw">const</span> track = <span class="tok-punc">[</span><span class="tok-str">"HTML"</span><span class="tok-punc">,</span> <span class="tok-str">"CSS"</span><span class="tok-punc">,</span> <span class="tok-str">"JS"</span><span class="tok-punc">,</span> <span class="tok-str">"Python"</span><span class="tok-punc">]</span><span class="tok-punc">;</span>
+
+<span class="tok-kw">function</span> <span class="tok-fn">nextStep</span><span class="tok-punc">(</span>track<span class="tok-punc">)</span> <span class="tok-punc">{</span>
+  <span class="tok-kw">return</span> track<span class="tok-punc">[</span><span class="tok-num">0</span><span class="tok-punc">]</span> + <span class="tok-str">" ← ابدأ"</span><span class="tok-punc">;</span>
+<span class="tok-punc">}</span>
+
+console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span class="tok-fn">nextStep</span><span class="tok-punc">(</span>track<span class="tok-punc">)</span><span class="tok-punc">)</span><span class="tok-punc">;</span></pre>
+        </div>
+        <div class="float-card">
+          <div class="row"><span>تقدّمك في المسار</span><span data-count>0 من 24</span></div>
+          <div class="bar" data-progress="html-css"><i></i></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px">
+            <b>HTML و CSS</b><a href="courses/html-css.html" style="font-size:12.5px;color:var(--accent)">افتح الدورة</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="continueSection">
+    <div class="wrap">
+      <div class="continue" id="continueCard" data-first="lessons/html-css/01.html" style="display:none">
+        <div class="ring" style="--p:0"><span>0%</span></div>
+        <div class="txt">
+          <span>أكمل من حيث توقفت</span>
+          <b data-continue-title>الدرس الأول</b>
+          <small data-continue-sub>تقدّمك محفوظ في هذا المتصفح، ويعود كما تركته.</small>
+        </div>
+        <a class="btn btn-primary btn-sm" href="lessons/html-css/01.html">متابعة الدرس <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="path">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">المسار</div>
+        <h2>ثلاث دورات، بترتيب واحد واضح</h2>
+        <p>الترتيب مقصود: كل دورة تبني على التي قبلها. لا تقفز إلى JavaScript قبل أن تفهم الصفحة، ولا إلى Python قبل أن تعرف كيف يفكّر الكود.</p>
+      </div>
+      <div class="path"><div class="path-step">
+  <div class="path-num">01</div>
+  <h3>أساسيات الويب</h3>
+  <div class="meta">HTML · CSS</div>
+  <p>تبني صفحات حقيقية: بنية، تنسيق، تخطيط، وتصميم يعمل على الجوال. هذه الدورة وحدها تكفي لتصنع موقعًا كاملًا.</p>
+</div><div class="path-step">
+  <div class="path-num">02</div>
+  <h3>لغة التفاعل</h3>
+  <div class="meta">JavaScript</div>
+  <p>تجعل الصفحة تفكّر وتتفاعل: متغيّرات، دوال، DOM، أحداث، ثم تطبيق مهام كامل يعمل في المتصفح.</p>
+</div><div class="path-step">
+  <div class="path-num">03</div>
+  <h3>البرمجة العامة</h3>
+  <div class="meta">Python</div>
+  <p>تتعلّم المنطق البرمجي نفسه بلغة تُستخدم في السكربتات والبيانات والخدمات الخلفية. هنا تبدأ البرمجة الحقيقية.</p>
+</div></div>
+    </div>
+  </section>
+
+  <section class="band" id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">الدورات</div>
+        <h2>ابدأ بالدورة التي تناسب مكانك</h2>
+        <p>ثمانية دروس مكتوبة في كل دورة، لا قوائم عناوين فارغة. كل درس: شرح، أمثلة، تمارين، واختبار.</p>
+      </div>
+      <div class="cards"><a class="course-card" href="courses/html-css.html" data-course="html-css" data-total="8" data-card-course="html-css">
+  <div class="top">
+    <span class="course-icon html">&lt;/&gt;</span>
+    <span class="chip" data-card-state>لم تبدأ بعد</span>
+  </div>
+  <h3>أساسيات الويب: HTML و CSS</h3>
+  <div class="en">HTML &amp; CSS — the structure and style of the web</div>
+  <p>من أول ملف HTML إلى صفحة كاملة متجاوبة. الأساس الذي تقوم عليه كل صفحة على الويب.</p>
+  <div class="foot">
+    <span>8 دروس · ~144 دقيقة</span>
+    <span class="go">ابدأ الدورة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+  </div>
+</a><a class="course-card" href="courses/javascript.html" data-course="javascript" data-total="8" data-card-course="javascript">
+  <div class="top">
+    <span class="course-icon js">JS</span>
+    <span class="chip" data-card-state>لم تبدأ بعد</span>
+  </div>
+  <h3>JavaScript: لغة تفاعل الويب</h3>
+  <div class="en">JavaScript — variables, functions, the DOM</div>
+  <p>من أول console.log إلى تطبيق مهام يعمل في المتصفح ويحفظ بياناته.</p>
+  <div class="foot">
+    <span>8 دروس · ~145 دقيقة</span>
+    <span class="go">ابدأ الدورة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+  </div>
+</a><a class="course-card" href="courses/python.html" data-course="python" data-total="8" data-card-course="python">
+  <div class="top">
+    <span class="course-icon py">Py</span>
+    <span class="chip" data-card-state>لم تبدأ بعد</span>
+  </div>
+  <h3>Python: البرمجة العامة</h3>
+  <div class="en">Python — logic, data, files, objects</div>
+  <p>منطق البرمجة الحقيقي بلغة واضحة: بيانات، دوال، ملفات، كائنات، وأداة تعمل من الطرفية.</p>
+  <div class="foot">
+    <span>8 دروس · ~148 دقيقة</span>
+    <span class="go">ابدأ الدورة <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg></span>
+  </div>
+</a></div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">كيف يعمل</div>
+        <h2>مبني لتفهم، لا لتحفظ</h2>
+      </div>
+      <div class="feats">
+        <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></span><div><h4>شرح مكتوب بهدوء</h4><p>كل مفهوم يشرح لماذا وُجد قبل كيف يُكتب، مع أمثلة من كود حقيقي ستكتبه فعلًا.</p></div></div>
+        <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span><div><h4>كود تنسخه وتجرّبه</h4><p>كل مثال فيه زر نسخ، وتلوين للأكواد يجعله مقروءًا. لا صور للكود ولا لقطات شاشة.</p></div></div>
+        <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span><div><h4>تمارين واختبار قصير</h4><p>في نهاية كل درس تمارين عملية واختبار من ثلاثة أسئلة يخبرك فورًا لماذا إجابتك صحيحة أو خاطئة.</p></div></div>
+        <div class="feat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg></span><div><h4>تقدّمك محفوظ ويعمل على جوالك</h4><p>يُحفظ تقدّمك في متصفح جهازك، فتعود لتكمل من الدرس الذي توقفت عنده بضغطة واحدة.</p></div></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-4-4-7 7-1 4 4 1z"/></svg></span>
+          <span>مِداد<small>تعلّم البرمجة بالعربي</small></span>
+        </a>
+        <p style="color:var(--ink-3);font-size:13px;margin-top:12px;max-width:30ch;line-height:1.8">مسار عربي كامل لتعلّم البرمجة من الصفر: HTML و CSS، ثم JavaScript، ثم Python.</p>
+      </div>
+      <div><h5>المسار</h5><ul>
+        <li><a href="map.html">خريطة التعلّم</a></li>
+        <li><a href="courses/html-css.html">HTML و CSS</a></li>
+        <li><a href="courses/javascript.html">JavaScript</a></li>
+        <li><a href="courses/python.html">Python</a></li>
+      </ul></div>
+      <div><h5>تطبيق</h5><ul>
+        <li><a href="challenges.html">تمارين ومسائل</a></li>
+        <li><a href="projects.html">مشاريع كاملة</a></li>
+        <li><a href="bugs.html">اكتشف الخطأ</a></li>
+        <li><a href="dashboard.html">لوحة التقدّم</a></li>
+      </ul></div>
+      <div><h5>عن المنصة</h5><ul>
+        <li><a href="index.html#how">كيف تعمل</a></li>
+        <li><a href="index.html#courses">الدورات</a></li>
+        <li><a href="README.md">دليل التشغيل</a></li>
+      </ul></div>
+    </div>
+    <div class="fbot">
+      <span>مِداد — تعلّم البرمجة بالعربي. تقدّمك محفوظ في متصفحك، بلا حسابات.</span>
+      <span>24 درسًا · 3 دورات · 0 خادم</span>
+    </div>
+  </div>
+</footer>
+<div id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-modal="true" aria-label="بحث سريع">
+    <input id="paletteInput" placeholder="ابحث عن درس، صفحة، أو اكتب أمرًا…" autocomplete="off">
+    <div id="paletteList"></div>
+    <div class="palette-foot"><span>↑↓ تنقل</span><span>Enter فتح</span><span>Esc إغلاق</span></div>
+  </div>
+</div>
+<div id="installHint" hidden><span>ثبّت مِداد على شاشتك الرئيسية للوصول السريع والعمل دون إنترنت.</span><button type="button" id="installBtn">تثبيت</button><button type="button" id="installNo" aria-label="إغلاق">×</button></div>
+<script>window.__LESSONS__ = {"html-css-01": {"title": "كيف يعمل الويب فعلًا", "href": "lessons/html-css/01.html"}, "html-css-02": {"title": "بنية صفحة HTML", "href": "lessons/html-css/02.html"}, "html-css-03": {"title": "النصوص والروابط والصور", "href": "lessons/html-css/03.html"}, "html-css-04": {"title": "القوائم والجداول والنماذج", "href": "lessons/html-css/04.html"}, "html-css-05": {"title": "مقدمة CSS: المحدّدات والقواعد", "href": "lessons/html-css/05.html"}, "html-css-06": {"title": "صندوق العنصر والتخطيط", "href": "lessons/html-css/06.html"}, "html-css-07": {"title": "Flexbox و Grid: تخطيط الصفحة", "href": "lessons/html-css/07.html"}, "html-css-08": {"title": "التصميم المتجاوب ومشروع كامل", "href": "lessons/html-css/08.html"}, "javascript-01": {"title": "ما هي JavaScript وكيف تشغّلها", "href": "lessons/javascript/01.html"}, "javascript-02": {"title": "المتغيرات والأنواع", "href": "lessons/javascript/02.html"}, "javascript-03": {"title": "الشروط والعمليات المنطقية", "href": "lessons/javascript/03.html"}, "javascript-04": {"title": "المصفوفات والحلقات", "href": "lessons/javascript/04.html"}, "javascript-05": {"title": "الدوال والنطاق", "href": "lessons/javascript/05.html"}, "javascript-06": {"title": "الكائنات و JSON", "href": "lessons/javascript/06.html"}, "javascript-07": {"title": "التعامل مع DOM", "href": "lessons/javascript/07.html"}, "javascript-08": {"title": "الأحداث وتطبيق مهام كامل", "href": "lessons/javascript/08.html"}, "python-01": {"title": "ما هي Python وكيف تشغّلها", "href": "lessons/python/01.html"}, "python-02": {"title": "المتغيرات والأنواع والنصوص", "href": "lessons/python/02.html"}, "python-03": {"title": "الشروط والحلقات", "href": "lessons/python/03.html"}, "python-04": {"title": "القوائم والقواميس", "href": "lessons/python/04.html"}, "python-05": {"title": "الدوال والوحدات", "href": "lessons/python/05.html"}, "python-06": {"title": "الملفات والأخطاء", "href": "lessons/python/06.html"}, "python-07": {"title": "الكائنات والكلاسات", "href": "lessons/python/07.html"}, "python-08": {"title": "مشروع: أداة مهام في الطرفية", "href": "lessons/python/08.html"}}; window.__COURSES__ = [{"id": "html-css", "title": "أساسيات الويب: HTML و CSS", "lessons": ["html-css-01", "html-css-02", "html-css-03", "html-css-04", "html-css-05", "html-css-06", "html-css-07", "html-css-08"]}, {"id": "javascript", "title": "JavaScript: لغة تفاعل الويب", "lessons": ["javascript-01", "javascript-02", "javascript-03", "javascript-04", "javascript-05", "javascript-06", "javascript-07", "javascript-08"]}, {"id": "python", "title": "Python: البرمجة العامة", "lessons": ["python-01", "python-02", "python-03", "python-04", "python-05", "python-06", "python-07", "python-08"]}];</script><script src="assets/js/app.js"></script>
+<script src="assets/js/platform.js"></script>
+<script src="assets/js/editor.js"></script>
+<script src="assets/js/features.js"></script>
+<script src="assets/js/extras.js"></script>
+<script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../sw.js').catch(function(){})}</script>
+</body>
+</html>

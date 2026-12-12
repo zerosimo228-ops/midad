@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الدوال والوحدات — Python: البرمجة العامة | مِداد</title>
+<meta name="description" content="تعريف الدوال، المعاملات الافتراضية، return المتعدد، ثم تقسيم برنامجك إلى ملفات ووحدات واستخدام مكتبة قياسية.">
+<meta name="theme-color" content="#F6F5F1">
+<meta property="og:title" content="الدوال والوحدات — Python: البرمجة العامة | مِداد">
+<meta property="og:description" content="تعريف الدوال، المعاملات الافتراضية، return المتعدد، ثم تقسيم برنامجك إلى ملفات ووحدات واستخدام مكتبة قياسية.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="مِداد">
+<link rel="stylesheet" href="../../assets/css/style.css">
+<script>
+(function(){try{var s=JSON.parse(localStorage.getItem('midad.progress.v1')||'{}');
+var t=s&&s.theme?s.theme:'dark';
+document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+</head>
+<body class="lesson-page"><div id="boot"  aria-hidden="true"><div class="log">
+<span class="dim">midad@platform:~$</span> <span>init --track=web</span>
+<span class="dim">[ok]</span> <span>loading curriculum .......... 24 lessons</span>
+<span class="dim">[ok]</span> <span>local progress store ........ ready</span>
+<span class="dim">[ok]</span> <span>runtime: browser sandbox .... ready</span>
+<span class="ok">&gt; welcome. ابدأ من حيث شئت.</span>
+</div><button class="skip" type="button" onclick="document.getElementById('boot').classList.add('hide')">skip</button></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-4-4-7 7-1 4 4 1z"/><path d="M18 13l-4-4 1.5-1.5a2.1 2.1 0 0 1 3 0l1 1a2.1 2.1 0 0 1 0 3L18 13z"/></svg></span>
+      <span>مِداد<small>تعلّم البرمجة بالعربي</small></span>
+    </a>
+    <nav class="nav"><a href="../../dashboard.html">لوحة التقدّم</a><a href="../../map.html">المسار</a><a href="../../index.html#courses">الدورات</a><a href="../../challenges.html">تمارين</a><a href="../../projects.html">مشاريع</a><a href="../../bugs.html">اكتشف الخطأ</a>
+      <a class="nav-cta btn btn-primary btn-sm" href="../../lessons/html-css/01.html">ابدأ التعلّم</a>
+      <button class="icon-btn palette-btn" id="paletteBtn" type="button" aria-label="بحث سريع (Ctrl+K)" title="Ctrl+K">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي"><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="layout" data-course="python" data-total="8">
+      <aside class="side">
+  <div class="side-card collapsible">
+    <button class="side-toggle" type="button" aria-expanded="false">
+      <span>دروس الدورة</span>
+      <span class="tr"><span class="chip">8 درس</span><svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></span>
+    </button>
+    <div class="side-progress" style="margin-bottom:14px">
+      <div class="progress-note"><span>تقدّمك</span><span data-count>0 من 8</span></div>
+      <div class="bar" data-progress="python"><i></i></div>
+    </div>
+    <h4>دروس الدورة <b>05/08</b></h4>
+    <ul class="lesson-list"><li><a href="../../lessons/python/01.html" data-lesson="python-01"><span class="n">01</span><span>ما هي Python وكيف تشغّلها</span></a></li><li><a href="../../lessons/python/02.html" data-lesson="python-02"><span class="n">02</span><span>المتغيرات والأنواع والنصوص</span></a></li><li><a href="../../lessons/python/03.html" data-lesson="python-03"><span class="n">03</span><span>الشروط والحلقات</span></a></li><li><a href="../../lessons/python/04.html" data-lesson="python-04"><span class="n">04</span><span>القوائم والقواميس</span></a></li><li><a href="../../lessons/python/05.html" data-lesson="python-05" class="is-current"><span class="n">05</span><span>الدوال والوحدات</span></a></li><li><a href="../../lessons/python/06.html" data-lesson="python-06"><span class="n">06</span><span>الملفات والأخطاء</span></a></li><li><a href="../../lessons/python/07.html" data-lesson="python-07"><span class="n">07</span><span>الكائنات والكلاسات</span></a></li><li><a href="../../lessons/python/08.html" data-lesson="python-08"><span class="n">08</span><span>مشروع: أداة مهام في الطرفية</span></a></li></ul>
+    <div style="margin-top:14px;padding-top:14px;border-top:1px solid var(--line-2)">
+      <a href="../../courses/python.html" style="font-size:13px;color:var(--ink-3)">← صفحة الدورة</a>
+    </div>
+  </div>
+</aside>
+      <article class="article" data-current-lesson="python-05">
+        <div class="crumbs">
+          <a href="../../index.html">الرئيسية</a><span class="sep">/</span>
+          <a href="../../courses/python.html">Python: البرمجة العامة</a><span class="sep">/</span>
+          <span>الدرس 05</span>
+        </div>
+        <h1>الدوال والوحدات</h1>
+        <div class="lesson-tools">
+          <button class="btn btn-ghost btn-sm" type="button" data-bookmark="python-05">☆ حفظ في المفضلة</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-note-open="python-05">+ ملاحظة على الدرس</button>
+        </div>
+        <div class="note-box" id="noteBox" hidden>
+          <textarea id="noteText" placeholder="اكتب ملاحظة لنفسك…"></textarea>
+          <div class="note-actions"><button class="btn btn-primary btn-sm" type="button" id="noteSave">حفظ الملاحظة</button><button class="btn btn-ghost btn-sm" type="button" id="noteClose">إغلاق</button></div>
+          <div id="noteList"></div>
+        </div>
+        <div class="lesson-meta">
+          <span class="chip soft">الدرس 05 من 08</span>
+          <span class="chip">18 دقيقة</span>
+          <span>Python: البرمجة العامة</span>
+        </div>
+        <div class="prose">
+<p>الدالة قطعة كود لها اسم وتفعل شيئًا واحدًا. عندما يبدأ سكربتك بالتضخم، الحل ليس مزيدًا من الحلقات، بل دوال صغيرة تُستدعى بترتيب واضح.</p>
+
+<h2 id="s1">التعريف والاستدعاء</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">def</span> <span class="tok-fn">greet</span>(name):
+    <span class="tok-kw">return</span> <span class="tok-str">f"مرحبًا {name}"</span>
+
+message = <span class="tok-fn">greet</span>(<span class="tok-str">"إسلام"</span>)
+<span class="tok-builtin">print</span>(message)</code></pre></div>
+<p>الدالة التي لا تحتوي <code>return</code> ترجع <code>None</code>. وهذا سبب شائع لظهور None في مكان لا تتوقعه.</p>
+
+<h2 id="s2">معاملات افتراضية ومسمّاة</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">def</span> <span class="tok-fn">price_after_tax</span>(price, rate=<span class="tok-num">0.14</span>):
+    <span class="tok-kw">return</span> <span class="tok-builtin">round</span>(price * (<span class="tok-num">1</span> + rate), <span class="tok-num">2</span>)
+
+<span class="tok-builtin">print</span>(<span class="tok-fn">price_after_tax</span>(<span class="tok-num">100</span>))        <span class="tok-com"># 114.0</span>
+<span class="tok-builtin">print</span>(<span class="tok-fn">price_after_tax</span>(<span class="tok-num">100</span>, <span class="tok-num">0.1</span>))   <span class="tok-com"># 110.0</span>
+<span class="tok-builtin">print</span>(<span class="tok-fn">price_after_tax</span>(rate=<span class="tok-num">0.05</span>, price=<span class="tok-num">200</span>))  <span class="tok-com"># 210.0</span></code></pre></div>
+<p>المعاملات المسمّاة تجعل الاستدعاء مقروءًا، وتمنع الخطأ عندما يكون للدالة أكثر من معامل من نفس النوع.</p>
+<div class="callout warn"><span class="ic">!</span><div><b>لا تضع قيمة افتراضية قابلة للتغيير</b><p><code>def add(item, items=[])</code> خطأ شهير: القائمة تُنشأ مرة واحدة وتُشارك بين كل الاستدعاءات، فتكبر بلا سبب. اكتب <code>items=None</code> ثم <code>if items is None: items = []</code>.</p></div></div>
+
+<h2 id="s3">return أكثر من قيمة</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">def</span> <span class="tok-fn">min_max</span>(numbers):
+    <span class="tok-kw">return</span> <span class="tok-builtin">min</span>(numbers), <span class="tok-builtin">max</span>(numbers)
+
+low, high = <span class="tok-fn">min_max</span>([<span class="tok-num">4</span>, <span class="tok-num">9</span>, <span class="tok-num">1</span>, <span class="tok-num">7</span>])
+<span class="tok-builtin">print</span>(low, high)   <span class="tok-com"># 1 9</span></code></pre></div>
+<p>عمليًا ترجع الدالة صفًا (tuple) يُفكَّك مباشرة. استخدمها عندما تكون القيمتان مرتبطتين فعلًا.</p>
+
+<h2 id="s4">وسائط مرنة</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">def</span> <span class="tok-fn">total</span>(*prices):
+    <span class="tok-kw">return</span> <span class="tok-builtin">sum</span>(prices)
+
+<span class="tok-builtin">print</span>(<span class="tok-fn">total</span>(<span class="tok-num">10</span>, <span class="tok-num">20</span>, <span class="tok-num">30</span>))   <span class="tok-com"># 60</span>
+
+<span class="tok-kw">def</span> <span class="tok-fn">profile</span>(**info):
+    <span class="tok-kw">for</span> key, value <span class="tok-kw">in</span> info.<span class="tok-fn">items</span>():
+        <span class="tok-builtin">print</span>(<span class="tok-str">f"{key}: {value}"</span>)
+
+<span class="tok-fn">profile</span>(name=<span class="tok-str">"سارة"</span>, city=<span class="tok-str">"القاهرة"</span>)</code></pre></div>
+<p><code>*args</code> تجمع الوسائط في صف، و<code>**kwargs</code> تجمعها في قاموس. تحتاجها عند كتابة دوال عامة أو أغلفة، لا في كل دالة.</p>
+
+<h2 id="s5">الوحدات: import</h2>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">import</span> math
+<span class="tok-kw">from</span> datetime <span class="tok-kw">import</span> date
+<span class="tok-kw">import</span> random
+
+<span class="tok-builtin">print</span>(math.<span class="tok-fn">sqrt</span>(<span class="tok-num">144</span>))         <span class="tok-com"># 12.0</span>
+<span class="tok-builtin">print</span>(date.<span class="tok-fn">today</span>())
+<span class="tok-builtin">print</span>(random.<span class="tok-fn">choice</span>([<span class="tok-str">"أ"</span>, <span class="tok-str">"ب"</span>, <span class="tok-str">"ج"</span>]))</code></pre></div>
+<p>هذه هي المكتبة القياسية: مئات الوحدات المثبّتة مع Python. قبل أن تكتب شيئًا من الصفر، ابحث: غالبًا موجود.</p>
+
+<h2 id="s6">ملفاتك كوحدات</h2>
+<p>أنشئ <code>helpers.py</code> فيه دوالك، ثم استوردها في <code>main.py</code>:</p>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><span class="cb-name">helpers.py</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">def</span> <span class="tok-fn">format_price</span>(amount):
+    <span class="tok-kw">return</span> <span class="tok-str">f"{amount:,.2f} جنيهًا"</span>
+
+<span class="tok-kw">def</span> <span class="tok-fn">is_valid_email</span>(text):
+    <span class="tok-kw">return</span> <span class="tok-str">"@"</span> <span class="tok-kw">in</span> text <span class="tok-kw">and</span> <span class="tok-str">"."</span> <span class="tok-kw">in</span> text.<span class="tok-fn">split</span>(<span class="tok-str">"@"</span>)[-<span class="tok-num">1</span>]</code></pre></div>
+<div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><span class="cb-name">main.py</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">from</span> helpers <span class="tok-kw">import</span> format_price, is_valid_email
+
+<span class="tok-builtin">print</span>(<span class="tok-fn">format_price</span>(<span class="tok-num">12500</span>))         <span class="tok-com"># 12,500.00 جنيهًا</span>
+<span class="tok-builtin">print</span>(<span class="tok-fn">is_valid_email</span>(<span class="tok-str">"a@b.com"</span>))   <span class="tok-com"># True</span></code></pre></div>
+<p>هذا أول خطوة حقيقية في تنظيم المشاريع: ملف واحد للمنطق، وملف للتشغيل. وسيأتي وقت تحتاج فيه حزمة كاملة من عدة ملفات، والفكرة نفسها.</p>
+</div>
+        <div class="editor" data-lang="py" data-run="0">
+  <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">main.py</span></div>
+  <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">def greet(name):
+    return f"مرحبًا {name}"
+
+message = greet("إسلام")
+print(message)</textarea></div><div class="out term">Python لا يعمل داخل المتصفح.
+
+شغّله على جهازك:
+  python3 main.py
+
+أو اقرأ الكود وتوقّع الناتج قبل أن تجرّبه.</div></div>
+  <div class="ed-foot"><span class="note">Python يحتاج مفسّرًا على جهازك؛ هنا تقرأ وتعدّل فقط.</span></div>
+</div>
+        <div class="exercise">
+          <div class="ex-head"><span class="tag">تمارين</span><h3>طبّق ما تعلّمته</h3></div>
+          <ol><li><b>دالة سعر:</b> اكتب <code>price_after_tax(price, rate=0.14)</code> ترجع الناتج مقرّبًا بمنزلتين، واطبعه لثلاث قيم.</li><li><b>دالة تحقق:</b> اكتب <code>is_valid_email</code> ترجع True/False، واختبرها بثلاث حالات صحيحة وثلاث خاطئة.</li><li><b>وحدة:</b> انقل دوالك إلى <code>helpers.py</code> واستوردها في <code>main.py</code>، ثم شغّل main فقط.</li></ol>
+        </div>
+        <div class="quiz" data-lesson-id="python-05">
+  <div class="qz-head"><span class="tag">اختبار قصير</span><h3>هل فهمت الدرس؟</h3></div>
+  <p class="qz-sub">3 أسئلة. اختر إجابة واحدة لكل سؤال — ستظهر لك النتيجة والشرح فورًا.</p>
+  <div class="q" data-correct="1" data-explain="الدوال في Python ترجع None افتراضيًا إذا لم تحدد قيمة إرجاع.">
+  <p>1. ماذا ترجع دالة بلا return؟</p>
+  <label><input type="radio" name="q5-1" value="0"><span><bdi dir="ltr">0</bdi></span></label>
+  <label><input type="radio" name="q5-1" value="1"><span><bdi dir="ltr">None</bdi></span></label>
+  <label><input type="radio" name="q5-1" value="2"><span>خطأ</span></label>
+  <label><input type="radio" name="q5-1" value="3"><span>نص فارغ</span></label>
+  <div class="fb"></div>
+</div>
+  <div class="q" data-correct="1" data-explain="القيم الافتراضية تُقيَّم مرة واحدة عند تعريف الدالة، فتتراكم فيها البيانات.">
+  <p>2. لماذا نكتب <bdi dir="ltr">items=None</bdi> بدل <bdi dir="ltr">items=[]</bdi> كقيمة افتراضية؟</p>
+  <label><input type="radio" name="q5-2" value="0"><span>لأن القائمة لا تعمل كمعامل</span></label>
+  <label><input type="radio" name="q5-2" value="1"><span>لأن القائمة الافتراضية تُنشأ مرة واحدة وتُشارك بين الاستدعاءات</span></label>
+  <label><input type="radio" name="q5-2" value="2"><span>لأن <bdi dir="ltr">None</bdi> أسرع</span></label>
+  <label><input type="radio" name="q5-2" value="3"><span>لأن <bdi dir="ltr">[]</bdi> غير مسموح في التعريف</span></label>
+  <div class="fb"></div>
+</div>
+  <div class="q" data-correct="1" data-explain="from helpers import x تستورد الدالة مباشرة، أو import helpers ثم helpers.x.">
+  <p>3. كيف تستورد دالة من ملف helpers.py؟</p>
+  <label><input type="radio" name="q5-3" value="0"><span><bdi dir="ltr">include</bdi> <bdi dir="ltr">helpers</bdi></span></label>
+  <label><input type="radio" name="q5-3" value="1"><span><bdi dir="ltr">from</bdi> <bdi dir="ltr">helpers</bdi> <bdi dir="ltr">import</bdi> <bdi dir="ltr">function_name</bdi></span></label>
+  <label><input type="radio" name="q5-3" value="2"><span><bdi dir="ltr">import</bdi> <bdi dir="ltr">helpers.function</bdi></span></label>
+  <label><input type="radio" name="q5-3" value="3"><span><bdi dir="ltr">load</bdi> <bdi dir="ltr">helpers</bdi></span></label>
+  <div class="fb"></div>
+</div>
+  <div class="qz-foot">
+    <span class="qz-score" data-score></span>
+    <button class="btn btn-ghost btn-sm" type="button" data-retry style="display:none">أعد المحاولة</button>
+  </div>
+</div>
+        <div class="lesson-foot">
+          <button class="btn btn-primary btn-sm" type="button" id="markDone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> إكمال الدرس</button>
+          <span class="done-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> تم إكمال الدرس</span>
+          <a class="btn btn-ghost btn-sm next" id="nextLink" href="06.html">الدرس التالي: الملفات والأخطاء</a>
+        </div>
+        <div class="pager"><a href="04.html"><span>الدرس السابق</span><b>القوائم والقواميس</b></a><a class="next-item" href="06.html"><span>الدرس التالي</span><b>الملفات والأخطاء</b></a></div>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="../../index.html">
+          <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-4-4-7 7-1 4 4 1z"/></svg></span>
+          <span>مِداد<small>تعلّم البرمجة بالعربي</small></span>
+        </a>
+        <p style="color:var(--ink-3);font-size:13px;margin-top:12px;max-width:30ch;line-height:1.8">مسار عربي كامل لتعلّم البرمجة من الصفر: HTML و CSS، ثم JavaScript، ثم Python.</p>
+      </div>
+      <div><h5>المسار</h5><ul>
+        <li><a href="../../map.html">خريطة التعلّم</a></li>
+        <li><a href="../../courses/html-css.html">HTML و CSS</a></li>
+        <li><a href="../../courses/javascript.html">JavaScript</a></li>
+        <li><a href="../../courses/python.html">Python</a></li>
+      </ul></div>
+      <div><h5>تطبيق</h5><ul>
+        <li><a href="../../challenges.html">تمارين ومسائل</a></li>
+        <li><a href="../../projects.html">مشاريع كاملة</a></li>
+        <li><a href="../../bugs.html">اكتشف الخطأ</a></li>
+        <li><a href="../../dashboard.html">لوحة التقدّم</a></li>
+      </ul></div>
+      <div><h5>عن المنصة</h5><ul>
+        <li><a href="../../index.html#how">كيف تعمل</a></li>
+        <li><a href="../../index.html#courses">الدورات</a></li>
+        <li><a href="../../README.md">دليل التشغيل</a></li>
+      </ul></div>
+    </div>
+    <div class="fbot">
+      <span>مِداد — تعلّم البرمجة بالعربي. تقدّمك محفوظ في متصفحك، بلا حسابات.</span>
+      <span>24 درسًا · 3 دورات · 0 خادم</span>
+    </div>
+  </div>
+</footer>
+<div id="palette" hidden>
+  <div class="palette-box" role="dialog" aria-modal="true" aria-label="بحث سريع">
+    <input id="paletteInput" placeholder="ابحث عن درس، صفحة، أو اكتب أمرًا…" autocomplete="off">
+    <div id="paletteList"></div>
+    <div class="palette-foot"><span>↑↓ تنقل</span><span>Enter فتح</span><span>Esc إغلاق</span></div>
+  </div>
+</div>
+<div id="installHint" hidden><span>ثبّت مِداد على شاشتك الرئيسية للوصول السريع والعمل دون إنترنت.</span><button type="button" id="installBtn">تثبيت</button><button type="button" id="installNo" aria-label="إغلاق">×</button></div>
+<script>window.__LESSONS__ = {"html-css-01": {"title": "كيف يعمل الويب فعلًا", "href": "lessons/html-css/01.html"}, "html-css-02": {"title": "بنية صفحة HTML", "href": "lessons/html-css/02.html"}, "html-css-03": {"title": "النصوص والروابط والصور", "href": "lessons/html-css/03.html"}, "html-css-04": {"title": "القوائم والجداول والنماذج", "href": "lessons/html-css/04.html"}, "html-css-05": {"title": "مقدمة CSS: المحدّدات والقواعد", "href": "lessons/html-css/05.html"}, "html-css-06": {"title": "صندوق العنصر والتخطيط", "href": "lessons/html-css/06.html"}, "html-css-07": {"title": "Flexbox و Grid: تخطيط الصفحة", "href": "lessons/html-css/07.html"}, "html-css-08": {"title": "التصميم المتجاوب ومشروع كامل", "href": "lessons/html-css/08.html"}, "javascript-01": {"title": "ما هي JavaScript وكيف تشغّلها", "href": "lessons/javascript/01.html"}, "javascript-02": {"title": "المتغيرات والأنواع", "href": "lessons/javascript/02.html"}, "javascript-03": {"title": "الشروط والعمليات المنطقية", "href": "lessons/javascript/03.html"}, "javascript-04": {"title": "المصفوفات والحلقات", "href": "lessons/javascript/04.html"}, "javascript-05": {"title": "الدوال والنطاق", "href": "lessons/javascript/05.html"}, "javascript-06": {"title": "الكائنات و JSON", "href": "lessons/javascript/06.html"}, "javascript-07": {"title": "التعامل مع DOM", "href": "lessons/javascript/07.html"}, "javascript-08": {"title": "الأحداث وتطبيق مهام كامل", "href": "lessons/javascript/08.html"}, "python-01": {"title": "ما هي Python وكيف تشغّلها", "href": "lessons/python/01.html"}, "python-02": {"title": "المتغيرات والأنواع والنصوص", "href": "lessons/python/02.html"}, "python-03": {"title": "الشروط والحلقات", "href": "lessons/python/03.html"}, "python-04": {"title": "القوائم والقواميس", "href": "lessons/python/04.html"}, "python-05": {"title": "الدوال والوحدات", "href": "lessons/python/05.html"}, "python-06": {"title": "الملفات والأخطاء", "href": "lessons/python/06.html"}, "python-07": {"title": "الكائنات والكلاسات", "href": "lessons/python/07.html"}, "python-08": {"title": "مشروع: أداة مهام في الطرفية", "href": "lessons/python/08.html"}}; window.__COURSES__ = [{"id": "html-css", "title": "أساسيات الويب: HTML و CSS", "lessons": ["html-css-01", "html-css-02", "html-css-03", "html-css-04", "html-css-05", "html-css-06", "html-css-07", "html-css-08"]}, {"id": "javascript", "title": "JavaScript: لغة تفاعل الويب", "lessons": ["javascript-01", "javascript-02", "javascript-03", "javascript-04", "javascript-05", "javascript-06", "javascript-07", "javascript-08"]}, {"id": "python", "title": "Python: البرمجة العامة", "lessons": ["python-01", "python-02", "python-03", "python-04", "python-05", "python-06", "python-07", "python-08"]}];</script><script src="../../assets/js/app.js"></script>
+<script src="../../assets/js/platform.js"></script>
+<script src="../../assets/js/editor.js"></script>
+<script src="../../assets/js/features.js"></script>
+<script src="../../assets/js/extras.js"></script>
+<script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
+</body>
+</html>
