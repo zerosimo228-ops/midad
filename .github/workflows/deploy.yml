@@ -1,0 +1,27 @@
+name: Deploy midad
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and unpack the site
+        run: |
+          set -e
+          curl -fsSL -o /tmp/midad.zip https://github.com/zerosimo228-ops/jadwaly/releases/download/site-midad-3/midad-site.zip
+          rm -rf /tmp/m && mkdir -p /tmp/m
+          unzip -o /tmp/midad.zip -d /tmp/m
+          cp -r /tmp/m/learn-code-ar/. ./
+          test -f ./index.html
+          test -f ./bugs.html
+          ls -l | head
+      - name: Commit
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish the midad site at the repository root" || exit 0
+          git push
