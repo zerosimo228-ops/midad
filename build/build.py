@@ -132,7 +132,7 @@ def footer(root):
         '<li><a href="%sbugs.html">اكتشف الخطأ</a></li>\n        <li><a href="%sdashboard.html">' % (root, root))
     html = html.replace(
         '<script src="%sassets/js/features.js"></script>' % root,
-        '<script src="%sassets/js/features.js"></script>\n<script src="%sassets/js/extras.js"></script>' % (root, root))
+        '<script src="%sassets/js/features.js"></script>\n<script src="%sassets/js/extras.js"></script>\n<script src="%sassets/js/steps.js"></script>' % (root, root, root))
     return html
 
 BOOT = """<div id="boot"  aria-hidden="true"><div class="log">
@@ -273,6 +273,60 @@ def editor_block(course, lesson):
   <div class="ed-foot"><span class="note">%s</span></div>
 </div>""" % (lang, 1 if runnable else 0, name, btn, body, out, note)
 
+# ---------- التمارين التفاعلية ----------
+STEP_LABELS = {'mcq': 'اختيار من متعدد', 'blank': 'أكمل الفراغ', 'order': 'رتّب السطور', 'run': 'اكتب وشغّل'}
+
+def load_steps():
+    p = os.path.join(ROOT, 'content', 'steps.py')
+    if not os.path.exists(p):
+        return {}
+    spec = importlib.util.spec_from_file_location('steps_mod', p)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return getattr(mod, 'STEPS', {})
+
+STEPS = load_steps()
+
+STEP_SHELL = u"""<section class="step" data-i="%d" data-t="%s">
+  <div class="step-head"><span class="step-n">%02d</span><span class="step-kind">%s</span><span class="step-xp">+%d XP</span></div>
+  <p class="step-q">%s</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section>"""
+
+def step_shell(step, i, lid):
+    return STEP_SHELL % (i, step['t'], i + 1, STEP_LABELS.get(step['t'], ''), step.get('xp', 15), bidi(step['q']))
+
+def interleave(body_html, steps, lid):
+    if not steps:
+        return body_html
+    parts = body_html.split('<h2')
+    chunks = [parts[0]] + ['<h2' + x for x in parts[1:]]
+    n, s = len(chunks), len(steps)
+    targets = []
+    for i in range(s):
+        t = int(round((i + 1) * n / (s + 1))) - 1
+        targets.append(max(0, min(n - 1, t)))
+    out, si = [], 0
+    for ci, ch in enumerate(chunks):
+        out.append(ch)
+        while si < s and targets[si] <= ci:
+            out.append(step_shell(steps[si], si, lid))
+            si += 1
+    while si < s:
+        out.append(step_shell(steps[si], si, lid))
+        si += 1
+    return ''.join(out)
+
+def steps_payload(lid):
+    steps = STEPS.get(lid, [])
+    if not steps:
+        return ''
+    data = json.dumps(steps, ensure_ascii=False).replace('</', '<\\/')
+    gate = ' data-gate="1"' if any(x.get('gate') for x in steps) else ''
+    return '<script type="application/json" id="stepData" data-lesson="%s"%s>%s</script>' % (lid, gate, data)
+
+
 def lesson_page(course, idx, lesson):
     root = '../../'
     total = len(course['lessons'])
@@ -317,9 +371,11 @@ def lesson_page(course, idx, lesson):
         <div class="lesson-meta">
           <span class="chip soft">الدرس %(nn)02d من %(total)02d</span>
           <span class="chip">%(min)d دقيقة</span>
+          %(stepchip)s
           <span>%(course)s</span>
         </div>
         <div class="prose">%(body)s</div>
+        %(stepdata)s
         %(editor)s
         <div class="exercise">
           <div class="ex-head"><span class="tag">تمارين</span><h3>طبّق ما تعلّمته</h3></div>
@@ -338,7 +394,10 @@ def lesson_page(course, idx, lesson):
 </main>
 """ % {'cid': course['id'], 'total': total, 'side': sidebar(course, root, idx), 'lid': lid,
        'root': root, 'course': esc(course['title']), 'nn': idx, 'title': esc(lesson['title']),
-       'min': lesson['minutes'], 'body': render_body(lesson['body']),
+       'min': lesson['minutes'],
+       'body': interleave(render_body(lesson['body']), STEPS.get(lid, []), lid),
+       'stepchip': ('<span class="chip soft" data-step-count>0 من %d تمارين</span>' % len(STEPS[lid])) if STEPS.get(lid) else '',
+       'stepdata': steps_payload(lid),
        'editor': editor_block(course, lesson), 'exercises': exercises,
        'quiz': quiz_html(lesson, course['id'], idx), 'check': ICON['check'],
        'next_href': next_href, 'next_label': next_label, 'pager': ''.join(pager)}
@@ -525,7 +584,7 @@ console.log(nextStep(track));'''
       <div class="feats">
         <div class="feat"><span class="ic">%s</span><div><h4>شرح مكتوب بهدوء</h4><p>كل مفهوم يشرح لماذا وُجد قبل كيف يُكتب، مع أمثلة من كود حقيقي ستكتبه فعلًا.</p></div></div>
         <div class="feat"><span class="ic">%s</span><div><h4>كود تنسخه وتجرّبه</h4><p>كل مثال فيه زر نسخ، وتلوين للأكواد يجعله مقروءًا. لا صور للكود ولا لقطات شاشة.</p></div></div>
-        <div class="feat"><span class="ic">%s</span><div><h4>تمارين واختبار قصير</h4><p>في نهاية كل درس تمارين عملية واختبار من ثلاثة أسئلة يخبرك فورًا لماذا إجابتك صحيحة أو خاطئة.</p></div></div>
+        <div class="feat"><span class="ic">%s</span><div><h4>تتعلّم بالتنفيذ لا بالقراءة</h4><p>كل درس فيه أربعة تمارين بين الشرح: سؤال فهم، فراغ في كود، ترتيب سطور، ثم كود تكتبه ويعمل فعلًا. كل إجابة تُصحَّح فورًا ويُشرح لماذا.</p></div></div>
         <div class="feat"><span class="ic">%s</span><div><h4>تقدّمك محفوظ ويعمل على جوالك</h4><p>يُحفظ تقدّمك في متصفح جهازك، فتعود لتكمل من الدرس الذي توقفت عنده بضغطة واحدة.</p></div></div>
       </div>
     </div>
@@ -858,7 +917,7 @@ def build_pwa(courses):
     pages = ['index.html', 'map.html', 'dashboard.html', 'challenges.html', 'projects.html',
              'certificate.html', 'playground.html', 'terminal.html', 'glossary.html', 'interview.html',
              'search.json', 'assets/css/style.css', 'assets/js/app.js', 'assets/js/platform.js',
-             'assets/js/editor.js', 'assets/js/features.js', 'assets/js/extras.js', 'bugs.html', 'assets/favicon.svg', 'assets/fonts/fonts.css']
+             'assets/js/editor.js', 'assets/js/features.js', 'assets/js/extras.js', 'assets/js/steps.js', 'bugs.html', 'assets/favicon.svg', 'assets/fonts/fonts.css']
     for c in courses:
         pages.append('courses/%s.html' % c['id'])
         for i in range(1, len(c['lessons']) + 1):

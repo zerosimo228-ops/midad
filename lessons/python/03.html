@@ -81,6 +81,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 03 من 08</span>
           <span class="chip">16 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>Python: البرمجة العامة</span>
         </div>
         <div class="prose">
@@ -99,7 +100,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
     <span class="tok-builtin">print</span>(<span class="tok-str">"يحتاج مراجعة"</span>)</code></pre></div>
 <p>الفحص من الأعلى للأسفل، ويتوقف عند أول شرط يتحقق. لاحظ النقطتين <code>:</code> في نهاية كل شرط، والإزاحة في السطر التالي.</p>
 
-<h2 id="s2">الشروط المركّبة</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أي بنية نستخدمها لتكرار عمل عددًا معروفًا من المرات؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">الشروط المركّبة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>age = <span class="tok-num">20</span>
 has_ticket = <span class="tok-kw">True</span>
 
@@ -110,7 +116,12 @@ has_ticket = <span class="tok-kw">True</span>
     <span class="tok-builtin">print</span>(<span class="tok-str">"ممنوع"</span>)</code></pre></div>
 <p>في Python تُكتب <code>and</code> و<code>or</code> و<code>not</code> بكلمات واضحة، لا برموز. وهذا أحد أسباب قراءتها السهلة.</p>
 
-<h2 id="s3">القيم التي تُعتبر False</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل الشرط: اطبع «بالغ» إذا كان العمر <bdi dir="ltr">18</bdi> أو أكثر:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">القيم التي تُعتبر False</h2>
 <p><code>False</code>، <code>0</code>، <code>""</code>، <code>[]</code>، <code>{}</code>، <code>None</code>. ولهذا يكفي هذا الفحص:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>name = <span class="tok-builtin">input</span>(<span class="tok-str">"اسمك؟ "</span>).<span class="tok-fn">strip</span>()
 
@@ -131,7 +142,12 @@ names = [<span class="tok-str">"سارة"</span>, <span class="tok-str">"عمر"
     <span class="tok-builtin">print</span>(<span class="tok-str">f"مرحبًا {name}"</span>)</code></pre></div>
 <p><code>range(3)</code> تعطي 0 و1 و2. و<code>range(1, 4)</code> من 1 إلى 3. و<code>range(0, 10, 2)</code> كل خطوتين.</p>
 
-<h2 id="s5">enumerate وzip</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب حلقة تطبع الأرقام من <bdi dir="ltr">1</bdi> إلى <bdi dir="ltr">3</bdi> (فحص شكلي: <bdi dir="ltr">for</bdi> و <bdi dir="ltr">range).</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">enumerate وzip</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>names = [<span class="tok-str">"سارة"</span>, <span class="tok-str">"عمر"</span>]
 
 <span class="tok-kw">for</span> i, name <span class="tok-kw">in</span> <span class="tok-builtin">enumerate</span>(names, start=<span class="tok-num">1</span>):
@@ -144,7 +160,12 @@ quantities = [<span class="tok-num">2</span>, <span class="tok-num">1</span>]
     <span class="tok-builtin">print</span>(price * qty)</code></pre></div>
 <p>بدل إدارة عدّاد يدويًا، <code>enumerate</code> تعطيك الرقم والعنصر معًا. و<code>zip</code> تمشي على قائمتين بالتوازي.</p>
 
-<h2 id="s6">while</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الذي يميّز الكتلة داخل <bdi dir="ltr">if</bdi> في Python؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s6">while</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>attempts = <span class="tok-num">0</span>
 
 <span class="tok-kw">while</span> attempts &lt; <span class="tok-num">3</span>:
@@ -167,6 +188,7 @@ evens = [n <span class="tok-kw">for</span> n <span class="tok-kw">in</span> numb
 <span class="tok-builtin">print</span>(evens)    <span class="tok-com"># [2, 4, 6]</span></code></pre></div>
 <p>سطر واحد بدل حلقة كاملة. استخدمها عندما تكون العملية بسيطة، وارجع إلى الحلقة العادية إذا احتجت منطقًا معقّدًا.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="python-03">[{"t": "mcq", "q": "أي بنية نستخدمها لتكرار عمل عددًا معروفًا من المرات؟", "o": ["while", "for ... in range()", "def", "if"], "a": 1, "why": "range(5) تعطي 0..4، وfor تمرّ عليها. while للتكرار المشروط غير المحدد العدد.", "wrong": {"0": "while تصلح لكنها تحتاج شرطًا وعدّادًا يدويًا.", "2": "def تعرّف دالة، لا حلقة.", "3": "if تفرّع مرة واحدة."}}, {"t": "blank", "q": "أكمل الشرط: اطبع «بالغ» إذا كان العمر 18 أو أكثر:", "code": "age = 20\nif age ___ 18:\n    print(\"بالغ\")", "a": [">="], "hint": "علامتان: أكبر من أو يساوي.", "why": ">= تشمل 18 نفسها، وهو المطلوب قانونًا وعرفًا."}, {"t": "run", "q": "اكتب حلقة تطبع الأرقام من 1 إلى 3 (فحص شكلي: for و range).", "starter": "for i in range(1, 4):\n    print(i)", "expect": {"kind": "py", "need": ["for\\s+\\w+\\s+in\\s+range"], "forbid": []}, "hint": "range(1, 4) يعطي 1 و2 و3.", "why": "range لا تشمل الحد الأخير؛ هذا أكثر خطأ شائع في البدايات."}, {"t": "mcq", "q": "ما الذي يميّز الكتلة داخل if في Python؟", "o": ["الأقواس {}", "الإزاحة (4 مسافات عادة)", "كلمة end", "الفاصلة المنقوطة"], "a": 1, "why": "Python تعتمد الإزاحة لتحديد ما داخل الكتلة؛ الإزاحة الخاطئة تعطي IndentationError.", "wrong": {"0": "الأقواس المعقوفة ليست للكتل في Python.", "2": "end كلمة غير موجودة في Python.", "3": "الفاصلة المنقوطة غير مستخدمة لإنهاء الأسطر."}}]</script>
         <div class="editor" data-lang="py" data-run="0">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">main.py</span></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">score = 82
@@ -279,6 +301,7 @@ else:
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

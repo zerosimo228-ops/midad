@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 07 من 08</span>
           <span class="chip">22 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>أساسيات الويب: HTML و CSS</span>
         </div>
         <div class="prose">
 <p>قبل 2017 كان تخطيط الصفحات يُبنى بحيل. اليوم لديك أداتان رسميتان: <strong>Flexbox</strong> لصف واحد أو عمود واحد، و<strong>Grid</strong> لشبكة من صفوف وأعمدة. تعلّمهما مرة، تستخدمهما في كل مشروع.</p>
 
-<h2 id="s1">Flexbox: توزيع عناصر في اتجاه واحد</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الذي يفعله <code class="iq" dir="ltr">display:flex</code> على حاوية؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">Flexbox: توزيع عناصر في اتجاه واحد</h2>
 <p>تضع <code>display: flex</code> على <em>الأب</em>، فيصبح أبناؤه عناصر مرنة. المحور الرئيسي هو اتجاه الترتيب (أفقي افتراضيًا)، والمحور المتقاطع عمودي عليه.</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">.nav</span> <span class="tok-punc">{</span>
   <span class="tok-prop">display</span><span class="tok-punc">:</span> <span class="tok-builtin">flex</span><span class="tok-punc">;</span>
@@ -110,7 +116,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <li><code>flex-wrap: wrap</code> يسمح بالانتقال لسطر جديد عندما تضيق المساحة.</li>
 </ul>
 
-<h2 id="s2">flex: 1 والفكرة التي تحلّ كل شيء</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل لجعل الأبناء يتوزعون بمسافة متساوية بينهم:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">flex: 1 والفكرة التي تحلّ كل شيء</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">.split</span> <span class="tok-punc">{</span>
   <span class="tok-prop">display</span><span class="tok-punc">:</span> <span class="tok-builtin">flex</span><span class="tok-punc">;</span>
   <span class="tok-prop">gap</span><span class="tok-punc">:</span> <span class="tok-num">32px</span><span class="tok-punc">;</span>
@@ -141,7 +152,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <span class="tok-prop">align-items</span><span class="tok-punc">:</span> <span class="tok-builtin">center</span><span class="tok-punc">;</span>
 <span class="tok-punc">}</span></code></pre></div>
 
-<h2 id="s4">أيّهما أستخدم؟</h2>
+<section class="step" data-i="2" data-t="mcq">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">في Grid، ما الذي يحدده <code class="iq" dir="ltr">grid-template-columns: 1fr 2fr</code>؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">أيّهما أستخدم؟</h2>
 <ul>
   <li>شريط تنقّل، أزرار في صف، بطاقة فيها أيقونة ونص، توسيط عنصر في منتصف الشاشة ← <strong>Flexbox</strong>.</li>
   <li>شبكة بطاقات، تخطيط صفحة بأعمدة، معرض صور ← <strong>Grid</strong>.</li>
@@ -149,7 +165,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 </ul>
 <div class="callout tip"><span class="ic">i</span><div><b>لا تنسَ المحور</b><p>إذا لم يعمل <code>justify-content</code> كما تتوقع، فأنت غالبًا تريد <code>align-items</code>. ارسم المحورين على ورقة مرة واحدة، ولن تخطئ بعدها.</p></div></div>
 
-<h2 id="s5">توسيط كامل في ثلاثة أسطر</h2>
+<section class="step" data-i="3" data-t="run">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اصنع صفًا بثلاث بطاقات باستخدام flex، ثم شغّل.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">توسيط كامل في ثلاثة أسطر</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">.hero</span> <span class="tok-punc">{</span>
   <span class="tok-prop">min-height</span><span class="tok-punc">:</span> <span class="tok-num">70vh</span><span class="tok-punc">;</span>
   <span class="tok-prop">display</span><span class="tok-punc">:</span> <span class="tok-builtin">grid</span><span class="tok-punc">;</span>
@@ -157,6 +178,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <span class="tok-prop">text-align</span><span class="tok-punc">:</span> <span class="tok-builtin">center</span><span class="tok-punc">;</span>
 <span class="tok-punc">}</span></code></pre></div>
 </div>
+        <script type="application/json" id="stepData" data-lesson="html-css-07">[{"t": "mcq", "q": "ما الذي يفعله {{display:flex}} على حاوية؟", "o": ["يخفي الأبناء", "يرتّب الأبناء في صف أو عمود بسهولة", "يجعل النص عريضًا", "يضيف حدودًا"], "a": 1, "why": "flex يحوّل الأبناء إلى عناصر مرنة على محور واحد، مع تحكم في المحاذاة والمسافات.", "wrong": {"0": "لا يخفي شيئًا؛ الإخفاء display:none.", "2": "الخطوط خاصية font-weight.", "3": "الحدود خاصية border."}}, {"t": "blank", "q": "أكمل لجعل الأبناء يتوزعون بمسافة متساوية بينهم:", "code": ".row {\n  display: flex;\n  justify-content: ___;\n}", "a": ["space-between"], "hint": "كلمتان بشرطة: space ثم between.", "why": "space-between تدفع أول عنصر للبداية وآخر عنصر للنهاية، والباقي بينهما."}, {"t": "mcq", "q": "في Grid، ما الذي يحدده {{grid-template-columns: 1fr 2fr}}؟", "o": ["عمودان: الأول ثلث والثاني ثلثان", "صفّان متساويان", "عمود واحد", "ثلاثة أعمدة"], "a": 0, "why": "fr وحدات نسبية: مجموع 1+2=3، فيأخذ الأول ثلث العرض والثاني ثلثيه.", "wrong": {"1": "الأمر يخص الأعمدة لا الصفوف.", "2": "القيمتان تعنيان عمودين.", "3": "ثلاثة أعمدة تحتاج ثلاث قيم."}}, {"t": "run", "q": "اصنع صفًا بثلاث بطاقات باستخدام flex، ثم شغّل.", "starter": "<style>.row{display:flex;gap:8px}.row div{flex:1;border:1px solid #0a0;padding:10px}<\/style>\n<div class=\"row\"><div>١<\/div><div>٢<\/div><div>٣<\/div><\/div>", "expect": {"kind": "html", "sel": ".row div"}, "hint": "display:flex على الأب، وflex:1 على الأبناء لتتساوى.", "why": "هذا هو التخطيط الذي ستراه في كل موقع تقريبًا."}]</script>
         <div class="editor" data-lang="css" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">style.css</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">.nav {
@@ -269,6 +291,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

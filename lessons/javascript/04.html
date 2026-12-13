@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 04 من 08</span>
           <span class="chip">18 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>JavaScript: لغة تفاعل الويب</span>
         </div>
         <div class="prose">
 <p>المصفوفة قائمة مرتّبة من القيم. عندما تتعامل مع أكثر من عنصر واحد — دروس، منتجات، رسائل — تحتاج مصفوفة وحلقة.</p>
 
-<h2 id="s1">إنشاء المصفوفة والوصول إليها</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما قيمة <code class="iq" dir="ltr">[1,2,3,4].length</code>؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">إنشاء المصفوفة والوصول إليها</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> lessons = <span class="tok-punc">[</span><span class="tok-str">"HTML"</span><span class="tok-punc">,</span> <span class="tok-str">"CSS"</span><span class="tok-punc">,</span> <span class="tok-str">"JavaScript"</span><span class="tok-punc">,</span> <span class="tok-str">"Python"</span><span class="tok-punc">]</span><span class="tok-punc">;</span>
 
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span>lessons<span class="tok-punc">[</span><span class="tok-num">0</span><span class="tok-punc">]</span><span class="tok-punc">)</span><span class="tok-punc">;</span>        <span class="tok-com">// "HTML" — العد يبدأ من صفر</span>
@@ -100,7 +106,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span>lessons.<s
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span>lessons.<span class="tok-fn">includes</span><span class="tok-punc">(</span><span class="tok-str">"CSS"</span><span class="tok-punc">)</span><span class="tok-punc">)</span><span class="tok-punc">;</span> <span class="tok-com">// true</span></code></pre></div>
 <p>العدّ من صفر ليس تعقيدًا مقصودًا: آخر عنصر دائمًا <code>length - 1</code>. عندما تنسى هذا، تحصل على <code>undefined</code> وتظن أن هناك خطأً غامضًا.</p>
 
-<h2 id="s2">الحلقة for</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل شرط الحلقة بحيث تمرّ على كل العناصر دون تجاوز آخرها:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">الحلقة for</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> lessons = <span class="tok-punc">[</span><span class="tok-str">"HTML"</span><span class="tok-punc">,</span> <span class="tok-str">"CSS"</span><span class="tok-punc">,</span> <span class="tok-str">"JavaScript"</span><span class="tok-punc">]</span><span class="tok-punc">;</span>
 
 <span class="tok-kw">for</span> <span class="tok-punc">(</span><span class="tok-kw">let</span> i = <span class="tok-num">0</span><span class="tok-punc">;</span> i &lt; lessons.length<span class="tok-punc">;</span> i++<span class="tok-punc">)</span> <span class="tok-punc">{</span>
@@ -122,7 +133,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span>lessons.<s
 <span class="tok-punc">}</span></code></pre></div>
 <div class="callout warn"><span class="ic">!</span><div><b>الحلقة اللانهائية</b><p>إذا نسيت <code>attempts++</code> سيتجمد التبويب. الحل: تأكد أن شيئًا داخل الحلقة يقرّبك من نهاية الشرط. وإن حدث، أغلق التبويب — لا تنتظر.</p></div></div>
 
-<h2 id="s4">الدوال التي تعمل على المصفوفات</h2>
+<section class="step" data-i="2" data-t="order">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">رتّب السطور</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">رتّب سطور كود يحسب مجموع مصفوفة ويطبعه.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">الدوال التي تعمل على المصفوفات</h2>
 <p>هذه أهم أربع دوال، وستستخدمها كل يوم:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> prices = <span class="tok-punc">[</span><span class="tok-num">120</span><span class="tok-punc">,</span> <span class="tok-num">80</span><span class="tok-punc">,</span> <span class="tok-num">250</span><span class="tok-punc">,</span> <span class="tok-num">40</span><span class="tok-punc">]</span><span class="tok-punc">;</span>
 
@@ -143,7 +159,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span>first<span
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span>total<span class="tok-punc">)</span><span class="tok-punc">;</span> <span class="tok-com">// 490</span></code></pre></div>
 <p><code>map</code> ترجع مصفوفة بنفس الطول، و<code>filter</code> ترجع مصفوفة أقصر أو فارغة، و<code>find</code> ترجع عنصرًا واحدًا أو <code>undefined</code>. الثلاثة لا تعدّل المصفوفة الأصلية.</p>
 
-<h2 id="s5">مصفوفة كائنات: الشكل الحقيقي للبيانات</h2>
+<section class="step" data-i="3" data-t="run">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">احسب مجموع <bdi dir="ltr">[3,</bdi> <bdi dir="ltr">7,</bdi> <bdi dir="ltr">2]</bdi> بحلقة واطبعه.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">مصفوفة كائنات: الشكل الحقيقي للبيانات</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> students = <span class="tok-punc">[</span>
   <span class="tok-punc">{</span> name: <span class="tok-str">"سارة"</span><span class="tok-punc">,</span> score: <span class="tok-num">92</span> <span class="tok-punc">}</span><span class="tok-punc">,</span>
   <span class="tok-punc">{</span> name: <span class="tok-str">"عمر"</span><span class="tok-punc">,</span> score: <span class="tok-num">64</span> <span class="tok-punc">}</span><span class="tok-punc">,</span>
@@ -158,6 +179,7 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span>names<span
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span>average<span class="tok-punc">)</span><span class="tok-punc">;</span>  <span class="tok-com">// 81.33...</span></code></pre></div>
 <p>هذا النمط — <code>filter</code> ثم <code>map</code> ثم <code>reduce</code> — هو قلب معالجة البيانات في JavaScript. أتقنه هنا، وسيخدمك في كل مشروع.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="javascript-04">[{"t": "mcq", "q": "ما قيمة {{[1,2,3,4].length}}؟", "o": ["3", "4", "5", "undefined"], "a": 1, "why": "length عدد العناصر. آخر فهرس صالح هو 3، لكن الطول 4.", "wrong": {"0": "3 هو آخر فهرس (length - 1)، لا الطول.", "2": "العدّ يبدأ من صفر للفهارس، لكن الطول يعدّ العناصر: 4.", "3": "length خاصية موجودة في كل مصفوفة."}}, {"t": "blank", "q": "أكمل شرط الحلقة بحيث تمرّ على كل العناصر دون تجاوز آخرها:", "code": "const nums = [3, 7, 2];\nfor (let i = 0; i ___ nums.length; i++) {\n  console.log(nums[i]);\n}", "a": ["<"], "hint": "علامة واحدة: أصغر من.", "why": "i < length يقف عند آخر فهرس صالح. لو استخدمت <= لصار nums[3] غير موجود."}, {"t": "order", "q": "رتّب سطور كود يحسب مجموع مصفوفة ويطبعه.", "lines": ["const nums = [3, 7, 2];", "let sum = 0;", "for (let i = 0; i < nums.length; i++) {", "  sum += nums[i];", "}", "console.log(sum);"], "why": "المصفوفة أولًا، ثم العدّاد، ثم الحلقة، ثم الطباعة بعد انتهائها."}, {"t": "run", "q": "احسب مجموع [3, 7, 2] بحلقة واطبعه.", "starter": "const nums = [3, 7, 2];\nlet sum = 0;\nfor (let i = 0; i < nums.length; i++) {\n  sum += nums[i];\n}\nconsole.log(sum);", "expect": {"kind": "js", "out": "12"}, "hint": "المجموع 3 + 7 + 2 = 12. لو ظهر NaN فراجع شرط الحلقة.", "why": "الحلقة تجمع عنصرًا كل دورة، والطباعة بعدها تعطي المجموع الكامل."}]</script>
         <div class="editor" data-lang="js" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">app.js</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">const lessons = ["HTML", "CSS", "JavaScript", "Python"];
@@ -266,6 +288,7 @@ console.log(lessons.includes("CSS")); // true</textarea></div><div class="out" r
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

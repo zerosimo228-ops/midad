@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 05 من 08</span>
           <span class="chip">18 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>JavaScript: لغة تفاعل الويب</span>
         </div>
         <div class="prose">
 <p>الدالة قطعة كود لها اسم، تأخذ مدخلات، وترجع نتيجة. بدون دوال يصبح برنامجك صفحة واحدة طويلة لا يمكن اختبارها ولا إصلاحها. الدوال هي الفرق بين سكربت وبرنامج.</p>
 
-<h2 id="s1">التعريف والاستدعاء</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الذي تُرجعه هذه الدالة؟ <code class="iq" dir="ltr">function add(a, b) { return a + b; </code><bdi dir="ltr">}</bdi> عند استدعاء <code class="iq" dir="ltr">add(2, 3)</code></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">التعريف والاستدعاء</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">function</span> <span class="tok-fn">greet</span><span class="tok-punc">(</span>name<span class="tok-punc">)</span> <span class="tok-punc">{</span>
   <span class="tok-kw">return</span> <span class="tok-str">"مرحبًا "</span> + name<span class="tok-punc">;</span>
 <span class="tok-punc">}</span>
@@ -112,7 +118,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span clas
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span class="tok-fn">add</span><span class="tok-punc">(</span><span class="tok-num">2</span><span class="tok-punc">,</span> <span class="tok-num">3</span><span class="tok-punc">)</span><span class="tok-punc">)</span><span class="tok-punc">;</span>    <span class="tok-com">// 5</span></code></pre></div>
 <p>هذا الخطأ يتكرر كثيرًا: تكتب الحساب وتنسى <code>return</code>، فتحصل على <code>undefined</code> وتظن أن الحساب خطأ.</p>
 
-<h2 id="s3">الدوال السهمية</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل الكلمة التي تُرجع القيمة من الدالة:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">الدوال السهمية</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> add = <span class="tok-punc">(</span>a<span class="tok-punc">,</span> b<span class="tok-punc">)</span> =&gt; a + b<span class="tok-punc">;</span>
 <span class="tok-kw">const</span> square = n =&gt; n * n<span class="tok-punc">;</span>
 <span class="tok-kw">const</span> greet = name =&gt; <span class="tok-str">`مرحبًا ${name}`</span><span class="tok-punc">;</span>
@@ -127,7 +138,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span clas
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span class="tok-fn">priceAfterTax</span><span class="tok-punc">(</span><span class="tok-num">100</span><span class="tok-punc">,</span> <span class="tok-num">0.1</span><span class="tok-punc">)</span><span class="tok-punc">)</span><span class="tok-punc">;</span> <span class="tok-com">// 110</span></code></pre></div>
 <p>القيمة الافتراضية (<code>rate = 0.14</code>) تُستخدم عندما لا تُمرَّر قيمة. وهي أفضل من كتابة <code>if (!rate) rate = 0.14</code> داخل الدالة.</p>
 
-<h2 id="s4">النطاق (scope)</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب دالة <bdi dir="ltr">square</bdi> تُرجع مربع الرقم، واطبع <bdi dir="ltr">square(6).</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">النطاق (scope)</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> appName = <span class="tok-str">"مِداد"</span><span class="tok-punc">;</span> <span class="tok-com">// نطاق عام</span>
 
 <span class="tok-kw">function</span> <span class="tok-fn">showTitle</span><span class="tok-punc">(</span><span class="tok-punc">)</span> <span class="tok-punc">{</span>
@@ -154,13 +170,19 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span clas
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span class="tok-fn">describe</span><span class="tok-punc">(</span><span class="tok-str">"abc"</span><span class="tok-punc">)</span><span class="tok-punc">)</span><span class="tok-punc">;</span> <span class="tok-com">// "قيمة غير رقمية"</span></code></pre></div>
 <p>لاحظ <code>return</code> المبكر: يخرج من الدالة عند الحالة الاستثنائية، فتبقى بقية الكود مستقيمة بلا تعشيش. هذه عادة تُنظّف كل دالة تكتبها.</p>
 
-<h2 id="s6">دالة جيدة: صغيرة وواضحة</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما ناتج <code class="iq" dir="ltr">let x = 2; function f() { let x = 5; return x; } f(); console.log(x);</code></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s6">دالة جيدة: صغيرة وواضحة</h2>
 <ul>
   <li>تفعل شيئًا واحدًا، واسمها يقول ما تفعله.</li>
   <li>تأخذ ما تحتاجه كمعاملات، لا تقرأ متغيّرات عامة.</li>
   <li>ترجع قيمة بدل أن تطبع فقط — الدالة التي ترجع يمكن اختبارها وإعادة استخدامها.</li>
 </ul>
 </div>
+        <script type="application/json" id="stepData" data-lesson="javascript-05">[{"t": "mcq", "q": "ما الذي تُرجعه هذه الدالة؟ {{function add(a, b) { return a + b; }}} عند استدعاء {{add(2, 3)}}", "o": ["undefined", "5", "\"23\"", "خطأ"], "a": 1, "why": "return تُرجع الناتج إلى مكان الاستدعاء، و2 + 3 = 5.", "wrong": {"0": "undefined يظهر فقط إذا لم يكن هناك return.", "2": "الدمج يحدث مع النصوص، والمدخلان رقمان.", "3": "الاستدعاء صحيح بعدد الوسائط المطلوبة."}}, {"t": "blank", "q": "أكمل الكلمة التي تُرجع القيمة من الدالة:", "code": "function double(n) {\n  ___ n * 2;\n}\nconsole.log(double(5));", "a": ["return"], "hint": "ستة حروف، وهي التي تجعل الدالة تعطي قيمة بدل undefined.", "why": "بدون return تحسب الدالة الناتج ثم ترميه، وترجع undefined."}, {"t": "run", "q": "اكتب دالة square تُرجع مربع الرقم، واطبع square(6).", "starter": "function square(n) {\n  return n * n;\n}\nconsole.log(square(6));", "expect": {"kind": "js", "out": "36"}, "hint": "المربع = الرقم × نفسه. 6 × 6 = 36.", "why": "الدالة تعزل منطقًا قابلًا لإعادة الاستخدام، وreturn يسلّم الناتج."}, {"t": "mcq", "q": "ما ناتج {{let x = 2; function f() { let x = 5; return x; } f(); console.log(x);}}", "o": ["5", "2", "undefined", "خطأ"], "a": 1, "why": "المتغير داخل الدالة نطاقه محلي؛ المتغير الخارجي x لم يتغير وظل 2.", "wrong": {"0": "5 موجودة داخل الدالة فقط، ولا تخرج منها.", "2": "x الخارجي معرّف بقيمة 2.", "3": "لا خطأ: تعريف x داخل الدالة مسموح ويحجب الخارجي."}}]</script>
         <div class="editor" data-lang="js" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">app.js</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">function greet(name) {
@@ -264,6 +286,7 @@ console.log(msg); // "مرحبًا إسلام"</textarea></div><div class="out" 
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

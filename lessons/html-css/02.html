@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 02 من 08</span>
           <span class="chip">14 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>أساسيات الويب: HTML و CSS</span>
         </div>
         <div class="prose">
 <p>صفحة HTML ليست نصًا يُقرأ فقط، بل شجرة عناصر. كل وسم يفتح عقدة ويغلقها، وما بداخله أبناء له. المتصفح يقرأ هذا الشجرة ويبني منها ما يسمّى <strong>DOM</strong>، وهو ما تراه فعلًا على الشاشة.</p>
 
-<h2 id="s1">التشريح: وسم، عنصر، سمة</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أين يوضع المحتوى الذي يراه الزائر في الصفحة؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">التشريح: وسم، عنصر، سمة</h2>
 <p>خذ هذا السطر:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">a</span> <span class="tok-attr">href</span>=<span class="tok-str">"https://example.com"</span> <span class="tok-attr">target</span>=<span class="tok-str">"_blank"</span>&gt;زيارة الموقع<span class="tok-punc">&lt;/</span><span class="tok-tag">a</span>&gt;</code></pre></div>
 <ul>
@@ -97,7 +103,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 </ul>
 <p>هناك عناصر بلا محتوى ولا وسم إغلاق، تسمّى العناصر الفارغة: <code>&lt;img&gt;</code> و<code>&lt;br&gt;</code> و<code>&lt;input&gt;</code> و<code>&lt;meta&gt;</code>. كتابة <code>&lt;/img&gt;</code> خطأ لا يفسّره المتصفح لك، بل يتجاهله بصمت.</p>
 
-<h2 id="s2">الهيكل الذي لا يتغيّر</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل وسم الصفحة الجذر، مع تحديد لغة الصفحة بالعربية:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">الهيكل الذي لا يتغيّر</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">&lt;!DOCTYPE html&gt;</span>
 <span class="tok-punc">&lt;</span><span class="tok-tag">html</span> <span class="tok-attr">lang</span>=<span class="tok-str">"ar"</span> <span class="tok-attr">dir</span>=<span class="tok-str">"rtl"</span>&gt;
   <span class="tok-punc">&lt;</span><span class="tok-tag">head</span>&gt;
@@ -120,7 +131,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <li><code>viewport</code> سطر واحد، لكنه الفرق بين صفحة مقروءة على الجوال وصفحة مصغّرة مؤلمة. لا تنساه أبدًا.</li>
 </ul>
 
-<h2 id="s3">التداخل: القاعدة الوحيدة</h2>
+<section class="step" data-i="2" data-t="order">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">رتّب السطور</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">رتّب هيكل صفحة <bdi dir="ltr">HTML</bdi> كاملة من الأعلى إلى الأسفل.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">التداخل: القاعدة الوحيدة</h2>
 <p>العناصر تُغلق بترتيب عكسي لفتحها، كالأقواس في الرياضيات:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">&lt;!-- صحيح --&gt;</span>
 <span class="tok-punc">&lt;</span><span class="tok-tag">p</span>&gt;نص <span class="tok-punc">&lt;</span><span class="tok-tag">strong</span>&gt;مهم<span class="tok-punc">&lt;/</span><span class="tok-tag">strong</span>&gt; ونص عادي<span class="tok-punc">&lt;/</span><span class="tok-tag">p</span>&gt;
@@ -129,11 +145,17 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">&lt;</span><span class="tok-tag">p</span>&gt;نص <span class="tok-punc">&lt;</span><span class="tok-tag">strong</span>&gt;مهم<span class="tok-punc">&lt;/</span><span class="tok-tag">p</span>&gt;<span class="tok-punc">&lt;/</span><span class="tok-tag">strong</span>&gt;</code></pre></div>
 <p>المتصفح سيتعامل مع الخطأ ويصلحه بطريقته، ولهذا لن ترى رسالة خطأ. هذا أخطر ما في HTML: يقبل أخطاءك بصمت، ثم تظهر النتيجة غريبة بعد ساعة من العمل. تحقّق دائمًا من الإغلاق.</p>
 
-<h2 id="s4">التعليقات والمسافات</h2>
+<section class="step" data-i="3" data-t="run">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أنشئ صفحة فيها عنوان <bdi dir="ltr">&lt;h1&gt;</bdi> وفقرة &lt;p&gt;، ثم شغّلها لترى النتيجة.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">التعليقات والمسافات</h2>
 <p>تكتب تعليقًا لا يظهر للزائر بـ <code>&lt;!-- ... --&gt;</code>. استخدمه لتعليم الأقسام، لا لتخزين أسرار: أي زائر يستطيع رؤيته في المصدر.</p>
 <p>والمسافات في HTML تُضغط: عشرة أسطر فارغة تساوي مسافة واحدة. ولهذا تُستخدم <code>&lt;br&gt;</code> لسطر جديد داخل فقرة، أو الأفضل: فقرة جديدة كاملة.</p>
 <div class="callout warn"><span class="ic">!</span><div><b>لا تستخدم &lt;br&gt; للتنسيق</b><p>لو أردت مسافة أكبر بين الفقرات، هذا عمل CSS لا HTML. الـ <code>&lt;br&gt;</code> لسطر داخل نفس الفقرة فقط، مثل عنوان بريدي.</p></div></div>
 </div>
+        <script type="application/json" id="stepData" data-lesson="html-css-02">[{"t": "mcq", "q": "أين يوضع المحتوى الذي يراه الزائر في الصفحة؟", "o": ["داخل <head>", "داخل <body>", "داخل <title>", "داخل <meta>"], "a": 1, "why": "head معلومات عن الصفحة لا تُعرض (العنوان في التبويب، الترميز، ملفات CSS)، وbody هو كل ما يراه الزائر.", "wrong": {"0": "ما في head لا يظهر في الصفحة نفسها؛ إنه معلومات للمتصفح ومحركات البحث.", "2": "title يظهر في تبويب المتصفح فقط، لا داخل الصفحة.", "3": "meta بيانات وصفية، لا محتوى مرئي."}}, {"t": "blank", "q": "أكمل وسم الصفحة الجذر، مع تحديد لغة الصفحة بالعربية:", "code": "<___ lang=\"ar\">\n  <head><\/head>\n  <body><\/body>\n<\/___>", "a": ["html"], "hint": "الوسم الجذر الذي يحتوي كل شيء اسمه من ثلاثة حروف.", "why": "كل صفحة تبدأ بـ <html> وينتهي بـ <\/html>، وبينهما head و body."}, {"t": "order", "q": "رتّب هيكل صفحة HTML كاملة من الأعلى إلى الأسفل.", "lines": ["<!DOCTYPE html>", "<html lang=\"ar\">", "<head> … <\/head>", "<body> … <\/body>", "<\/html>"], "why": "DOCTYPE أولًا، ثم الوسم الجذر، ثم head قبل body، والإغلاق في النهاية."}, {"t": "run", "q": "أنشئ صفحة فيها عنوان <h1> وفقرة <p>، ثم شغّلها لترى النتيجة.", "starter": "<h1>عنواني<\/h1>\n<p>أول فقرة أكتبها.<\/p>", "expect": {"kind": "html", "sel": "h1", "also": "p"}, "hint": "الفقرة وسمها p ويُغلق بـ &lt;/p&gt;.", "why": "العنوان والفقرة هما أساس أي صفحة: معنى واضح قبل أي تنسيق."}]</script>
         <div class="editor" data-lang="html" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">index.html</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">&lt;a href="https://example.com" target="_blank"&gt;زيارة الموقع&lt;/a&gt;</textarea></div><div class="out" role="status" aria-live="polite"></div></div>
@@ -232,6 +254,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

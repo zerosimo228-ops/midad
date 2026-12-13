@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 04 من 08</span>
           <span class="chip">18 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>Python: البرمجة العامة</span>
         </div>
         <div class="prose">
 <p>بياناتك الحقيقية ليست متغيّرات متفرقة، بل مجموعات. في Python لديك قائمة (<code>list</code>) للترتيب، وقاموس (<code>dict</code>) للصفات.</p>
 
-<h2 id="s1">القوائم</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">كيف تقرأ أول عنصر من القائمة <code class="iq" dir="ltr">nums = [10, 20, 30]</code>؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">القوائم</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>lessons = [<span class="tok-str">"HTML"</span>, <span class="tok-str">"CSS"</span>, <span class="tok-str">"JS"</span>]
 
 <span class="tok-builtin">print</span>(lessons[<span class="tok-num">0</span>])       <span class="tok-com"># HTML</span>
@@ -103,7 +109,12 @@ last = lessons.<span class="tok-fn">pop</span>()       <span class="tok-com"># �
 <span class="tok-builtin">print</span>(lessons.<span class="tok-fn">index</span>(<span class="tok-str">"HTML"</span>))  <span class="tok-com"># 1</span></code></pre></div>
 <p>القائمة قابلة للتعديل (mutable)، أي أن <code>append</code> تغيّرها في مكانها. هذا يختلف عن النص.</p>
 
-<h2 id="s2">الترتيب والتقطيع</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل لقراءة قيمة المفتاح <bdi dir="ltr">name</bdi> من القاموس:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">الترتيب والتقطيع</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>scores = [<span class="tok-num">92</span>, <span class="tok-num">64</span>, <span class="tok-num">88</span>, <span class="tok-num">71</span>]
 
 scores.<span class="tok-fn">sort</span>()                 <span class="tok-com"># ترتيب تصاعدي في المكان</span>
@@ -134,7 +145,12 @@ student[<span class="tok-str">"age"</span>] = <span class="tok-num">22</span>   
     <span class="tok-builtin">print</span>(<span class="tok-str">f"{key}: {value}"</span>)</code></pre></div>
 <div class="callout warn"><span class="ic">!</span><div><b>student["x"] مقابل student.get("x")</b><p>المفتاح غير الموجود بالأقواس المربعة يرفع <code>KeyError</code> ويوقف البرنامج. استخدم <code>get</code> عندما يكون المفتاح اختياريًا، أو <code>in</code> للتحقق أولًا.</p></div></div>
 
-<h2 id="s4">قائمة من القواميس: الشكل الواقعي</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب كودًا يطبع عدد عناصر قائمة (فحص شكلي: <bdi dir="ltr">len).</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">قائمة من القواميس: الشكل الواقعي</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>students = [
     {<span class="tok-str">"name"</span>: <span class="tok-str">"سارة"</span>, <span class="tok-str">"score"</span>: <span class="tok-num">92</span>},
     {<span class="tok-str">"name"</span>: <span class="tok-str">"عمر"</span>, <span class="tok-str">"score"</span>: <span class="tok-num">64</span>},
@@ -149,7 +165,12 @@ average = <span class="tok-builtin">sum</span>(s[<span class="tok-str">"score"</
 <span class="tok-builtin">print</span>(<span class="tok-builtin">round</span>(average, <span class="tok-num">1</span>))     <span class="tok-com"># 81.3</span></code></pre></div>
 <p>هذا هو الشكل الذي ستقابله في كل API وكل ملف بيانات: قائمة من القواميس. إتقان المرور عليها هو نصف العمل.</p>
 
-<h2 id="s5">المجموعات والصفوف</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الفرق بين القائمة <bdi dir="ltr">(list)</bdi> والقاموس (dict)؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">المجموعات والصفوف</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>tags = {<span class="tok-str">"python"</span>, <span class="tok-str">"web"</span>, <span class="tok-str">"python"</span>}
 <span class="tok-builtin">print</span>(tags)          <span class="tok-com"># {'python', 'web'} — بلا تكرار</span>
 
@@ -157,6 +178,7 @@ point = (<span class="tok-num">10</span>, <span class="tok-num">25</span>)     <
 x, y = point         <span class="tok-com"># تفكيك</span></code></pre></div>
 <p>المجموعة (<code>set</code>) تلغي التكرار وتجعل البحث فوريًا. والصف (<code>tuple</code>) لقيم ثابتة مثل إحداثيات أو أزواج.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="python-04">[{"t": "mcq", "q": "كيف تقرأ أول عنصر من القائمة {{nums = [10, 20, 30]}}؟", "o": ["nums[1]", "nums[0]", "nums.first", "nums(0)"], "a": 1, "why": "الفهرسة تبدأ من صفر، فأول عنصر هو nums[0] = 10.", "wrong": {"0": "nums[1] هو العنصر الثاني (20).", "2": "لا توجد خاصية first.", "3": "الأقواس للاستدعاء لا للفهرسة."}}, {"t": "blank", "q": "أكمل لقراءة قيمة المفتاح name من القاموس:", "code": "user = {\"name\": \"سارة\", \"age\": 20}\nprint(user[___])", "a": ["\"name\""], "hint": "اكتب اسم المفتاح بين علامتي تنصيص، تمامًا كما في القاموس.", "why": "القاموس يُقرأ بمفتاحه؛ user[\"name\"] تعطي «سارة»."}, {"t": "run", "q": "اكتب كودًا يطبع عدد عناصر قائمة (فحص شكلي: len).", "starter": "nums = [1, 2, 3]\nprint(len(nums))", "expect": {"kind": "py", "need": ["len\\s*\\("], "forbid": []}, "hint": "len تعطي الطول.", "why": "len تعمل على القوائم والنصوص والقواميس معًا."}, {"t": "mcq", "q": "ما الفرق بين القائمة (list) والقاموس (dict)؟", "o": ["لا فرق", "القائمة مرتّبة بالفهرس، والقاموس يُقرأ بمفتاح", "القاموس أسرع دائمًا", "القائمة لا تقبل النصوص"], "a": 1, "why": "القائمة عناصرها بترتيب وفهرس رقمي، والقاموس يربط مفتاحًا بقيمة.", "wrong": {"0": "الفرق في طريقة الوصول.", "2": "السرعة تعتمد على الاستخدام لا على النوع.", "3": "القائمة تقبل أي نوع."}}]</script>
         <div class="editor" data-lang="py" data-run="0">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">main.py</span></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">lessons = ["HTML", "CSS", "JS"]
@@ -273,6 +295,7 @@ print(lessons.index("HTML"))  # 1</textarea></div><div class="out term">Python �
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

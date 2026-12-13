@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 01 من 08</span>
           <span class="chip">14 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>Python: البرمجة العامة</span>
         </div>
         <div class="prose">
 <p>Python لغة برمجة عامة، صُمّمت لتُقرأ بسهولة. لا أقواس معقّدة ولا فواصل منقوطة، بل <strong>مسافات بادئة</strong> تحدّد الأقسام. وهي اليوم من أكثر اللغات استخدامًا في السكربتات وتحليل البيانات والذكاء الاصطناعي وخدمات الويب.</p>
 
-<h2 id="s1">التثبيت</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">كيف تشغّل ملفًا اسمه <bdi dir="ltr">main.py</bdi> من الطرفية؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">التثبيت</h2>
 <ul>
   <li><strong>ويندوز:</strong> نزّل من <code>python.org</code> وشغّل المثبّت. <strong>مهم:</strong> علّم على «Add Python to PATH» قبل التثبيت.</li>
   <li><strong>لينكس:</strong> غالبًا مثبّت. تحقق بـ <code>python3 --version</code>.</li>
@@ -94,7 +100,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <li><strong>أندرويد:</strong> يمكنك التجربة عبر Termux (من F-Droid) ثم <code>pkg install python</code>، لكن الكتابة على حاسوب أسهل بكثير للتعلّم.</li>
 </ul>
 
-<h2 id="s2">أول برنامج</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل لطباعة نص في <bdi dir="ltr">Python:</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">أول برنامج</h2>
 <p>أنشئ ملفًا باسم <code>hello.py</code> واكتب فيه سطرًا واحدًا:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><span class="cb-name">hello.py</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-builtin">print</span>(<span class="tok-str">"مرحبًا بالعالم"</span>)</code></pre></div>
 <p>ثم شغّله من الطرفية في نفس المجلد:</p>
@@ -113,7 +124,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 &gt;&gt;&gt; <span class="tok-fn">exit</span>()</code></pre></div>
 <p>هذه أفضل آلة حاسبة وأسرع مختبر. استخدمها للتجربة قبل كتابة أي سطر في ملف.</p>
 
-<h2 id="s4">المسافات ليست تنسيقًا</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب سطرًا يطبع «مرحبًا» (فحص شكلي: نتأكد من وجود <bdi dir="ltr">print</bdi> ونص صحيح).</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">المسافات ليست تنسيقًا</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">if</span> <span class="tok-num">5</span> &gt; <span class="tok-num">2</span>:
     <span class="tok-builtin">print</span>(<span class="tok-str">"صحيح"</span>)
     <span class="tok-builtin">print</span>(<span class="tok-str">"وهذا داخل الشرط أيضًا"</span>)
@@ -121,13 +137,19 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <p>السطران المبدوءان بمسافة داخل الشرط. لو أزلت المسافة، صار السطر خارج الشرط. لا تستخدم Tab ومسافات معًا: اختر أربع مسافات والتزم بها، وإلا حصلت على <code>IndentationError</code>.</p>
 <div class="callout"><span class="ic">!</span><div><b>لماذا هذه اللغة؟</b><p>لأنها تجعلك تفكر في المنطق لا في علامات الترقيم. ما تتعلمه هنا — المتغيّرات، الشروط، الحلقات، الدوال، الكائنات — موجود في كل لغة أخرى بأسماء قريبة.</p></div></div>
 
-<h2 id="s5">التعليقات والمساعدة</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أي مما يلي صحيح في Python؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">التعليقات والمساعدة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com"># هذا تعليق لا يُنفَّذ</span>
 
 <span class="tok-fn">help</span>(len)      <span class="tok-com"># وثائق أي دالة</span>
 <span class="tok-builtin">print</span>(<span class="tok-num">2</span> ** <span class="tok-num">10</span>) <span class="tok-com"># 1024 — الأس</span></code></pre></div>
 <p>و<code>help()</code> و<code>dir()</code> تفتحان لك توثيق أي شيء داخل اللغة نفسها. لا تحفظ كل شيء، تعلّم كيف تسأل.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="python-01">[{"t": "mcq", "q": "كيف تشغّل ملفًا اسمه main.py من الطرفية؟", "o": ["python main.py", "run main.py", "python(main)", "main.py --run"], "a": 0, "why": "الصيغة: python ثم اسم الملف. هذا هو الأمر الذي ستكتبه مئات المرات.", "wrong": {"1": "run ليس أمرًا في الطرفية.", "2": "الصياغة بأقواس ليست أمر تشغيل.", "3": "الملف وحده لا يُنفَّذ بهذه الطريقة."}}, {"t": "blank", "q": "أكمل لطباعة نص في Python:", "code": "___(\"مرحبًا بالعالم\")", "a": ["print"], "hint": "خمسة حروف، أشهر دالة في اللغة.", "why": "print تطبع قيمة في الطرفية، وهي أول ما يجرّبه كل مبتدئ."}, {"t": "run", "q": "اكتب سطرًا يطبع «مرحبًا» (فحص شكلي: نتأكد من وجود print ونص صحيح).", "starter": "print(\"مرحبًا\")", "expect": {"kind": "py", "need": ["print\\s*\\("], "forbid": []}, "hint": "print ثم قوسان، والنص بين علامتي تنصيص.", "why": "Python تنفّذ سطرًا سطرًا من الأعلى للأسفل؛ هذا الملف سيُطبع عند تشغيله."}, {"t": "mcq", "q": "أي مما يلي صحيح في Python؟", "o": ["نهايات الأسطر بفاصلة منقوطة إلزامية", "الإزاحة (المسافات البادئة) جزء من بناء اللغة", "يجب تعريف نوع كل متغير", "الأقواس المعقوفة تحدد الكتل"], "a": 1, "why": "Python تستخدم الإزاحة لتحديد الكتل، بلا أقواس ولا فاصلة منقوطة.", "wrong": {"0": "الفاصلة المنقوطة مسموحة لكنها غير مستخدمة ولا إلزامية.", "2": "Python تستنتج النوع تلقائيًا.", "3": "الأقواس المعقوفة للقواميس والمجموعات، لا للكتل."}}]</script>
         <div class="editor" data-lang="py" data-run="0">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">main.py</span></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">print("مرحبًا بالعالم")</textarea></div><div class="out term">Python لا يعمل داخل المتصفح.
@@ -231,6 +253,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 05 من 08</span>
           <span class="chip">18 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>Python: البرمجة العامة</span>
         </div>
         <div class="prose">
 <p>الدالة قطعة كود لها اسم وتفعل شيئًا واحدًا. عندما يبدأ سكربتك بالتضخم، الحل ليس مزيدًا من الحلقات، بل دوال صغيرة تُستدعى بترتيب واضح.</p>
 
-<h2 id="s1">التعريف والاستدعاء</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الذي تُرجعه الدالة إن لم يكن فيها return؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">التعريف والاستدعاء</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">def</span> <span class="tok-fn">greet</span>(name):
     <span class="tok-kw">return</span> <span class="tok-str">f"مرحبًا {name}"</span>
 
@@ -104,7 +110,12 @@ message = <span class="tok-fn">greet</span>(<span class="tok-str">"إسلام"</
 <p>المعاملات المسمّاة تجعل الاستدعاء مقروءًا، وتمنع الخطأ عندما يكون للدالة أكثر من معامل من نفس النوع.</p>
 <div class="callout warn"><span class="ic">!</span><div><b>لا تضع قيمة افتراضية قابلة للتغيير</b><p><code>def add(item, items=[])</code> خطأ شهير: القائمة تُنشأ مرة واحدة وتُشارك بين كل الاستدعاءات، فتكبر بلا سبب. اكتب <code>items=None</code> ثم <code>if items is None: items = []</code>.</p></div></div>
 
-<h2 id="s3">return أكثر من قيمة</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل لاستيراد دالة <bdi dir="ltr">sqrt</bdi> من وحدة <bdi dir="ltr">math:</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">return أكثر من قيمة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">def</span> <span class="tok-fn">min_max</span>(numbers):
     <span class="tok-kw">return</span> <span class="tok-builtin">min</span>(numbers), <span class="tok-builtin">max</span>(numbers)
 
@@ -112,7 +123,12 @@ low, high = <span class="tok-fn">min_max</span>([<span class="tok-num">4</span>,
 <span class="tok-builtin">print</span>(low, high)   <span class="tok-com"># 1 9</span></code></pre></div>
 <p>عمليًا ترجع الدالة صفًا (tuple) يُفكَّك مباشرة. استخدمها عندما تكون القيمتان مرتبطتين فعلًا.</p>
 
-<h2 id="s4">وسائط مرنة</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب دالة <bdi dir="ltr">add</bdi> ترجع مجموع رقمين، واطبع <bdi dir="ltr">add(2,</bdi> <bdi dir="ltr">3)</bdi> (فحص شكلي: <bdi dir="ltr">def</bdi> و <bdi dir="ltr">return).</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">وسائط مرنة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">def</span> <span class="tok-fn">total</span>(*prices):
     <span class="tok-kw">return</span> <span class="tok-builtin">sum</span>(prices)
 
@@ -135,7 +151,12 @@ low, high = <span class="tok-fn">min_max</span>([<span class="tok-num">4</span>,
 <span class="tok-builtin">print</span>(random.<span class="tok-fn">choice</span>([<span class="tok-str">"أ"</span>, <span class="tok-str">"ب"</span>, <span class="tok-str">"ج"</span>]))</code></pre></div>
 <p>هذه هي المكتبة القياسية: مئات الوحدات المثبّتة مع Python. قبل أن تكتب شيئًا من الصفر، ابحث: غالبًا موجود.</p>
 
-<h2 id="s6">ملفاتك كوحدات</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما فائدة استيراد الوحدات؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s6">ملفاتك كوحدات</h2>
 <p>أنشئ <code>helpers.py</code> فيه دوالك، ثم استوردها في <code>main.py</code>:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><span class="cb-name">helpers.py</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">def</span> <span class="tok-fn">format_price</span>(amount):
     <span class="tok-kw">return</span> <span class="tok-str">f"{amount:,.2f} جنيهًا"</span>
@@ -148,6 +169,7 @@ low, high = <span class="tok-fn">min_max</span>([<span class="tok-num">4</span>,
 <span class="tok-builtin">print</span>(<span class="tok-fn">is_valid_email</span>(<span class="tok-str">"a@b.com"</span>))   <span class="tok-com"># True</span></code></pre></div>
 <p>هذا أول خطوة حقيقية في تنظيم المشاريع: ملف واحد للمنطق، وملف للتشغيل. وسيأتي وقت تحتاج فيه حزمة كاملة من عدة ملفات، والفكرة نفسها.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="python-05">[{"t": "mcq", "q": "ما الذي تُرجعه الدالة إن لم يكن فيها return؟", "o": ["0", "None", "خطأ", "النص الفارغ"], "a": 1, "why": "الدوال في Python تُرجع None افتراضيًا إذا لم تصرّح بـ return.", "wrong": {"0": "الصفر قيمة صريحة، وليست الافتراضية.", "2": "لا خطأ؛ الدالة تعمل وتُرجع None.", "3": "النص الفارغ \"\" شيء آخر."}}, {"t": "blank", "q": "أكمل لاستيراد دالة sqrt من وحدة math:", "code": "___ math import sqrt\nprint(sqrt(9))", "a": ["from"], "hint": "أربعة حروف، الصيغة: from الوحدة import الدالة.", "why": "from math import sqrt تستورد الدالة وحدها بدل استيراد الوحدة كلها."}, {"t": "run", "q": "اكتب دالة add ترجع مجموع رقمين، واطبع add(2, 3) (فحص شكلي: def و return).", "starter": "def add(a, b):\n    return a + b\n\nprint(add(2, 3))", "expect": {"kind": "py", "need": ["def\\s+add\\s*\\(", "return"], "forbid": []}, "hint": "def للتعريف، return لإرجاع الناتج.", "why": "الدالة تغلّف منطقًا قابلًا لإعادة الاستخدام، وreturn يسلّم النتيجة."}, {"t": "mcq", "q": "ما فائدة استيراد الوحدات؟", "o": ["تسريع الكود", "استخدام كود جاهز مكتوب وموثوق بدل إعادة كتابته", "إخفاء الأخطاء", "تحويل اللغة"], "a": 1, "why": "المكتبة القياسية فيها حلول جاهزة (رياضيات، ملفات، تواريخ) موثوقة ومختبَرة.", "wrong": {"0": "الاستيراد لا يسرّع بالضرورة.", "2": "الأخطاء تظهر كما هي.", "3": "لا علاقة له بتحويل اللغة."}}]</script>
         <div class="editor" data-lang="py" data-run="0">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">main.py</span></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">def greet(name):
@@ -255,6 +277,7 @@ print(message)</textarea></div><div class="out term">Python لا يعمل داخ
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

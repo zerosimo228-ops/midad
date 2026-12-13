@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 08 من 08</span>
           <span class="chip">26 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 5 تمارين</span>
           <span>JavaScript: لغة تفاعل الويب</span>
         </div>
         <div class="prose">
 <p>الحدث هو ما يفعله المستخدم: ضغط، كتابة، إرسال، تمرير. JavaScript تسمع الحدث وتنفّذ دالة. هذه هي الحلقة الأخيرة في الصورة: بيانات + DOM + أحداث = تطبيق.</p>
 
-<h2 id="s1">addEventListener</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">خطوات هذا الدرس مشروع متكامل: كل خطوة تُفتح بعد إتمام التي قبلها. ابدأ بتحديد الهدف: ما أول ما يجب أن يفعله مشروعك؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">addEventListener</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> button = document.<span class="tok-fn">querySelector</span><span class="tok-punc">(</span><span class="tok-str">"#save"</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
 
 button.<span class="tok-fn">addEventListener</span><span class="tok-punc">(</span><span class="tok-str">"click"</span><span class="tok-punc">,</span> <span class="tok-punc">(</span>event<span class="tok-punc">)</span> =&gt; <span class="tok-punc">{</span>
@@ -95,7 +101,12 @@ button.<span class="tok-fn">addEventListener</span><span class="tok-punc">(</spa
 <span class="tok-punc">}</span><span class="tok-punc">)</span><span class="tok-punc">;</span></code></pre></div>
 <p>أشهر الأحداث: <code>click</code>، <code>input</code>، <code>submit</code>، <code>keydown</code>، <code>change</code>، <code>DOMContentLoaded</code>.</p>
 
-<h2 id="s2">إرسال النموذج</h2>
+<section class="step" data-i="1" data-t="mcq">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الذي يفعله <code class="iq" dir="ltr">event.preventDefault()</code> داخل معالج إرسال نموذج؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">إرسال النموذج</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> form = document.<span class="tok-fn">querySelector</span><span class="tok-punc">(</span><span class="tok-str">"#addForm"</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
 
 form.<span class="tok-fn">addEventListener</span><span class="tok-punc">(</span><span class="tok-str">"submit"</span><span class="tok-punc">,</span> <span class="tok-punc">(</span>event<span class="tok-punc">)</span> =&gt; <span class="tok-punc">{</span>
@@ -114,7 +125,12 @@ form.<span class="tok-fn">addEventListener</span><span class="tok-punc">(</span>
 <span class="tok-punc">}</span><span class="tok-punc">)</span><span class="tok-punc">;</span></code></pre></div>
 <p><code>preventDefault</code> هو السطر الذي يجعل تطبيقات الويب ممكنة: بدون إرسال النموذج يعيد تحميل الصفحة وتمسح كل شيء.</p>
 
-<h2 id="s3">تفويض الأحداث</h2>
+<section class="step" data-i="2" data-t="order">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">رتّب السطور</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">رتّب خطوات إضافة مهمة جديدة في تطبيق مهام.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">تفويض الأحداث</h2>
 <p>عندما تكون العناصر مضافة ديناميكيًا، اربط الحدث بالأب لا بكل طفل:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> list = document.<span class="tok-fn">querySelector</span><span class="tok-punc">(</span><span class="tok-str">"#tasks"</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
 
@@ -125,7 +141,12 @@ list.<span class="tok-fn">addEventListener</span><span class="tok-punc">(</span>
 <span class="tok-punc">}</span><span class="tok-punc">)</span><span class="tok-punc">;</span></code></pre></div>
 <p><code>closest</code> تصعد من العنصر المضغوط إلى أقرب أب يطابق المحدد. هذا النمط يعمل مع أي عدد من العناصر، حتى التي تُضاف بعد ربط الحدث.</p>
 
-<h2 id="s4">تطبيق المهام كاملًا</h2>
+<section class="step" data-i="3" data-t="blank">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل الحدث الذي نستمع إليه عند الضغط على زر:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">تطبيق المهام كاملًا</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><span class="cb-name">index.html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">&lt;!DOCTYPE html&gt;</span>
 <span class="tok-punc">&lt;</span><span class="tok-tag">html</span> <span class="tok-attr">lang</span>=<span class="tok-str">"ar"</span> <span class="tok-attr">dir</span>=<span class="tok-str">"rtl"</span>&gt;
 <span class="tok-punc">&lt;</span><span class="tok-tag">head</span>&gt;
@@ -222,9 +243,15 @@ list.<span class="tok-fn">addEventListener</span><span class="tok-punc">(</span>
 <span class="tok-fn">render</span><span class="tok-punc">(</span><span class="tok-punc">)</span><span class="tok-punc">;</span></code></pre></div>
 <div class="callout tip"><span class="ic">i</span><div><b>جرّبه الآن</b><p>احفظ الملفين في مجلد واحد، وافتح <code>index.html</code>. أضف مهامًا، ثم أغلق المتصفح وافتحه: ستجدها كما هي. هذا أول تطبيق كامل لك — بيانات، واجهة، أحداث، وحفظ.</p></div></div>
 
-<h2 id="s5">ما بعده</h2>
+<section class="step" data-i="4" data-t="run">
+  <div class="step-head"><span class="step-n">05</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب دالة تُرجع عدد المهام غير المكتملة في مصفوفة كائنات، واطبع الناتج لـ <bdi dir="ltr">[done:true,</bdi> <bdi dir="ltr">done:false,</bdi> <bdi dir="ltr">done:false].</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">ما بعده</h2>
 <p>أصبحت تعرف كيف تبني تطبيقًا كاملًا بلا مكتبات. الخطوة التالية: <code>fetch</code> لجلب بيانات من خادم، ثم مكتبة مثل React لتنظيم الواجهات الكبيرة. لكن الأساس الذي بنيته الآن هو ما يجعل تعلمها سهلًا.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="javascript-08" data-gate="1">[{"t": "mcq", "gate": true, "q": "خطوات هذا الدرس مشروع متكامل: كل خطوة تُفتح بعد إتمام التي قبلها. ابدأ بتحديد الهدف: ما أول ما يجب أن يفعله مشروعك؟", "o": ["أن يبدو جميلًا قبل أن يعمل", "أن يعمل بأبسط شكل ثم يُحسَّن", "أن يحتوي كل الميزات", "أن يُنشر أولًا"], "a": 1, "why": "القاعدة الذهبية: اجعله يعمل، ثم اجعله صحيحًا، ثم اجعله جميلًا. المشروع الذي يعمل بأبسط شكل يمكن تحسينه؛ المشروع الجميل المعطّل لا يفيد.", "wrong": {"0": "الشكل يأتي بعد أن يعمل الأساس.", "2": "كل الميزات في البداية تعني مشروعًا لا ينتهي.", "3": "النشر يأتي في النهاية."}}, {"t": "mcq", "q": "ما الذي يفعله {{event.preventDefault()}} داخل معالج إرسال نموذج؟", "o": ["يحذف النموذج", "يمنع إعادة تحميل الصفحة الافتراضية", "يرسل البيانات للسيرفر", "يوقف كل السكربتات"], "a": 1, "why": "السلوك الافتراضي للإرسال هو إعادة تحميل الصفحة، وهو ما يمحو ما كتبه المستخدم ويعطّل JS بعده.", "wrong": {"0": "لا يحذف شيئًا، يمنع سلوكًا افتراضيًا فقط.", "2": "الإرسال للسيرفر يحتاج fetch أو إرسالًا حقيقيًا.", "3": "يوقف السلوك الافتراضي لهذا الحدث فقط."}}, {"t": "order", "q": "رتّب خطوات إضافة مهمة جديدة في تطبيق مهام.", "lines": ["const input = document.getElementById(\"task\");", "const text = input.value.trim();", "if (!text) return;", "const li = document.createElement(\"li\");", "li.textContent = text;", "list.appendChild(li);", "input.value = \"\";"], "why": "اقرأ، تحقّق، أنشئ، املأ، أضف للصفحة، ثم نظّف الحقل."}, {"t": "blank", "q": "أكمل الحدث الذي نستمع إليه عند الضغط على زر:", "code": "btn.addEventListener(\"___\", function () {\n  console.log(\"تم الضغط\");\n});", "a": ["click"], "hint": "خمسة حروف إنجليزية.", "why": "click هو حدث الضغط القياسي على الأزرار والروابط."}, {"t": "run", "q": "اكتب دالة تُرجع عدد المهام غير المكتملة في مصفوفة كائنات، واطبع الناتج لـ [done:true, done:false, done:false].", "starter": "const tasks = [{ done: true }, { done: false }, { done: false }];\nconst left = tasks.filter(function (t) { return !t.done; }).length;\nconsole.log(left);", "expect": {"kind": "js", "out": "2"}, "hint": "filter تُبقي ما يحقق الشرط، وlength تعطي العدد.", "why": "هذا جوهر تطبيق المهام: عدّ ما تبقّى لعرضه للمستخدم."}]</script>
         <div class="editor" data-lang="js" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">app.js</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">const button = document.querySelector("#save");
@@ -328,6 +355,7 @@ button.addEventListener("click", (event) =&gt; {
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

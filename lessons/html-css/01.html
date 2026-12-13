@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 01 من 08</span>
           <span class="chip">12 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>أساسيات الويب: HTML و CSS</span>
         </div>
         <div class="prose">
 <p>قبل أن تكتب أول وسم، افهم ما الذي يحدث عندما تفتح موقعًا. الفكرة كلها ثلاثة أطراف: <strong>جهازك</strong> (وفيه المتصفح)، و<strong>الخادم</strong> (حاسوب آخر يحتفظ بالملفات)، و<strong>الشبكة</strong> بينهما. لا شيء أكثر من ذلك.</p>
 
-<h2 id="s1">الرحلة في أربع خطوات</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">عندما تكتب عنوان موقع في المتصفح وتضغط Enter، ما أول شيء يحدث؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">الرحلة في أربع خطوات</h2>
 <p>تكتب <code>example.com</code> وتضغط Enter. يحدث هذا بالترتيب:</p>
 <ul>
   <li><strong>DNS:</strong> المتصفح لا يعرف «example.com»، يعرف أرقامًا. يسأل نظام أسماء النطاقات عن عنوان IP الخاص بالموقع، فيرد عليه برقم مثل <code>93.184.216.34</code>. هذا هو دليل الهاتف الخاص بالإنترنت.</li>
@@ -96,7 +102,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 </ul>
 <div class="callout tip"><span class="ic">i</span><div><b>جرّبها بنفسك</b><p>افتح أي موقع، اضغط بزر الفأرة الأيمن ثم «عرض مصدر الصفحة» (View Source). ما تراه هو نفس نوع الملف الذي ستكتبه في الدرس القادم، حرفيًا.</p></div></div>
 
-<h2 id="s2">ثلاثة ملفات، ثلاث وظائف</h2>
+<section class="step" data-i="1" data-t="mcq">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أي طبقة مسؤولة عن الشكل: الألوان والمسافات والخطوط؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">ثلاثة ملفات، ثلاث وظائف</h2>
 <p>كل موقع في الدنيا، من صفحة شخصية إلى تطبيق ضخم، يقوم على ثلاث طبقات. افصل بينها في ذهنك من اليوم الأول:</p>
 <ul>
   <li><strong>HTML</strong> — البنية والمعنى: هذا عنوان، هذه فقرة، هذه صورة، هذا زر.</li>
@@ -105,7 +116,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 </ul>
 <p>خطأ المبتدئين الأشهر هو خلط الثلاثة: تنسيق داخل HTML، أو سلوك داخل CSS. كل طبقة تعيش في ملفها، وكل ملف يعرف وظيفته فقط.</p>
 
-<h2 id="s3">أول ملف لك</h2>
+<section class="step" data-i="2" data-t="order">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">رتّب السطور</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">رتّب ما يحدث عند فتح صفحة ويب، من الأول إلى الأخير.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">أول ملف لك</h2>
 <p>أنشئ مجلدًا باسم <code>my-site</code>، وبداخله ملفًا باسم <code>index.html</code>. اسم <code>index</code> ليس صدفة: الخادم يقدّمه تلقائيًا عندما يطلب أحدهم المجلد نفسه. اكتب فيه هذا، ثم افتحه بالنقر المزدوج:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><span class="cb-name">index.html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">&lt;!DOCTYPE html&gt;</span>
 <span class="tok-punc">&lt;</span><span class="tok-tag">html</span> <span class="tok-attr">lang</span>=<span class="tok-str">"ar"</span> <span class="tok-attr">dir</span>=<span class="tok-str">"rtl"</span>&gt;
@@ -120,7 +136,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">&lt;/</span><span class="tok-tag">html</span>&gt;</code></pre></div>
 <p>سترى عنوانًا وفقرة. لا خادم، لا إنترنت، لا شيء معقّد: المتصفح قرأ الملف من قرصك ورسمه. الملف الذي تفتحه مباشرة يبدأ عنوانه في شريط العنوان بـ <code>file://</code> بدلًا من <code>https://</code> — هذا كل الفرق.</p>
 
-<h2 id="s4">الأدوات التي تحتاجها فقط</h2>
+<section class="step" data-i="3" data-t="run">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب أول سطر <bdi dir="ltr">HTML</bdi> لك: عنوان من المستوى الأول يحتوي اسمك، ثم شغّله.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">الأدوات التي تحتاجها فقط</h2>
 <p>لا تحتاج برامج غالية ولا إعدادات. تحتاج شيئين:</p>
 <ul>
   <li><strong>محرر نصوص:</strong> VS Code مجاني، أو حتى Notepad. المهم أن يحفظ بترميز UTF-8.</li>
@@ -128,6 +149,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 </ul>
 <div class="callout"><span class="ic">!</span><div><b>لماذا UTF-8؟</b><p>لأن صفحتك عربية. بدون <code>meta charset="utf-8"</code> ستظهر الحروف كرموز غريبة. هذا السطر يحلّ مشكلة تبدو مستحيلة، وهو أول ما ينساه المبتدئ.</p></div></div>
 </div>
+        <script type="application/json" id="stepData" data-lesson="html-css-01">[{"t": "mcq", "q": "عندما تكتب عنوان موقع في المتصفح وتضغط Enter، ما أول شيء يحدث؟", "o": ["يرسل المتصفح طلب HTTP إلى الخادم", "يسأل DNS عن عنوان IP الخاص بالموقع", "ينزّل المتصفح ملف CSS", "يرسم المتصفح الصفحة على الشاشة"], "a": 1, "why": "المتصفح لا يعرف أين الخادم؛ اسم الموقع مجرد اسم. أول خطوة هي DNS ليحوّل الاسم إلى عنوان IP، وبعدها يبدأ الطلب.", "wrong": {"0": "الطلب يحتاج عنوان IP أولًا؛ لا يمكن إرساله قبل أن يعرف المتصفح أين يذهب.", "2": "ملف CSS لا يُطلب إلا بعد وصول HTML وقراءته، فهو ليس أول خطوة.", "3": "الرسم آخر ما يحدث، بعد وصول كل الملفات."}}, {"t": "mcq", "q": "أي طبقة مسؤولة عن الشكل: الألوان والمسافات والخطوط؟", "o": ["HTML", "CSS", "JavaScript", "DNS"], "a": 1, "why": "HTML يحدد البنية والمعنى، CSS يحدد الشكل، JavaScript يحدد السلوك.", "wrong": {"0": "HTML يصف ما هو العنصر (عنوان، فقرة، صورة)، لا كيف يبدو.", "2": "JavaScript تتحكم في السلوك عند التفاعل، لا في الألوان.", "3": "DNS نظام أسماء نطاقات، لا علاقة له بشكل الصفحة."}}, {"t": "order", "q": "رتّب ما يحدث عند فتح صفحة ويب، من الأول إلى الأخير.", "lines": ["يسأل المتصفح DNS عن عنوان IP للموقع", "يرسل المتصفح طلب GET إلى الخادم", "يرد الخادم بملف HTML وحالة 200", "يطلب المتصفح ملفي CSS و JavaScript", "يرسم المتصفح الصفحة على الشاشة"], "why": "الترتيب هو جوهر الفكرة: اسم ← عنوان ← طلب ← رد ← ملفات إضافية ← رسم."}, {"t": "run", "q": "اكتب أول سطر HTML لك: عنوان من المستوى الأول يحتوي اسمك، ثم شغّله.", "starter": "<h1>اسمك هنا<\/h1>", "expect": {"kind": "html", "sel": "h1"}, "hint": "الوسم يفتح ويُغلق: &lt;h1&gt; ثم النص ثم &lt;/h1&gt;", "why": "h1 هو العنوان الرئيسي للصفحة، ويُغلق دائمًا."}]</script>
         <div class="editor" data-lang="html" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">index.html</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">&lt;!DOCTYPE html&gt;
@@ -236,6 +258,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

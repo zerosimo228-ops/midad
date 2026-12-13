@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 01 من 08</span>
           <span class="chip">12 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>JavaScript: لغة تفاعل الويب</span>
         </div>
         <div class="prose">
 <p>HTML بنية، CSS شكل، وJavaScript <strong>سلوك</strong>. هي اللغة التي تجعل الصفحة تتفاعل: تحسب، تتحقق، تغيّر المحتوى، تحفظ، وتتصل بالخادم. وهي اليوم تعمل في المتصفح وعلى الخادم (Node.js) وعلى الجوال.</p>
 
-<h2 id="s1">أين تُشغَّل؟</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أين يُنفَّذ كود <bdi dir="ltr">JavaScript</bdi> في صفحة ويب عادية؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">أين تُشغَّل؟</h2>
 <p>أسرع مكان للتجربة هو console في المتصفح: افتح أي صفحة، اضغط <code>F12</code>، ثم تبويب Console. اكتب <code>2 + 2</code> واضغط Enter. سترى <code>4</code>. هذه بيئة حقيقية كاملة، بلا تنصيب أي شيء.</p>
 <p>وللكود الذي يخص صفحتك، اربط ملفًا في نهاية <code>body</code>:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">body</span>&gt;
@@ -97,7 +103,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">&lt;/</span><span class="tok-tag">body</span>&gt;</code></pre></div>
 <p>لماذا في النهاية؟ لأن المتصفح يقرأ الصفحة من أعلى لأسفل. لو وضعت السكربت في <code>head</code> وحاول الوصول إلى عنصر لم يُقرأ بعد، ستحصل على <code>null</code>.</p>
 
-<h2 id="s2">أول سطر مفيد</h2>
+<section class="step" data-i="1" data-t="mcq">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الذي يظهر في <bdi dir="ltr">console</bdi> من هذه التعليمة؟ <code class="iq" dir="ltr">console.log(2 + 3)</code></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">أول سطر مفيد</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><span class="cb-name">app.js</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> title = document.<span class="tok-fn">getElementById</span><span class="tok-punc">(</span><span class="tok-str">"title"</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
 title.textContent = <span class="tok-str">"مرحبًا يا إسلام"</span><span class="tok-punc">;</span>
 
@@ -113,7 +124,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span clas
 </ul>
 <div class="callout"><span class="ic">!</span><div><b>لا تخف من اللون الأحمر</b><p>الخطأ معلومة، لا عقاب. كل مطوّر يرى مئات الأخطاء يوميًا. الفرق أنه يقرأ أول سطر من الرسالة بدل أن يغيّر الكود عشوائيًا.</p></div></div>
 
-<h2 id="s4">console أكثر من log</h2>
+<section class="step" data-i="2" data-t="blank">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل الوسم الذي يضم كود <bdi dir="ltr">JavaScript</bdi> داخل صفحة <bdi dir="ltr">HTML:</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">console أكثر من log</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span class="tok-str">"رسالة عادية"</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
 console.<span class="tok-fn">warn</span><span class="tok-punc">(</span><span class="tok-str">"تحذير: قيمة غير متوقعة"</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
 console.<span class="tok-fn">error</span><span class="tok-punc">(</span><span class="tok-str">"خطأ حقيقي"</span><span class="tok-punc">)</span><span class="tok-punc">;</span>
@@ -123,13 +139,19 @@ console.<span class="tok-fn">table</span><span class="tok-punc">(</span>user<spa
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span class="tok-punc">{</span> user <span class="tok-punc">}</span><span class="tok-punc">)</span><span class="tok-punc">;</span></code></pre></div>
 <p>و<code>console.table</code> يعرض المصفوفات والكائنات كجدول، وهو أفضل من طباعة عشرين سطرًا.</p>
 
-<h2 id="s5">أشهر أخطاء البداية</h2>
+<section class="step" data-i="3" data-t="run">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اطبع رسالة واحدة في console، ثم شغّل لتراها في اللوحة.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">أشهر أخطاء البداية</h2>
 <ul>
   <li>حساسية حالة الأحرف: <code>myName</code> ليست <code>myname</code>.</li>
   <li>نقطتان بدل فاصلة منقوطة: <code>if (x &gt; 2);</code> تُنهي الشرط فورًا وتبقى الكتلة منفصلة.</li>
   <li>علامة يساوي واحدة في المقارنة: <code>if (x = 5)</code> تُسنِد وتكون صحيحة دائمًا.</li>
 </ul>
 </div>
+        <script type="application/json" id="stepData" data-lesson="javascript-01">[{"t": "mcq", "q": "أين يُنفَّذ كود JavaScript في صفحة ويب عادية؟", "o": ["على الخادم الذي يستضيف الموقع", "داخل متصفح الزائر", "في قاعدة البيانات", "داخل ملف CSS"], "a": 1, "why": "JavaScript لغة تعمل داخل المتصفح على جهاز الزائر، فترى الصفحة وتتفاعل معها دون أن تعود إلى الخادم.", "wrong": {"0": "الخادم يرسل الملفات فقط. JS في هذه الدروس يعمل في المتصفح.", "2": "قواعد البيانات تخزّن البيانات، ولا تنفّذ JavaScript.", "3": "CSS للشكل فقط، ولا ينفّذ منطقًا."}}, {"t": "mcq", "q": "ما الذي يظهر في console من هذه التعليمة؟ {{console.log(2 + 3)}}", "o": ["23", "5", "2 3", "خطأ"], "a": 1, "why": "الرقمان بلا علامات تنصيص، فالجمع حسابي: 5. لو كان أحدهما نصًا لصار الدمج 23.", "wrong": {"0": "الدمج يحدث فقط إذا كان أحد الطرفين نصًا بين علامتي تنصيص.", "2": "console.log تطبع قيمة واحدة هنا، لا قيمتين.", "3": "لا خطأ: جمع رقمين عملية صحيحة."}}, {"t": "blank", "q": "أكمل الوسم الذي يضم كود JavaScript داخل صفحة HTML:", "code": "<___>\n  console.log(\"مرحبًا\");\n<\/script>", "a": ["script"], "hint": "ستة حروف، وهو نفسه المذكور في سطر الإغلاق.", "why": "كل كود JS داخل صفحة HTML يوضع بين <script> و <\/script>، أو في ملف خارجي يُربط به."}, {"t": "run", "q": "اطبع رسالة واحدة في console، ثم شغّل لتراها في اللوحة.", "starter": "console.log(\"مرحبًا\");", "expect": {"kind": "js", "out": "مرحبًا"}, "hint": "النص بين علامتي تنصيص، وبين قوسي console.log.", "why": "console.log هي أبسط أداة تشخيص: تُظهر قيمة أثناء التشغيل."}]</script>
         <div class="editor" data-lang="js" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">app.js</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">const title = document.getElementById("title");
@@ -231,6 +253,7 @@ console.log("الصفحة جاهزة");</textarea></div><div class="out" role="s
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

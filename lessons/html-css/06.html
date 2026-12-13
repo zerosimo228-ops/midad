@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 06 من 08</span>
           <span class="chip">20 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>أساسيات الويب: HTML و CSS</span>
         </div>
         <div class="prose">
 <p>إذا فهمت هذا الدرس وحده، ستحلّ 80% من مشاكل التنسيق التي تُربك المبتدئين. كل عنصر في الصفحة مستطيل، وله أربع طبقات.</p>
 
-<h2 id="s1">نموذج الصندوق</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">العنصر <bdi dir="ltr">width:100px</bdi> و <bdi dir="ltr">padding:20px</bdi> و <bdi dir="ltr">border:5px.</bdi> كم عرضه الكلي مع <bdi dir="ltr">box-sizing:</bdi> border-box؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">نموذج الصندوق</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">.card</span> <span class="tok-punc">{</span>
   <span class="tok-prop">width</span><span class="tok-punc">:</span> <span class="tok-num">300px</span><span class="tok-punc">;</span>
   <span class="tok-prop">padding</span><span class="tok-punc">:</span> <span class="tok-num">20px</span><span class="tok-punc">;</span>        <span class="tok-com">/* مساحة داخلية بين المحتوى والإطار */</span>
@@ -101,7 +107,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 
 <div class="callout warn"><span class="ic">!</span><div><b>الهامش يتصادم</b><p>هامش عنصرين متجاورين رأسيًا لا يُجمع، بل يأخذ الأكبر منهما فقط. هذا «انهيار الهوامش» سلوك مقصود في CSS، وسببه الحقيقي معظم المسافات الغريبة التي تراها.</p></div></div>
 
-<h2 id="s2">أنواع العرض</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل الخاصية التي تجعل حساب العرض يشمل الحشو والحدود:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">أنواع العرض</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">p</span>    <span class="tok-punc">{</span> <span class="tok-prop">display</span><span class="tok-punc">:</span> <span class="tok-builtin">block</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>        <span class="tok-com">/* يأخذ سطرًا كاملًا */</span>
 <span class="tok-sel">span</span> <span class="tok-punc">{</span> <span class="tok-prop">display</span><span class="tok-punc">:</span> <span class="tok-builtin">inline</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>       <span class="tok-com">/* داخل السطر، لا يقبل عرضًا أو ارتفاعًا */</span>
 <span class="tok-sel">.tag</span> <span class="tok-punc">{</span> <span class="tok-prop">display</span><span class="tok-punc">:</span> <span class="tok-builtin">inline-block</span><span class="tok-punc">;</span> <span class="tok-punc">}</span> <span class="tok-com">/* داخل السطر لكنه صندوق كامل */</span>
@@ -117,7 +128,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">}</span></code></pre></div>
 <p>لاحظ <code>margin-inline</code> و<code>padding-inline</code> بدل <code>margin-left/right</code>: هما يحترمان اتجاه الصفحة. في صفحة عربية (<code>dir="rtl"</code>) يعني <code>inline-start</code> اليمين. اكتب بهذه الخصائص مرة واحدة، ويعمل موقعك في العربية والإنجليزية.</p>
 
-<h2 id="s4">التموضع</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اصنع صندوقًا بعرض <bdi dir="ltr">200px</bdi> وحشو <bdi dir="ltr">16px</bdi> وحدود ظاهرة، ثم شغّل لتراه.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">التموضع</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">.header</span> <span class="tok-punc">{</span> <span class="tok-prop">position</span><span class="tok-punc">:</span> <span class="tok-builtin">sticky</span><span class="tok-punc">;</span> <span class="tok-prop">top</span><span class="tok-punc">:</span> <span class="tok-num">0</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>   <span class="tok-com">/* يلتصق أعلى الشاشة عند التمرير */</span>
 
 <span class="tok-sel">.badge</span> <span class="tok-punc">{</span>
@@ -135,7 +151,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 </ul>
 <p>و<code>z-index</code> يحدد من يعلو من: يعمل فقط على العناصر المموضَعة، ويُقارن داخل نفس الأب.</p>
 
-<h2 id="s5">تمرين ذهني: بطاقة</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أي قيمة <bdi dir="ltr">display</bdi> تجعل العنصر يبدأ سطرًا جديدًا ويأخذ العرض كله؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">تمرين ذهني: بطاقة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">.card</span> <span class="tok-punc">{</span>
   <span class="tok-prop">background</span><span class="tok-punc">:</span> <span class="tok-num">#fff</span><span class="tok-punc">;</span>
   <span class="tok-prop">border</span><span class="tok-punc">:</span> <span class="tok-num">1px</span> <span class="tok-builtin">solid</span> <span class="tok-num">#e6e3de</span><span class="tok-punc">;</span>
@@ -147,6 +168,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-sel">.card</span> <span class="tok-sel">p</span>  <span class="tok-punc">{</span> <span class="tok-prop">margin</span><span class="tok-punc">:</span> <span class="tok-num">0</span><span class="tok-punc">;</span> <span class="tok-prop">color</span><span class="tok-punc">:</span> <span class="tok-num">#5a6470</span><span class="tok-punc">;</span> <span class="tok-prop">line-height</span><span class="tok-punc">:</span> <span class="tok-num">1.7</span><span class="tok-punc">;</span> <span class="tok-punc">}</span></code></pre></div>
 <p>هذه البطاقة تبدو «احترافية» لأنها تتبع قواعد صغيرة: حشوة متساوية، إطار خفيف، ظل ناعم بلا سواد ثقيل، ومسافة واضحة بين العنوان والوصف.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="html-css-06">[{"t": "mcq", "q": "العنصر width:100px و padding:20px و border:5px. كم عرضه الكلي مع box-sizing: border-box؟", "o": ["100px", "150px", "120px", "70px"], "a": 0, "why": "مع border-box يشمل العرض المحتوى والحشو والحدود: يبقى 100px كما هو، والمحتوى الداخلي هو ما يتقلّص.", "wrong": {"1": "150px يحدث في content-box حيث تُضاف الحشوة والحدود فوق العرض.", "2": "لا يُحسب بهذه الطريقة.", "3": "العرض لا ينقص تحت 100px."}}, {"t": "blank", "q": "أكمل الخاصية التي تجعل حساب العرض يشمل الحشو والحدود:", "code": "* {\n  box-sizing: ___;\n}", "a": ["border-box"], "hint": "كلمتان بشرطة: border ثم box.", "why": "border-box تجعل width تعني العرض النهائي، وهو ما يمنع المفاجآت في التخطيط."}, {"t": "run", "q": "اصنع صندوقًا بعرض 200px وحشو 16px وحدود ظاهرة، ثم شغّل لتراه.", "starter": "<style>.box{width:200px;padding:16px;border:1px solid #0a0;box-sizing:border-box}<\/style>\n<div class=\"box\">محتوى<\/div>", "expect": {"kind": "html", "sel": ".box"}, "hint": "اجمع width و padding و border في قاعدة واحدة.", "why": "الصندوق هو أساس كل تخطيط في CSS."}, {"t": "mcq", "q": "أي قيمة display تجعل العنصر يبدأ سطرًا جديدًا ويأخذ العرض كله؟", "o": ["inline", "block", "inline-block", "none"], "a": 1, "why": "block يبدأ سطرًا ويشغل العرض المتاح. inline يجري مع النص، وinline-block يقبل الأبعاد لكنه لا يبدأ سطرًا.", "wrong": {"0": "inline يجري داخل السطر ولا يقبل width/height.", "2": "inline-block يقبل الأبعاد لكنه يبقى في السطر.", "3": "none يخفي العنصر كليًا."}}]</script>
         <div class="editor" data-lang="css" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">style.css</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">.card {
@@ -250,6 +272,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

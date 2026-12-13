@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 06 من 08</span>
           <span class="chip">18 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>Python: البرمجة العامة</span>
         </div>
         <div class="prose">
 <p>كل برنامج حقيقي يتعامل مع ملفات أو مدخلات لا تتحكم فيها. ومعنى «لا تتحكم» أن الأخطاء ستحدث: ملف مفقود، سطر مشوّه، مستخدم يكتب نصًا بدل رقم. المهارة هي توقّعها.</p>
 
-<h2 id="s1">قراءة ملف</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الذي يفعله <bdi dir="ltr">try</bdi> <bdi dir="ltr">/</bdi> except؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">قراءة ملف</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">with</span> <span class="tok-builtin">open</span>(<span class="tok-str">"notes.txt"</span>, <span class="tok-str">"r"</span>, encoding=<span class="tok-str">"utf-8"</span>) <span class="tok-kw">as</span> f:
     content = f.<span class="tok-fn">read</span>()
 
@@ -100,7 +106,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <p><code>strip()</code> ضروري: كل سطر يأتي معه <code>
 </code> في نهايته، ومقارنة نص فيه سطر جديد بمفتاح ستكون خاطئة دائمًا.</p>
 
-<h2 id="s3">الكتابة</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل الصيغة الصحيحة لفتح ملف للقراءة:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">الكتابة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">with</span> <span class="tok-builtin">open</span>(<span class="tok-str">"log.txt"</span>, <span class="tok-str">"a"</span>, encoding=<span class="tok-str">"utf-8"</span>) <span class="tok-kw">as</span> f:
     f.<span class="tok-fn">write</span>(<span class="tok-str">"تم تشغيل البرنامج\n"</span>)</code></pre></div>
 <ul>
@@ -109,7 +120,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <li><code>encoding="utf-8"</code> ضروري للنصوص العربية، وإلا حصلت على رموز مشوّهة على ويندوز.</li>
 </ul>
 
-<h2 id="s4">try / except</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب كودًا يمسك خطأ القسمة على صفر (فحص شكلي: <bdi dir="ltr">try</bdi> و <bdi dir="ltr">except).</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">try / except</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">try</span>:
     age = <span class="tok-builtin">int</span>(<span class="tok-builtin">input</span>(<span class="tok-str">"عمرك؟ "</span>))
     <span class="tok-builtin">print</span>(<span class="tok-str">f"بعد 5 سنوات: {age + 5}"</span>)
@@ -130,7 +146,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <p>التقاط <code>except Exception</code> لكل شيء يخفي أخطاءك البرمجية الحقيقية، ويجعل التشخيص مستحيلًا. التقط ما تتوقعه فقط.</p>
 <div class="callout"><span class="ic">!</span><div><b>else وfinally</b><p><code>else</code> بعد <code>try</code> تُنفَّذ إذا لم يحدث خطأ، و<code>finally</code> تُنفَّذ دائمًا (للتنظيف). ستراهما في الكود الجاهز كثيرًا.</p></div></div>
 
-<h2 id="s6">مسار الملفات</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">لماذا نستخدم <code class="iq" dir="ltr">with</code> عند فتح ملف؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s6">مسار الملفات</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">from</span> pathlib <span class="tok-kw">import</span> Path
 
 base = <span class="tok-fn">Path</span>(__file__).parent       <span class="tok-com"># مجلد السكربت نفسه</span>
@@ -139,6 +160,7 @@ file = base / <span class="tok-str">"data"</span> / <span class="tok-str">"tasks
 <span class="tok-builtin">print</span>(file.<span class="tok-fn">exists</span>())</code></pre></div>
 <p>المسار النسبي يعتمد على مجلد التشغيل، لا على مجلد السكربت — وهذا سبب «الملف موجود لكنه يقول غير موجود». <code>Path(__file__).parent</code> يحلّ المشكلة نهائيًا.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="python-06">[{"t": "mcq", "q": "ما الذي يفعله try / except؟", "o": ["يكرّر الكود", "يمسك الخطأ ويمنع توقف البرنامج", "يعرّف دالة", "يقرأ ملفًا"], "a": 1, "why": "try ينفّذ، وإن حدث خطأ ينتقل إلى except بدل أن يتوقف البرنامج كله.", "wrong": {"0": "التكرار وظيفة الحلقات.", "2": "التعريف بـ def.", "3": "قراءة الملف بـ open، وقد تكون داخل try."}}, {"t": "blank", "q": "أكمل الصيغة الصحيحة لفتح ملف للقراءة:", "code": "with ___(\"notes.txt\", \"r\", encoding=\"utf-8\") as f:\n    print(f.read())", "a": ["open"], "hint": "أربعة حروف، دالة فتح الملفات.", "why": "with open تضمن إغلاق الملف تلقائيًا حتى لو حدث خطأ."}, {"t": "run", "q": "اكتب كودًا يمسك خطأ القسمة على صفر (فحص شكلي: try و except).", "starter": "try:\n    x = 1 / 0\nexcept ZeroDivisionError:\n    print(\"لا يمكن القسمة على صفر\")", "expect": {"kind": "py", "need": ["try\\s*:", "except"], "forbid": []}, "hint": "try ثم except ثم نوع الخطأ.", "why": "الخطأ المتوقع يُعالَج بوضوح بدل أن يسقط البرنامج."}, {"t": "mcq", "q": "لماذا نستخدم {{with}} عند فتح ملف؟", "o": ["لأنه أسرع", "لإغلاق الملف تلقائيًا مهما حدث", "لأنه إلزامي", "لقراءة الملف فقط"], "a": 1, "why": "with تُغلق الملف عند الخروج من الكتلة، حتى لو وقع خطأ في الوسط.", "wrong": {"0": "السرعة ليست السبب.", "2": "يمكن الفتح بلا with لكنك ستُغلق يدويًا.", "3": "تعمل للكتابة أيضًا."}}]</script>
         <div class="editor" data-lang="py" data-run="0">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">main.py</span></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">with open("notes.txt", "r", encoding="utf-8") as f:
@@ -245,6 +267,7 @@ print(content)</textarea></div><div class="out term">Python لا يعمل داخ
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

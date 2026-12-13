@@ -81,6 +81,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 02 من 08</span>
           <span class="chip">16 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>Python: البرمجة العامة</span>
         </div>
         <div class="prose">
@@ -95,7 +96,12 @@ is_student = <span class="tok-kw">True</span>
 <span class="tok-builtin">print</span>(<span class="tok-builtin">type</span>(height)) <span class="tok-com"># &lt;class 'float'&gt;</span></code></pre></div>
 <p>أسماء المتغيّرات بحروف صغيرة وكلمات مفصولة بشرطة سفلية: <code>user_name</code>. هذا عُرف مجتمع Python وليس شرطًا، لكن كل الكود الذي ستقرأه يتبعه.</p>
 
-<h2 id="s1">النصوص</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما نتيجة <code class="iq" dir="ltr">len("برمجة")</code>؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">النصوص</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>course = <span class="tok-str">"Python"</span>
 
 <span class="tok-builtin">print</span>(<span class="tok-builtin">len</span>(course))          <span class="tok-com"># 6</span>
@@ -113,7 +119,12 @@ is_student = <span class="tok-kw">True</span>
 <span class="tok-builtin">print</span>(<span class="tok-str">"-"</span>.<span class="tok-fn">join</span>([<span class="tok-str">"a"</span>, <span class="tok-str">"b"</span>]))  <span class="tok-com"># a-b</span></code></pre></div>
 <p><code>split</code> و<code>join</code> زوجان ستستخدمهما كثيرًا: الأول يحوّل نصًا إلى قائمة، والثاني يجمع قائمة في نص.</p>
 
-<h2 id="s2">f-strings: بناء الجمل</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل لتحويل النص إلى عدد صحيح:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">f-strings: بناء الجمل</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>name = <span class="tok-str">"سارة"</span>
 score = <span class="tok-num">92.456</span>
 
@@ -134,7 +145,12 @@ total = price * qty
 <span class="tok-builtin">print</span>(<span class="tok-builtin">round</span>(total, <span class="tok-num">2</span>))  <span class="tok-com"># 59.97</span></code></pre></div>
 <p>و<code>%</code> ليس للقسمة فقط: هو أداة فحص الزوجية (<code>n % 2 == 0</code>) وأداة تكرار دوري، وستستخدمه كثيرًا.</p>
 
-<h2 id="s4">التحويل والإدخال</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب برنامجًا يجمع رقمين ويطبع الناتج (فحص شكلي).</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">التحويل والإدخال</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>age = <span class="tok-builtin">input</span>(<span class="tok-str">"كم عمرك؟ "</span>)
 <span class="tok-builtin">print</span>(<span class="tok-builtin">type</span>(age))   <span class="tok-com"># &lt;class 'str'&gt; — دائمًا نص</span>
 
@@ -142,13 +158,19 @@ age = <span class="tok-builtin">int</span>(age)     <span class="tok-com"># حو
 <span class="tok-builtin">print</span>(<span class="tok-str">f"بعد عشر سنوات سيكون عمرك {age + 10}"</span>)</code></pre></div>
 <div class="callout warn"><span class="ic">!</span><div><b>input ترجع نصًا دائمًا</b><p>لو كتب المستخدم 18، فأنت تحصل على النص "18". محاولة <code>"18" + 10</code> تُنتج <code>TypeError</code>. حوّل دائمًا بـ <code>int()</code> أو <code>float()</code>، وتوقّع أن يكتب المستخدم شيئًا غير رقمي.</p></div></div>
 
-<h2 id="s5">None</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما نوع القيمة في <code class="iq" dir="ltr">x = 3.5</code>؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">None</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code>result = <span class="tok-kw">None</span>
 
 <span class="tok-kw">if</span> result <span class="tok-kw">is</span> <span class="tok-kw">None</span>:
     <span class="tok-builtin">print</span>(<span class="tok-str">"لا توجد نتيجة بعد"</span>)</code></pre></div>
 <p><code>None</code> تعني «لا قيمة». قارنها بـ <code>is None</code> لا <code>== None</code>؛ هذا هو الأسلوب الصحيح في Python.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="python-02">[{"t": "mcq", "q": "ما نتيجة {{len(\"برمجة\")}}؟", "o": ["6", "5", "7", "خطأ"], "a": 1, "why": "خمسة حروف: ب ر م ج ة. len تحسب عدد الحروف في النص.", "wrong": {"0": "عدّ الحروف يعطي 5.", "2": "لا يوجد حرف سادس أو سابع.", "3": "الدالة صحيحة على النصوص."}}, {"t": "blank", "q": "أكمل لتحويل النص إلى عدد صحيح:", "code": "age = \"20\"\nn = ___(age)\nprint(n + 1)", "a": ["int"], "hint": "ثلاثة حروف، اختصار integer.", "why": "int تحوّل النص الرقمي إلى عدد فيصبح الجمع حسابيًا (21) لا دمجًا."}, {"t": "run", "q": "اكتب برنامجًا يجمع رقمين ويطبع الناتج (فحص شكلي).", "starter": "a = 4\nb = 6\nprint(a + b)", "expect": {"kind": "py", "need": ["print\\s*\\(", "\\+"], "forbid": []}, "hint": "عرّف متغيرين ثم اطبعهما مجموعهما.", "why": "المتغيرات تحمل القيم، والطباعة تُظهر الناتج."}, {"t": "mcq", "q": "ما نوع القيمة في {{x = 3.5}}؟", "o": ["int", "float", "str", "bool"], "a": 1, "why": "الفاصلة العشرية تجعلها float. int للأعداد الصحيحة، وstr للنصوص.", "wrong": {"0": "int للأعداد الصحيحة بلا فاصلة.", "2": "str نص بين علامتي تنصيص.", "3": "bool قيمتها True أو False."}}]</script>
         <div class="editor" data-lang="py" data-run="0">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">main.py</span></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">name = "إسلام"
@@ -259,6 +281,7 @@ print(type(height)) # &lt;class 'float'&gt;</textarea></div><div class="out term
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 03 من 08</span>
           <span class="chip">15 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>JavaScript: لغة تفاعل الويب</span>
         </div>
         <div class="prose">
 <p>البرنامج بلا شروط خط مستقيم لا يقرر شيئًا. الشروط هي أول ما يجعل الكود «ذكيًا»: إذا كان كذا افعل كذا، وإلا افعل غيره.</p>
 
-<h2 id="s1">المقارنة: استخدم دائمًا ===</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما قيمة <code class="iq" dir="ltr">5 === "5"</code>؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">المقارنة: استخدم دائمًا ===</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-num">5</span> === <span class="tok-num">5</span>      <span class="tok-com">// true  (قيمة ونوع)</span>
 <span class="tok-num">5</span> == <span class="tok-str">"5"</span>     <span class="tok-com">// true  (يقارن بعد تحويل النوع — لا تستخدمه)</span>
 <span class="tok-num">5</span> !== <span class="tok-num">6</span>      <span class="tok-com">// true</span>
@@ -108,7 +114,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">}</span></code></pre></div>
 <p>لاحظ ترتيب الفحص: من الأعلى للأدنى. لو بدأت بـ <code>score >= 50</code>، لأصبح كل أحد ناجحًا وتوقف الفحص عند أول شرط يتحقق.</p>
 
-<h2 id="s3">العوامل المنطقية</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل العامل المنطقي: «إذا كان العمر <bdi dir="ltr">18</bdi> أو أكثر»:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">العوامل المنطقية</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> age = <span class="tok-num">20</span><span class="tok-punc">;</span>
 <span class="tok-kw">const</span> hasTicket = <span class="tok-kw">true</span><span class="tok-punc">;</span>
 
@@ -130,7 +141,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span>!isOpen<sp
   <li>الترتيب: <code>!</code> أولًا، ثم <code>&amp;&amp;</code>، ثم <code>||</code>. عند الشك ضع أقواسًا.</li>
 </ul>
 
-<h2 id="s4">القيم التي تُعتبر false</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب شرطًا يطبع «بالغ» إذا كان <bdi dir="ltr">age</bdi> أكبر من أو يساوي 18، و«قاصر» غير ذلك. شغّل مع <bdi dir="ltr">age</bdi> <bdi dir="ltr">=</bdi> <bdi dir="ltr">20.</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">القيم التي تُعتبر false</h2>
 <p>في JavaScript كل قيمة تُعتبر صحيحة إلا ست قيم: <code>false</code>، <code>0</code>، <code>""</code>، <code>null</code>، <code>undefined</code>، <code>NaN</code>. هذا يعني أن <code>if (name)</code> يكفي للتحقق من أن النص غير فارغ.</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> name = <span class="tok-str">""</span><span class="tok-punc">;</span>
 
@@ -146,7 +162,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span>!isOpen<sp
 <span class="tok-kw">const</span> label = <span class="tok-str">`السعر: ${price} جنيهًا`</span><span class="tok-punc">;</span></code></pre></div>
 <p>سطر واحد بدل خمسة. استخدمه للاختيار البسيط فقط؛ إذا احتجت شروطًا متداخلة، ارجع إلى <code>if</code> لأن القراءة أهم من الاختصار.</p>
 
-<h2 id="s6">switch للحالات المتعددة</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أي عامل يعني «و» المنطقية (يجب تحقق الشرطين)؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s6">switch للحالات المتعددة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> day = <span class="tok-str">"الجمعة"</span><span class="tok-punc">;</span>
 
 <span class="tok-kw">switch</span> <span class="tok-punc">(</span>day<span class="tok-punc">)</span> <span class="tok-punc">{</span>
@@ -159,6 +180,7 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span>!isOpen<sp
 <span class="tok-punc">}</span></code></pre></div>
 <p>لا تنسَ <code>break</code>، وإلا انتقل التنفيذ إلى الحالة التالية (وهو أحيانًا مفيد عن قصد، كما في المثال أعلاه).</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="javascript-03">[{"t": "mcq", "q": "ما قيمة {{5 === \"5\"}}؟", "o": ["true", "false", "خطأ", "undefined"], "a": 1, "why": "=== يقارن النوع أيضًا: رقم مقابل نص، فالنتيجة false. أما 5 == \"5\" فتعطي true لأن == يحوّل النوع.", "wrong": {"0": "الطرفان مختلفان في النوع، و=== لا يتسامح في ذلك.", "2": "المقارنة صحيحة نحويًا وتُرجع قيمة منطقية.", "3": "undefined تعني «لا قيمة»، لا نتيجة مقارنة."}}, {"t": "blank", "q": "أكمل العامل المنطقي: «إذا كان العمر 18 أو أكثر»:", "code": "let age = 20;\nif (age ___ 18) {\n  console.log(\"بالغ\");\n}", "a": [">="], "hint": "علامتان: أكبر من أو يساوي.", "why": ">= تعني «أكبر من أو يساوي»، فتشمل 18 نفسها."}, {"t": "run", "q": "اكتب شرطًا يطبع «بالغ» إذا كان age أكبر من أو يساوي 18، و«قاصر» غير ذلك. شغّل مع age = 20.", "starter": "let age = 20;\nif (age >= 18) {\n  console.log(\"بالغ\");\n} else {\n  console.log(\"قاصر\");\n}", "expect": {"kind": "js", "out": "بالغ"}, "hint": "if / else: واحد منهما فقط ينفّذ.", "why": "الشرط يقرر أي فرع يعمل، ولا يعمل الاثنان معًا أبدًا."}, {"t": "mcq", "q": "أي عامل يعني «و» المنطقية (يجب تحقق الشرطين)؟", "o": ["||", "&&", "!", "=="], "a": 1, "why": "&& تعني AND: الطرفان معًا. || تعني OR: أحدهما يكفي. ! تعني النفي.", "wrong": {"0": "|| تعني «أو»: يكفي تحقق أحد الشرطين.", "2": "! تنفي القيمة، لا تجمع شرطين.", "3": "== مقارنة قيمة، لا ربط منطقي."}}]</script>
         <div class="editor" data-lang="js" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">app.js</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">5 === 5      // true  (قيمة ونوع)
@@ -261,6 +283,7 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span>!isOpen<sp
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

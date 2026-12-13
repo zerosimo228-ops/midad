@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 08 من 08</span>
           <span class="chip">24 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 5 تمارين</span>
           <span>أساسيات الويب: HTML و CSS</span>
         </div>
         <div class="prose">
 <p>أكثر من نصف زوار أي موقع يستخدمون الجوال. التصميم المتجاوب ليس «نسخة ثانية» من الموقع، بل تصميم واحد يتمدد ويضيق بذكاء. الطريقة الحديثة: ابدأ بالجوال، ثم كبّر.</p>
 
-<h2 id="s1">الأساس: viewport ووحدات مرنة</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">خطوات هذا الدرس مشروع متكامل: كل خطوة تُفتح بعد إتمام التي قبلها. ابدأ بتحديد الهدف: ما أول ما يجب أن يفعله مشروعك؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">الأساس: viewport ووحدات مرنة</h2>
 <p>بدون سطر viewport في <code>head</code> سيعرض الجوال صفحتك مصغّرة كصورة. هذا السطر أول ما تكتبه:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">meta</span> <span class="tok-attr">name</span>=<span class="tok-str">"viewport"</span> <span class="tok-attr">content</span>=<span class="tok-str">"width=device-width, initial-scale=1"</span>&gt;</code></pre></div>
 <p>وبعده، استخدم وحدات نسبية في الأساس: <code>%</code> للعروض، <code>rem</code> للمسافات، و<code>clamp()</code> للأحجام التي تكبر مع الشاشة:</p>
@@ -97,7 +103,17 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">}</span></code></pre></div>
 <p><code>clamp(الأدنى, المفضّل, الأعلى)</code> تغني عن عشرات الأسطر، وتُستخدم كثيرًا في العناوين والمسافات.</p>
 
-<h2 id="s2">media queries: تعديل عند نقطة محددة</h2>
+<section class="step" data-i="1" data-t="mcq">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الذي يفعله <code class="iq" dir="ltr">&lt;meta name="viewport" content="width=device-width, initial-scale=1"&gt;</code>؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><section class="step" data-i="2" data-t="blank">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل شرط الوسائط للشاشات الصغيرة (أقل من <bdi dir="ltr">600px):</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">media queries: تعديل عند نقطة محددة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">/* الأساس: جوال */</span>
 <span class="tok-sel">.layout</span> <span class="tok-punc">{</span>
   <span class="tok-prop">display</span><span class="tok-punc">:</span> <span class="tok-builtin">grid</span><span class="tok-punc">;</span>
@@ -120,7 +136,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">}</span></code></pre></div>
 <p>نقاط التوقف لا تُختار عشوائيًا: اخترها عندما <em>ينكسر</em> تصميمك، لا عندما يقول لك أحدهم 768px. جرّب 390px، 480px، 768px، 1024px، ثم عدّل عند الحاجة فقط.</p>
 
-<h2 id="s3">قائمة الجوال</h2>
+<section class="step" data-i="3" data-t="order">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">رتّب السطور</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">رتّب خطوات بناء تخطيط متجاوب لصفحة بسيطة.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">قائمة الجوال</h2>
 <p>أشهر مشكلة عملية: شريط تنقّل طويل على شاشة صغيرة. أبسط حل بلا JavaScript: أخفِ الروابط الثانوية وأبقِ زر «ابدأ»:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">.nav</span> <span class="tok-sel">a</span><span class="tok-punc">:</span><span class="tok-sel">not</span><span class="tok-punc">(</span><span class="tok-sel">.primary</span><span class="tok-punc">)</span> <span class="tok-punc">{</span> <span class="tok-prop">display</span><span class="tok-punc">:</span> <span class="tok-builtin">none</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>
 
@@ -129,7 +150,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">}</span></code></pre></div>
 <p>والحل الكامل لاحقًا: زر قائمة يفتح ويسدّ بـ JavaScript. الآن نتعلم CSS.</p>
 
-<h2 id="s4">مشروع: صفحة هبوط كاملة</h2>
+<section class="step" data-i="4" data-t="run">
+  <div class="step-head"><span class="step-n">05</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اصنع صفحة فيها <bdi dir="ltr">header</bdi> و <bdi dir="ltr">main</bdi> و footer، ثم شغّل.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">مشروع: صفحة هبوط كاملة</h2>
 <p>هذا كود صفحة حقيقية: رأس، واجهة، شبكة بطاقات، تذييل. انسخه في ملفين وشاهده يعمل، ثم غيّر الألوان والنصوص لتصبح صفحتك.</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><span class="cb-name">index.html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">&lt;!DOCTYPE html&gt;</span>
 <span class="tok-punc">&lt;</span><span class="tok-tag">html</span> <span class="tok-attr">lang</span>=<span class="tok-str">"ar"</span> <span class="tok-attr">dir</span>=<span class="tok-str">"rtl"</span>&gt;
@@ -220,6 +246,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">}</span></code></pre></div>
 <div class="callout tip"><span class="ic">i</span><div><b>اختبره على جوالك فعلًا</b><p>شغّل خادمًا محليًا بأمر <code>python3 -m http.server</code> في مجلد المشروع، ثم افتح عنوان جهازك مع رقم المنفذ من جوالك على نفس الشبكة. هذه أقرب تجربة للحقيقة.</p></div></div>
 </div>
+        <script type="application/json" id="stepData" data-lesson="html-css-08" data-gate="1">[{"t": "mcq", "gate": true, "q": "خطوات هذا الدرس مشروع متكامل: كل خطوة تُفتح بعد إتمام التي قبلها. ابدأ بتحديد الهدف: ما أول ما يجب أن يفعله مشروعك؟", "o": ["أن يبدو جميلًا قبل أن يعمل", "أن يعمل بأبسط شكل ثم يُحسَّن", "أن يحتوي كل الميزات", "أن يُنشر أولًا"], "a": 1, "why": "القاعدة الذهبية: اجعله يعمل، ثم اجعله صحيحًا، ثم اجعله جميلًا. المشروع الذي يعمل بأبسط شكل يمكن تحسينه؛ المشروع الجميل المعطّل لا يفيد.", "wrong": {"0": "الشكل يأتي بعد أن يعمل الأساس.", "2": "كل الميزات في البداية تعني مشروعًا لا ينتهي.", "3": "النشر يأتي في النهاية."}}, {"t": "mcq", "q": "ما الذي يفعله {{<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">}}؟", "o": ["يجعل الصفحة تعمل دون إنترنت", "يضبط عرض الصفحة على عرض شاشة الجهاز", "يحمي الصفحة", "يضيف خطًا"], "a": 1, "why": "بدونه يفترض الهاتف عرضًا كبيرًا (~980px) ويصغّر الصفحة، فتصغر كل النصوص.", "wrong": {"0": "العمل دون إنترنت يخص service worker.", "2": "الحماية ليست وظيفته.", "3": "الخطوط عبر CSS."}}, {"t": "blank", "q": "أكمل شرط الوسائط للشاشات الصغيرة (أقل من 600px):", "code": "@media (max-width: ___) {\n  .row { flex-direction: column; }\n}", "a": ["600px"], "hint": "الرقم ثم px بلا مسافة.", "why": "max-width تعني «حتى هذا العرض»، فيُطبَّق التخطيط العمودي على الهاتف."}, {"t": "order", "q": "رتّب خطوات بناء تخطيط متجاوب لصفحة بسيطة.", "lines": ["اكتب HTML دلاليًا: header و main و footer", "أضف viewport في head", "رتّب العناصر بـ flex أو grid", "أضف @media للشاشات الصغيرة", "اختبر عند 390px ثم 1440px"], "why": "البنية أولًا، ثم الأبعاد، ثم التخطيط، ثم نقاط الانكسار، ثم الاختبار."}, {"t": "run", "q": "اصنع صفحة فيها header و main و footer، ثم شغّل.", "starter": "<header>رأس<\/header>\n<main>المحتوى<\/main>\n<footer>تذييل<\/footer>", "expect": {"kind": "html", "sel": "header", "also": "main"}, "hint": "ثلاثة وسوم دلالية: header و main و footer.", "why": "الوسوم الدلالية تعطي الصفحة معنى يفهمه المتصفح وقارئ الشاشة."}]</script>
         <div class="editor" data-lang="html" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">index.html</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">&lt;!DOCTYPE html&gt;
@@ -359,6 +386,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

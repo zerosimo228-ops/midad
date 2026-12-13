@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 05 من 08</span>
           <span class="chip">18 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>أساسيات الويب: HTML و CSS</span>
         </div>
         <div class="prose">
 <p>HTML يبني، CSS ينسّق. لغة CSS بسيطة في شكلها: <em>محدّد</em>، ثم قوسان، ثم خصائص وقيم. التعقيد كله في سؤال واحد: <strong>أي قاعدة تفوز</strong> عندما تتعارض قاعدتان؟</p>
 
-<h2 id="s1">الربط: ملف خارجي دائمًا</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أي محدّد يختار كل عناصر <bdi dir="ltr">p</bdi> داخل عنصر class="card"؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">الربط: ملف خارجي دائمًا</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">link</span> <span class="tok-attr">rel</span>=<span class="tok-str">"stylesheet"</span> <span class="tok-attr">href</span>=<span class="tok-str">"style.css"</span>&gt;</code></pre></div>
 <p>هذا السطر في <code>head</code> يربط ملف التنسيق. يمكنك أيضًا كتابة CSS داخل <code>&lt;style&gt;</code> أو في سمة <code>style=""</code>، لكن لا تفعل إلا للتجربة السريعة: الملف الخارجي يُخزّن في المتصفح مرة واحدة ويُستخدم لكل الصفحات.</p>
 
@@ -104,7 +110,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">}</span></code></pre></div>
 <p>ملاحظة صغيرة تُنقذ وقتك: تعليقات CSS تُكتب <code>/* هكذا */</code>، وليست <code>//</code>. استخدام <code>//</code> يكسر كل ما بعده بصمت.</p>
 
-<h2 id="s3">المحدّدات التي تكفيك</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل لون النص بالأحمر:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">المحدّدات التي تكفيك</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">/* عنصر: كل الفقرات */</span>
 <span class="tok-sel">p</span> <span class="tok-punc">{</span> <span class="tok-prop">margin-bottom</span><span class="tok-punc">:</span> <span class="tok-num">1rem</span><span class="tok-punc">;</span> <span class="tok-punc">}</span>
 
@@ -126,7 +137,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-sel">input</span>[<span class="tok-sel">type</span>=<span class="tok-str">"email"</span>] <span class="tok-punc">{</span> <span class="tok-prop">direction</span><span class="tok-punc">:</span> <span class="tok-builtin">ltr</span><span class="tok-punc">;</span> <span class="tok-punc">}</span></code></pre></div>
 <p>ابدأ بالأصناف (classes). المعرّف (id) للارتباط الداخلي وللجافاسكربت، لا للتنسيق. وكلما كان المحدّد أقصر، كان أسهل في التعديل بعد شهر.</p>
 
-<h2 id="s4">من يفوز؟ (التتالي والأولوية)</h2>
+<section class="step" data-i="2" data-t="mcq">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الفرق بين <bdi dir="ltr">margin</bdi> و padding؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">من يفوز؟ (التتالي والأولوية)</h2>
 <p>عندما تتعارض قاعدتان، يفوز الأكثر تحديدًا. الترتيب العملي من الأضعف إلى الأقوى:</p>
 <ol>
   <li>قاعدة عنصر: <code>p</code></li>
@@ -158,7 +174,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <li>متغيّرات <code>--name</code> في <code>:root</code> تجعل تغيير اللون مركزيًا، وتفتح الباب للوضع الليلي لاحقًا.</li>
 </ul>
 
-<h2 id="s6">الخطوط والقراءة</h2>
+<section class="step" data-i="3" data-t="run">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أنشئ <bdi dir="ltr">div</bdi> بالكلاس <bdi dir="ltr">card</bdi> وضع له <bdi dir="ltr">CSS</bdi> داخليًا يجعله ذا حدود، ثم شغّل.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s6">الخطوط والقراءة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">css</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-sel">body</span> <span class="tok-punc">{</span>
   <span class="tok-prop">font-family</span><span class="tok-punc">:</span> <span class="tok-str">"IBM Plex Sans Arabic"</span><span class="tok-punc">,</span> <span class="tok-str">"Segoe UI"</span><span class="tok-punc">,</span> <span class="tok-sel">system-ui</span><span class="tok-punc">,</span> <span class="tok-builtin">sans-serif</span><span class="tok-punc">;</span>
   <span class="tok-prop">font-size</span><span class="tok-punc">:</span> <span class="tok-num">1rem</span><span class="tok-punc">;</span>
@@ -172,6 +193,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">}</span></code></pre></div>
 <p>ثلاثة أرقام تصنع الفرق بين نص مقروء ونص متعب: حجم خط لا يقل عن 16px، و<code>line-height</code> بين 1.6 و1.8، وطول سطر لا يزيد عن 70 حرفًا. أما العربية فتستفيد من <code>line-height</code> أكبر قليلًا لأن حروفها أطول.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="html-css-05">[{"t": "mcq", "q": "أي محدّد يختار كل عناصر p داخل عنصر class=\"card\"؟", "o": [".card p", "p.card", "#card p", ".card > p"], "a": 0, "why": ".card p تعني: أي p داخل عنصر يحمل الكلاس card، في أي عمق.", "wrong": {"1": "p.card تختار عناصر p تحمل الكلاس card نفسها.", "2": "#card للمعرّف لا للكلاس.", "3": "> تختار الأبناء المباشرين فقط، لا كل الأعمق."}}, {"t": "blank", "q": "أكمل لون النص بالأحمر:", "code": ".title {\n  color: ___;\n}", "a": ["red"], "hint": "اسم لون إنجليزي قصير من ثلاثة حروف.", "why": "color تتحكم في لون النص، وred قيمة لون صحيحة."}, {"t": "mcq", "q": "ما الفرق بين margin و padding؟", "o": ["لا فرق", "margin مسافة خارج العنصر، padding مسافة داخله", "padding خارجي وmargin داخلي", "margin للألوان"], "a": 1, "why": "padding يبعد المحتوى عن حدود العنصر من الداخل، وmargin يبعد العنصر عن جيرانه من الخارج.", "wrong": {"0": "الفرق جوهري في الشكل والحساب.", "2": "العكس هو الصحيح.", "3": "الألوان خاصية أخرى تمامًا."}}, {"t": "run", "q": "أنشئ div بالكلاس card وضع له CSS داخليًا يجعله ذا حدود، ثم شغّل.", "starter": "<style>.card{border:1px solid #333;padding:12px;border-radius:8px}<\/style>\n<div class=\"card\">بطاقة<\/div>", "expect": {"kind": "html", "sel": ".card"}, "hint": "استخدم &lt;style&gt; داخل الكود، وكلاس card على العنصر.", "why": "المعاينة هنا تحمل CSS أيضًا، فترى الأثر مباشرة."}]</script>
         <div class="editor" data-lang="css" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">style.css</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">/* محدد { خاصية: قيمة; } */
@@ -280,6 +302,7 @@ h1 {
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

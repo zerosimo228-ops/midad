@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 07 من 08</span>
           <span class="chip">20 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>Python: البرمجة العامة</span>
         </div>
         <div class="prose">
 <p>القاموس يخزّن صفات، والدالة تنفّذ سلوكًا. الكلاس يجمعهما: شيء واحد له بياناته ودواله. هذا ليس تعقيدًا إضافيًا، بل تنظيم يجعل الكود أقرب إلى الواقع.</p>
 
-<h2 id="s1">أول كلاس</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الكلمة التي تُعرّف كلاسًا في Python؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">أول كلاس</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">class</span> Student:
     <span class="tok-kw">def</span> <span class="tok-fn">__init__</span>(self, name, score):
         self.name = name
@@ -108,7 +114,12 @@ sara = <span class="tok-fn">Student</span>(<span class="tok-str">"سارة"</spa
   <li>الكائن الناتج (<code>sara</code>) يحمل بياناته الخاصة: كائن آخر بنفس الكلاس له قيمه المختلفة.</li>
 </ul>
 
-<h2 id="s2">لماذا الكلاس أفضل من قاموس؟</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل الباني <bdi dir="ltr">(constructor)</bdi> في الكلاس:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">لماذا الكلاس أفضل من قاموس؟</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com"># بقاموس</span>
 student = {<span class="tok-str">"name"</span>: <span class="tok-str">"سارة"</span>, <span class="tok-str">"score"</span>: <span class="tok-num">92</span>}
 <span class="tok-com"># لا أحد يمنعك من كتابة student["scor"] بخطأ إملائي</span>
@@ -133,7 +144,12 @@ sara = <span class="tok-fn">Student</span>(<span class="tok-str">"سارة"</spa
 <span class="tok-builtin">print</span>(<span class="tok-fn">Student</span>(<span class="tok-str">"عمر"</span>, <span class="tok-num">64</span>))   <span class="tok-com"># &lt;Student عمر (64)&gt;</span></code></pre></div>
 <p><code>__str__</code> للعرض للإنسان، و<code>__repr__</code> للمطوّر عند فحص الكائن. تعريفهما يجعل الطباعة والتصحيح أسهل كثيرًا.</p>
 
-<h2 id="s4">الوراثة: عندما يكون هناك «نوع من»</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">عرّف كلاسًا فيه <bdi dir="ltr">__init__</bdi> يخزّن الاسم (فحص شكلي: <bdi dir="ltr">class</bdi> و <bdi dir="ltr">__init__).</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">الوراثة: عندما يكون هناك «نوع من»</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">class</span> Course:
     <span class="tok-kw">def</span> <span class="tok-fn">__init__</span>(self, title, lessons):
         self.title = title
@@ -156,7 +172,12 @@ c = <span class="tok-fn">VideoCourse</span>(<span class="tok-str">"Python"</span
 <span class="tok-builtin">print</span>(c.<span class="tok-fn">describe</span>())   <span class="tok-com"># Python — 8 دروس، 4.5 ساعات فيديو</span></code></pre></div>
 <p>استخدم الوراثة عندما تقول الجملة «ب هو نوع من أ». وإذا كان الأمر مجرد مشاركة كود، فدالة عادية أو تركيب (كائن داخل كائن) أبسط وأوضح.</p>
 
-<h2 id="s5">الخصائص المحسوبة</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما وظيفة <bdi dir="ltr">self</bdi> داخل الطرق؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">الخصائص المحسوبة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">python</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">class</span> Order:
     <span class="tok-kw">def</span> <span class="tok-fn">__init__</span>(self, items):
         self.items = items   <span class="tok-com"># قائمة أسعار</span>
@@ -170,6 +191,7 @@ order = <span class="tok-fn">Order</span>([<span class="tok-num">120</span>, <sp
 <p><code>@property</code> تجعل الدالة تُقرأ كخاصية. مفيدة عندما تكون القيمة محسوبة من بيانات أخرى ولا تريد تخزينها مرتين.</p>
 <div class="callout tip"><span class="ic">i</span><div><b>لا تبالغ</b><p>لا تحوّل كل شيء إلى كلاسات. ابدأ بدوال وبيانات بسيطة، وحين تجد نفسك تمرّر نفس الثلاثة متغيّرات معًا في كل دالة، عندها فقط اجمعها في كلاس.</p></div></div>
 </div>
+        <script type="application/json" id="stepData" data-lesson="python-07">[{"t": "mcq", "q": "ما الكلمة التي تُعرّف كلاسًا في Python؟", "o": ["def", "class", "object", "new"], "a": 1, "why": "class تُعرّف الصنف، وdef تُعرّف الدوال داخله (الطرق).", "wrong": {"0": "def للدوال.", "2": "object أصل الكلاسات، لا كلمة تعريف.", "3": "new ليست كلمة في Python."}}, {"t": "blank", "q": "أكمل الباني (constructor) في الكلاس:", "code": "class User:\n    def ___(self, name):\n        self.name = name", "a": ["__init__"], "hint": "اسمه init بين شرطتين سفليتين من كل جهة.", "why": "__init__ يُنفَّذ تلقائيًا عند إنشاء الكائن، وهو مكان تهيئة الخصائص."}, {"t": "run", "q": "عرّف كلاسًا فيه __init__ يخزّن الاسم (فحص شكلي: class و __init__).", "starter": "class User:\n    def __init__(self, name):\n        self.name = name\n\nu = User(\"سارة\")\nprint(u.name)", "expect": {"kind": "py", "need": ["class\\s+\\w+", "__init__"], "forbid": []}, "hint": "class ثم def __init__(self, ...).", "why": "الكائن يحمل بياناته معه، وهذا أساس البرمجة الكائنية."}, {"t": "mcq", "q": "ما وظيفة self داخل الطرق؟", "o": ["كلمة للطباعة", "إشارة إلى الكائن الحالي", "اسم إلزامي للكلاس", "نوع بيانات"], "a": 1, "why": "self تشير إلى الكائن الذي استُدعيت عليه الطريقة، ومنها تصل إلى خصائصه.", "wrong": {"0": "الطباعة وظيفة print.", "2": "اسم الكلاس شيء آخر.", "3": "ليست نوع بيانات."}}]</script>
         <div class="editor" data-lang="py" data-run="0">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">main.py</span></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">class Student:
@@ -287,6 +309,7 @@ print(sara.summary())    # سارة: 92</textarea></div><div class="out term">Py
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

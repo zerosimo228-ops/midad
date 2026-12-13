@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 03 من 08</span>
           <span class="chip">16 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>أساسيات الويب: HTML و CSS</span>
         </div>
         <div class="prose">
 <p>الصفحة الحقيقية ليست صناديق ملونة، بل نص مرتب وروابط تعمل. كل عنصر في HTML له <strong>معنى</strong> قبل أن يكون شكلًا، والمعنى هو ما يفهمه محرك البحث وقارئ الشاشة.</p>
 
-<h2 id="s1">العناوين: سلم واحد لا أكثر</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أي وسم يجعل نصًا ما قابلًا للنقر وينقلك إلى موقع آخر؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">العناوين: سلم واحد لا أكثر</h2>
 <p>من <code>&lt;h1&gt;</code> إلى <code>&lt;h6&gt;</code>. استخدم <code>h1</code> واحدًا للصفحة (عنوانها الأساسي)، ثم <code>h2</code> للأقسام، و<code>h3</code> لما تحته. لا تختر العنوان بحسب حجمه: الحجم وظيفة CSS.</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">h1</span>&gt;تعلّم الطبخ<span class="tok-punc">&lt;/</span><span class="tok-tag">h1</span>&gt;
   <span class="tok-punc">&lt;</span><span class="tok-tag">h2</span>&gt;الأدوات الأساسية<span class="tok-punc">&lt;/</span><span class="tok-tag">h2</span>&gt;
@@ -95,7 +101,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <span class="tok-punc">&lt;</span><span class="tok-tag">h2</span>&gt;أول وصفة<span class="tok-punc">&lt;/</span><span class="tok-tag">h2</span>&gt;</code></pre></div>
 <p>لماذا يهم الترتيب؟ لأن قارئ الشاشة يتنقل بالعناوين كما تتنقل أنت بفهرس الكتاب. صفحة كل عناوينها <code>h3</code> تبدو بخير على الشاشة، وتصبح متاهة لمن يستخدم قارئًا.</p>
 
-<h2 id="s2">الفقرات والتأكيد</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل الخاصية التي تحدد وجهة الرابط:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">الفقرات والتأكيد</h2>
 <ul>
   <li><code>&lt;p&gt;</code> فقرة. لا تضع فقرة داخل فقرة.</li>
   <li><code>&lt;strong&gt;</code> أهمية قوية، و<code>&lt;em&gt;</code> تشديد في النبرة. كلاهما له معنى، والمتصفح يعرضهما عريضًا ومائلًا تلقائيًا.</li>
@@ -106,7 +117,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">&lt;</span><span class="tok-tag">blockquote</span>&gt;الكود الذي تكتبه اليوم سيكون أنت بعد سنة.<span class="tok-punc">&lt;/</span><span class="tok-tag">blockquote</span>&gt;
 <span class="tok-punc">&lt;</span><span class="tok-tag">p</span>&gt;آخر تحديث: <span class="tok-punc">&lt;</span><span class="tok-tag">time</span> <span class="tok-attr">datetime</span>=<span class="tok-str">"2026-12-13"</span>&gt;13 ديسمبر 2026<span class="tok-punc">&lt;/</span><span class="tok-tag">time</span>&gt;<span class="tok-punc">&lt;/</span><span class="tok-tag">p</span>&gt;</code></pre></div>
 
-<h2 id="s3">الروابط: نوعان لا ثالث</h2>
+<section class="step" data-i="2" data-t="mcq">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما الذي ينقص هذا الوسم ليُظهر صورة فعلًا؟ <code class="iq" dir="ltr">&lt;img src="cat.png"&gt;</code></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">الروابط: نوعان لا ثالث</h2>
 <p>الرابط هو ما يجعل الويب «شبكة». الفرق بين النوعين يوقع كثيرين في مشكلة عند النشر:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-com">&lt;!-- رابط مطلق: يبدأ بالبروتوكول، يعمل من أي مكان --&gt;</span>
 <span class="tok-punc">&lt;</span><span class="tok-tag">a</span> <span class="tok-attr">href</span>=<span class="tok-str">"https://developer.mozilla.org"</span>&gt;توثيق MDN<span class="tok-punc">&lt;/</span><span class="tok-tag">a</span>&gt;
@@ -125,7 +141,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">&lt;</span><span class="tok-tag">a</span> <span class="tok-attr">href</span>=<span class="tok-str">"#section-2"</span>&gt;انتقل إلى القسم الثاني<span class="tok-punc">&lt;/</span><span class="tok-tag">a</span>&gt;</code></pre></div>
 <div class="callout tip"><span class="ic">i</span><div><b>اكتب نص الرابط بمعنى</b><p>«اضغط هنا» لا يقول شيئًا لمن يتنقل بالروابط. اكتب «دليل التركيب» بدلًا منها. هذا فرق حقيقي في الوصول، وفي محركات البحث.</p></div></div>
 
-<h2 id="s4">الصور: alt ليس اختياريًا</h2>
+<section class="step" data-i="3" data-t="run">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب رابطًا إلى <bdi dir="ltr">https://example.com</bdi> وصورة (أي مسار)، ثم شغّل.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">الصور: alt ليس اختياريًا</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">img</span> <span class="tok-attr">src</span>=<span class="tok-str">"images/laptop.jpg"</span>
      <span class="tok-attr">alt</span>=<span class="tok-str">"حاسوب محمول مفتوح على محرر أكواد"</span>
      <span class="tok-attr">width</span>=<span class="tok-str">"800"</span> <span class="tok-attr">height</span>=<span class="tok-str">"500"</span>
@@ -141,6 +162,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
   <span class="tok-punc">&lt;</span><span class="tok-tag">figcaption</span>&gt;الشكل 1: نمو المبيعات بين يناير ومارس.<span class="tok-punc">&lt;/</span><span class="tok-tag">figcaption</span>&gt;
 <span class="tok-punc">&lt;/</span><span class="tok-tag">figure</span>&gt;</code></pre></div>
 </div>
+        <script type="application/json" id="stepData" data-lesson="html-css-03">[{"t": "mcq", "q": "أي وسم يجعل نصًا ما قابلًا للنقر وينقلك إلى موقع آخر؟", "o": ["<link>", "<a href=\"…\">", "<p>", "<src>"], "a": 1, "why": "الوسم a (من anchor) مع الخاصية href هو الرابط. link شيء آخر تمامًا: يربط ملفات CSS بالصفحة.", "wrong": {"0": "link يُستخدم في head لربط ملف CSS، ولا يظهر للزائر ولا يُنقر.", "2": "p فقرة نصية عادية، بلا رابط.", "3": "src خاصية داخل وسوم مثل img، وليست وسمًا بحد ذاته."}}, {"t": "blank", "q": "أكمل الخاصية التي تحدد وجهة الرابط:", "code": "<a ___=\"https://example.com\">زيارة الموقع<\/a>", "a": ["href"], "hint": "أربعة حروف، اختصار hypertext reference.", "why": "href هي التي تحمل العنوان الذي يذهب إليه المتصفح عند الضغط."}, {"t": "mcq", "q": "ما الذي ينقص هذا الوسم ليُظهر صورة فعلًا؟ {{<img src=\"cat.png\">}}", "o": ["لا ينقصه شيء", "الخاصية alt لوصف الصورة", "وسم إغلاق <\/img>", "خاصية href"], "a": 1, "why": "الصورة تُعرض بدونه، لكن alt ضروري: يظهر إن فشل تحميل الصورة، ويقرأه قارئ الشاشة للمكفوفين، ويستخدمه محرك البحث.", "wrong": {"0": "تقنيًا ستظهر، لكن كل صورة يجب أن تحمل alt لسببين: الوصولية والفشل في التحميل.", "2": "img وسم فردي لا يُغلق.", "3": "href للروابط لا للصور."}}, {"t": "run", "q": "اكتب رابطًا إلى https://example.com وصورة (أي مسار)، ثم شغّل.", "starter": "<a href=\"https://example.com\">مثال<\/a>\n<img src=\"cat.png\" alt=\"قطة\">", "expect": {"kind": "html", "sel": "a[href]", "also": "img[src]"}, "hint": "الرابط: &lt;a href=\"…\"&gt;نص&lt;/a&gt; — الصورة: &lt;img src=\"…\" alt=\"…\"&gt;", "why": "href للرابط، src للصورة، وalt وصف مكتوب لها."}]</script>
         <div class="editor" data-lang="html" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">index.html</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">&lt;h1&gt;تعلّم الطبخ&lt;/h1&gt;
@@ -243,6 +265,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 04 من 08</span>
           <span class="chip">18 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>أساسيات الويب: HTML و CSS</span>
         </div>
         <div class="prose">
 <p>هذه العناصر تبدو إدارية، لكنها أكثر ما تستخدمه في العمل الحقيقي: قائمة تنقّل، جدول أسعار، نموذج تسجيل. وأخطاؤها هي التي تكسر تجربة المستخدم.</p>
 
-<h2 id="s1">القوائم</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أي وسم يصنع قائمة غير مرقّمة؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">القوائم</h2>
 <p>قائمتان أساسيتان: <code>&lt;ul&gt;</code> بلا ترتيب، و<code>&lt;ol&gt;</code> بترتيب مهم. كل عنصر داخلهما <code>&lt;li&gt;</code>. والقوائم هي الطريقة الصحيحة لبناء قائمة تنقّل، لا الروابط المتجاورة:</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">nav</span>&gt;
   <span class="tok-punc">&lt;</span><span class="tok-tag">ul</span>&gt;
@@ -103,7 +109,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">&lt;/</span><span class="tok-tag">ol</span>&gt;</code></pre></div>
 <p>ولقائمة تعريفات (مصطلح وشرحه) استخدم <code>&lt;dl&gt;</code> مع <code>&lt;dt&gt;</code> و<code>&lt;dd&gt;</code>.</p>
 
-<h2 id="s2">الجداول: للبيانات فقط</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل الوسم الذي يجعل حقل الإدخال مخصصًا للبريد:</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">الجداول: للبيانات فقط</h2>
 <p>الجدول لبيانات لها صفوف وأعمدة، وليس لتخطيط الصفحة (كان الناس يفعلون ذلك قبل 2005، لا تفعل).</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">table</span>&gt;
   <span class="tok-punc">&lt;</span><span class="tok-tag">caption</span>&gt;أسعار الخطط<span class="tok-punc">&lt;/</span><span class="tok-tag">caption</span>&gt;
@@ -126,7 +137,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <span class="tok-punc">&lt;/</span><span class="tok-tag">table</span>&gt;</code></pre></div>
 <p><code>th</code> خلية عنوان، و<code>scope</code> يوضّح هل هذا العنوان لعمود أم لصف. هذه التفاصيل الصغيرة هي ما يجعل الجدول مفهومًا لقارئ الشاشة.</p>
 
-<h2 id="s3">النماذج: أهم جزء عملي</h2>
+<section class="step" data-i="2" data-t="order">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">رتّب السطور</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">رتّب بنية نموذج <bdi dir="ltr">(form)</bdi> بسيط: عنوان، ثم حقل، ثم زر إرسال.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s3">النماذج: أهم جزء عملي</h2>
 <p>النموذج هو المكان الذي يدخل فيه الزائر بيانات. وأشهر خطأ: <code>input</code> بلا <code>label</code> مربوط به.</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">html</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-punc">&lt;</span><span class="tok-tag">form</span> <span class="tok-attr">action</span>=<span class="tok-str">"/subscribe"</span> <span class="tok-attr">method</span>=<span class="tok-str">"post"</span>&gt;
   <span class="tok-punc">&lt;</span><span class="tok-tag">label</span> <span class="tok-attr">for</span>=<span class="tok-str">"email"</span>&gt;البريد الإلكتروني<span class="tok-punc">&lt;/</span><span class="tok-tag">label</span>&gt;
@@ -152,9 +168,15 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 </ul>
 <div class="callout warn"><span class="ic">!</span><div><b>placeholder ليس بديلًا عن label</b><p>النص المؤقت يختفي بمجرد الكتابة، ولا يقرأه كل قارئ شاشة. اكتب <code>label</code> ظاهرًا، واستخدم <code>placeholder</code> لمثال فقط.</p></div></div>
 
-<h2 id="s4">تنظيم النموذج</h2>
+<section class="step" data-i="3" data-t="run">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">اكتب قائمة غير مرقّمة فيها ثلاث نقاط، ثم شغّل.</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">تنظيم النموذج</h2>
 <p>عندما يكبر النموذج، قسّمه بـ <code>&lt;fieldset&gt;</code> و<code>&lt;legend&gt;</code> ليعرف المستخدم أي مجموعة يملأ الآن. وللأزرار المتشابهة استخدم <code>name</code> واحد مع <code>value</code> مختلف.</p>
 </div>
+        <script type="application/json" id="stepData" data-lesson="html-css-04">[{"t": "mcq", "q": "أي وسم يصنع قائمة غير مرقّمة؟", "o": ["<ol>", "<ul>", "<li>", "<dl>"], "a": 1, "why": "ul = unordered list (نقاط)، ol = ordered list (أرقام)، وli هي العنصر داخل أي منهما.", "wrong": {"0": "ol قائمة مرقّمة بالأرقام.", "2": "li عنصر واحد داخل القائمة، لا القائمة نفسها.", "3": "dl قائمة تعريفات (مصطلح وشرحه)."}}, {"t": "blank", "q": "أكمل الوسم الذي يجعل حقل الإدخال مخصصًا للبريد:", "code": "<input type=\"___\" name=\"email\">", "a": ["email"], "hint": "خمسة حروف، ونفس كلمة «بريد» بالإنجليزية.", "why": "type=\"email\" يجعل الهاتف يعرض لوحة مفاتيح مناسبة ويتحقق المتصفح من الصيغة."}, {"t": "order", "q": "رتّب بنية نموذج (form) بسيط: عنوان، ثم حقل، ثم زر إرسال.", "lines": ["<form>", "  <label for=\"name\">الاسم<\/label>", "  <input id=\"name\" name=\"name\">", "  <button type=\"submit\">إرسال<\/button>", "<\/form>"], "why": "label قبل الحقل ليربط به، وbutton داخل النموذج ليرسل بياناته."}, {"t": "run", "q": "اكتب قائمة غير مرقّمة فيها ثلاث نقاط، ثم شغّل.", "starter": "<ul>\n  <li>أولًا<\/li>\n  <li>ثانيًا<\/li>\n  <li>ثالثًا<\/li>\n<\/ul>", "expect": {"kind": "html", "sel": "ul li", "also": "ul"}, "hint": "&lt;ul&gt; تحتوي ثلاثة &lt;li&gt;.", "why": "القوائم تعطي معنى: المتصفح وقارئ الشاشة يعرفان أنها عناصر متساوية."}]</script>
         <div class="editor" data-lang="html" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">index.html</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">&lt;nav&gt;
@@ -265,6 +287,7 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>

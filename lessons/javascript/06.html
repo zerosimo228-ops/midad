@@ -81,12 +81,18 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         <div class="lesson-meta">
           <span class="chip soft">الدرس 06 من 08</span>
           <span class="chip">20 دقيقة</span>
+          <span class="chip soft" data-step-count>0 من 4 تمارين</span>
           <span>JavaScript: لغة تفاعل الويب</span>
         </div>
         <div class="prose">
 <p>المصفوفة تجيب على سؤال «كم عدد؟»، والكائن يجيب على «ما هي صفات هذا الشيء؟». كل بيانات حقيقية تقريبًا — مستخدم، منتج، طلب — كائن.</p>
 
-<h2 id="s1">الكائن: مفتاح وقيمة</h2>
+<section class="step" data-i="0" data-t="mcq">
+  <div class="step-head"><span class="step-n">01</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">كيف تقرأ قيمة <bdi dir="ltr">name</bdi> من هذا الكائن <code class="iq" dir="ltr">const user = { name: "سارة", age: 20 };</code>؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s1">الكائن: مفتاح وقيمة</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> student = <span class="tok-punc">{</span>
   name: <span class="tok-str">"سارة"</span><span class="tok-punc">,</span>
   age: <span class="tok-num">21</span><span class="tok-punc">,</span>
@@ -102,7 +108,12 @@ student.age = <span class="tok-num">22</span><span class="tok-punc">;</span>    
 <span class="tok-kw">delete</span> student.isActive<span class="tok-punc">;</span>           <span class="tok-com">// حذف</span></code></pre></div>
 <p>النقطة للوصول المباشر، والأقواس المربعة عندما يكون المفتاح متغيّرًا: <code>student[key]</code>. وهذا الفرق مهم في الحلقات.</p>
 
-<h2 id="s2">كائنات متداخلة ودوال</h2>
+<section class="step" data-i="1" data-t="blank">
+  <div class="step-head"><span class="step-n">02</span><span class="step-kind">أكمل الفراغ</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أكمل لتحويل الكائن إلى نص <bdi dir="ltr">JSON:</bdi></p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s2">كائنات متداخلة ودوال</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> course = <span class="tok-punc">{</span>
   title: <span class="tok-str">"JavaScript"</span><span class="tok-punc">,</span>
   lessons: <span class="tok-num">8</span><span class="tok-punc">,</span>
@@ -131,7 +142,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span><span clas
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span>updated.age<span class="tok-punc">)</span><span class="tok-punc">;</span>    <span class="tok-com">// 22</span>
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span>student.age<span class="tok-punc">)</span><span class="tok-punc">;</span>    <span class="tok-com">// 21 — الأصل لم يتغير</span></code></pre></div>
 
-<h2 id="s4">الحلقات على الكائنات</h2>
+<section class="step" data-i="2" data-t="run">
+  <div class="step-head"><span class="step-n">03</span><span class="step-kind">اكتب وشغّل</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">أنشئ كائنًا فيه <bdi dir="ltr">name</bdi> و age، واطبع الجملة: «سارة <bdi dir="ltr">20»</bdi> (الاسم ثم مسافة ثم العمر).</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s4">الحلقات على الكائنات</h2>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> scores = <span class="tok-punc">{</span> html: <span class="tok-num">90</span><span class="tok-punc">,</span> css: <span class="tok-num">85</span><span class="tok-punc">,</span> js: <span class="tok-num">78</span> <span class="tok-punc">}</span><span class="tok-punc">;</span>
 
 <span class="tok-kw">for</span> <span class="tok-punc">(</span><span class="tok-kw">const</span> key <span class="tok-kw">in</span> scores<span class="tok-punc">)</span> <span class="tok-punc">{</span>
@@ -142,7 +158,12 @@ console.<span class="tok-fn">log</span><span class="tok-punc">(</span>Object.<sp
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span>Object.<span class="tok-fn">values</span><span class="tok-punc">(</span>scores<span class="tok-punc">)</span><span class="tok-punc">)</span><span class="tok-punc">;</span> <span class="tok-com">// [90,85,78]</span>
 console.<span class="tok-fn">log</span><span class="tok-punc">(</span>Object.<span class="tok-fn">entries</span><span class="tok-punc">(</span>scores<span class="tok-punc">)</span><span class="tok-punc">)</span><span class="tok-punc">;</span> <span class="tok-com">// [["html",90], ...]</span></code></pre></div>
 
-<h2 id="s5">JSON: ما يعبر الشبكة</h2>
+<section class="step" data-i="3" data-t="mcq">
+  <div class="step-head"><span class="step-n">04</span><span class="step-kind">اختيار من متعدد</span><span class="step-xp">+15 XP</span></div>
+  <p class="step-q">ما فائدة JSON.parse؟</p>
+  <div class="step-body"></div>
+  <div class="step-fb" hidden></div>
+</section><h2 id="s5">JSON: ما يعبر الشبكة</h2>
 <p>JSON صيغة نصية لتمثيل البيانات، وهي اللغة المشتركة بين المتصفح والخادم. شكلها يشبه كائن JavaScript لكن بمفاتيح بين علامات تنصيص، وبلا دوال.</p>
 <div class="codeblock" dir="ltr"><div class="cb-head"><span class="cb-lang">javascript</span><button class="copy" type="button" aria-label="نسخ الكود"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> نسخ</button></div><pre><code><span class="tok-kw">const</span> user = <span class="tok-punc">{</span> id: <span class="tok-num">7</span><span class="tok-punc">,</span> name: <span class="tok-str">"عمر"</span><span class="tok-punc">,</span> tags: <span class="tok-punc">[</span><span class="tok-str">"js"</span><span class="tok-punc">,</span> <span class="tok-str">"css"</span><span class="tok-punc">]</span> <span class="tok-punc">}</span><span class="tok-punc">;</span>
 
@@ -157,6 +178,7 @@ localStorage.<span class="tok-fn">setItem</span><span class="tok-punc">(</span><
 <span class="tok-kw">const</span> saved = JSON.<span class="tok-fn">parse</span><span class="tok-punc">(</span>localStorage.<span class="tok-fn">getItem</span><span class="tok-punc">(</span><span class="tok-str">"user"</span><span class="tok-punc">)</span> || <span class="tok-str">"{}"</span><span class="tok-punc">)</span><span class="tok-punc">;</span></code></pre></div>
 <div class="callout warn"><span class="ic">!</span><div><b>localStorage يحفظ نصوصًا فقط</b><p>لو خزّنت كائنًا مباشرة ستحصل على <code>"[object Object]"</code>. حوّله بـ <code>JSON.stringify</code> دائمًا، واقرأه بـ <code>JSON.parse</code>. واستخدم <code>|| "{}"</code> لأن القيمة قد تكون null في أول زيارة.</p></div></div>
 </div>
+        <script type="application/json" id="stepData" data-lesson="javascript-06">[{"t": "mcq", "q": "كيف تقرأ قيمة name من هذا الكائن {{const user = { name: \"سارة\", age: 20 };}}؟", "o": ["user->name", "user.name", "user(name)", "user[name]"], "a": 1, "why": "النقطة أشهر طريقة: user.name. وuser[\"name\"] صحيحة أيضًا، لكن user[name] تبحث عن متغير اسمه name.", "wrong": {"0": "السهم ليس صياغة JavaScript.", "2": "الأقواس للاستدعاء، وuser ليس دالة.", "3": "بلا علامات تنصيص تُقرأ name كمتغير، وإن لم يوجد فخطأ."}}, {"t": "blank", "q": "أكمل لتحويل الكائن إلى نص JSON:", "code": "const user = { name: \"سارة\" };\nconst s = JSON.___(user);\nconsole.log(s);", "a": ["stringify"], "hint": "عكس parse: من كائن إلى نص.", "why": "stringify تحوّل الكائن نصًا لتخزينه أو إرساله، وparse تعيده كائنًا."}, {"t": "run", "q": "أنشئ كائنًا فيه name و age، واطبع الجملة: «سارة 20» (الاسم ثم مسافة ثم العمر).", "starter": "const user = { name: \"سارة\", age: 20 };\nconsole.log(user.name + \" \" + user.age);", "expect": {"kind": "js", "out": "سارة 20"}, "hint": "اجمع الاسم ونصًا فيه مسافة ثم العمر.", "why": "قراءة خصائص الكائن بالنقطة أبسط طريقة لتكوين نص من بيانات."}, {"t": "mcq", "q": "ما فائدة JSON.parse؟", "o": ["تحويل الكائن إلى نص", "تحويل النص إلى كائن", "حذف الكائن", "طباعة الكائن"], "a": 1, "why": "parse تقرأ نص JSON وتعيد كائنًا يمكن التعامل معه بالكود.", "wrong": {"0": "هذه وظيفة stringify.", "2": "لا علاقة لها بالحذف.", "3": "console.log تطبع، وparse تحوّل."}}]</script>
         <div class="editor" data-lang="js" data-run="1">
   <div class="ed-head"><span class="tag">sandbox</span><h3>جرّب الكود</h3><span class="file">app.js</span><button class="run" type="button">▶ تشغيل</button></div>
   <div class="ed-body"><div class="ed-code"><pre class="hl" aria-hidden="true"></pre><textarea spellcheck="false" aria-label="محرر الكود">const student = {
@@ -267,6 +289,7 @@ delete student.isActive;           // حذف</textarea></div><div class="out" ro
 <script src="../../assets/js/editor.js"></script>
 <script src="../../assets/js/features.js"></script>
 <script src="../../assets/js/extras.js"></script>
+<script src="../../assets/js/steps.js"></script>
 <script>if('serviceWorker' in navigator && location.protocol!=='file:'){navigator.serviceWorker.register('../../../sw.js').catch(function(){})}</script>
 </body>
 </html>
